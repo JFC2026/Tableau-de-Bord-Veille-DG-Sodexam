@@ -1,13 +1,13 @@
 {
- "exporte": "2026-11-29T22:21:39Z",
+ "exporte": "2026-11-30T06:21:48Z",
  "briefing": {
   "data": {
-   "derniereCollecte": "2026-11-29T22:02:09Z",
-   "prochaineCollecte": "2026-11-30T06:00:00Z"
+   "derniereCollecte": "2026-11-30T06:02:41Z",
+   "prochaineCollecte": "2026-11-30T10:00:00Z"
   },
-  "date": "2026-11-29",
-  "derniereCollecte": "2026-11-29T22:02:09Z",
-  "genereLe": "2026-11-29T06:02:15Z",
+  "date": "2026-11-30",
+  "derniereCollecte": "2026-11-30T06:02:41Z",
+  "genereLe": "2026-11-30T06:02:41Z",
   "points": [
    {
     "ids": [
@@ -17,19 +17,6 @@
      "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
     ],
     "texte": "Le 15 novembre 2026, l'Africa CDC juge l'épidémie d'Ebola en RDC non maîtrisée : plus de 11 200 cas, plus de 5 500 décès, et plus de 80 % des nouveaux cas hors des listes de contacts. Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire et le Kenya n'a plus de nouveau cas, donc le risque d'importation en Afrique de l'Ouest recule. Rien ne justifie de changer le dispositif de FHB sans avis de l'INHP, mais il faut le maintenir."
-   },
-   {
-    "ids": [
-     "ebola-oms-tedros-levee-restrictions-voyage",
-     "ebola-oms-don625-rdc-10668-cas",
-     "ebola-madagascar-leve-quarantaine-kenya-nigeria",
-     "ebola-usa-declaration",
-     "ebola-emirates-attestation-cdc-papier-18-decembre",
-     "ebola-restrictions-kenya-rsi-article-43-coree-sud",
-     "ebola-arabie-saoudite-interdit-provenances-kenya",
-     "ebola-saint-kitts-interdit-entree-huit-pays-nigeria"
-    ],
-    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweit, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43)."
    },
    {
     "ids": [
@@ -48,6 +35,19 @@
    },
    {
     "ids": [
+     "ebola-oms-tedros-levee-restrictions-voyage",
+     "ebola-oms-don625-rdc-10668-cas",
+     "ebola-madagascar-leve-quarantaine-kenya-nigeria",
+     "ebola-usa-declaration",
+     "ebola-emirates-attestation-cdc-papier-18-decembre",
+     "ebola-restrictions-kenya-rsi-article-43-coree-sud",
+     "ebola-arabie-saoudite-interdit-provenances-kenya",
+     "ebola-saint-kitts-interdit-entree-huit-pays-nigeria"
+    ],
+    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweit, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43)."
+   },
+   {
+    "ids": [
      "fhb-extension-8-millions-2030",
      "sodexam-exercice-crise-san-pedro",
      "europe-alertes-bombe-16-vols-5-novembre",
@@ -63,7 +63,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031. Sans communiqué de la compagnie à ce stade, à confirmer avant usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire ; le nombre de compagnies nommées (87 ou 89) est à vérifier auprès de la Commission."
    }
   ],
-  "prochaineCollecte": "2026-11-30T06:00:00Z"
+  "prochaineCollecte": "2026-11-30T10:00:00Z"
  },
  "items": [
   {
