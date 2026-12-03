@@ -1,18 +1,9 @@
 {
- "exporte": "2026-12-02T22:21:40Z",
+ "exporte": "2026-12-03T06:21:08Z",
  "briefing": {
-  "data": {
-   "data": {
-    "derniereCollecte": "2026-11-30T14:02:39Z",
-    "prochaineCollecte": "2026-11-30T18:00:00Z"
-   },
-   "date": "2026-11-30",
-   "derniereCollecte": "2026-11-30T14:02:39Z",
-   "prochaineCollecte": "2026-11-30T18:00:00Z"
-  },
-  "date": "2026-12-02",
-  "derniereCollecte": "2026-12-02T22:05:18Z",
-  "genereLe": "2026-12-02T22:05:18Z",
+  "date": "2026-12-03",
+  "derniereCollecte": "2026-12-03T06:03:37Z",
+  "genereLe": "2026-12-03T06:03:37Z",
   "points": [
    {
     "ids": [
@@ -21,7 +12,7 @@
      "ebola-nigeria-fin-suivi-62-contacts",
      "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
     ],
-    "texte": "Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas, 3 387 guérisons), avec une progression rapide au Nord-Kivu et une riposte freinée par les attaques armées. Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire et le Kenya n'a plus de nouveau cas, donc le risque d'importation en Afrique de l'Ouest recule. Rien ne justifie de changer le dispositif de FHB sans avis de l'INHP, mais il faut le maintenir."
+    "texte": "Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas, 3 387 guérisons), avec une progression rapide au Nord-Kivu et une riposte freinée par les attaques armées. Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire et le Kenya n'a plus de nouveau cas : le risque d'importation en Afrique de l'Ouest recule. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
    },
    {
     "ids": [
@@ -36,7 +27,7 @@
      "cop31-afrique-financement-adaptation-differend",
      "sodexam-alerte-forte-chaleur-35c"
     ],
-    "texte": "Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. Le 19 novembre 2026, KOACI a repris ces chiffres sans citer de document d'origine : la DIRCOM et la DMN doivent publier une ligne commune et vérifier la source. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte et que El Niño durera au moins jusqu'en février 2027. Le 16 novembre 2026, le DG a présenté VIGICLIMM à la COP31 (85 % du prêt AFD décaissé, 27 stations) : à reprendre dans le programme A et les dossiers FVC et SOFF."
+    "texte": "Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. Le 19 novembre 2026, KOACI a repris ces chiffres sans citer de document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune et vérifier la source. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Le 16 novembre 2026, le DG a présenté VIGICLIMM à la COP31 (85 % du prêt AFD décaissé, 27 stations) : à reprendre dans le programme A et les dossiers FVC et SOFF."
    },
    {
     "ids": [
@@ -49,7 +40,7 @@
      "ebola-arabie-saoudite-interdit-provenances-kenya",
      "ebola-saint-kitts-interdit-entree-huit-pays-nigeria"
     ],
-    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweit, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43)."
+    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43)."
    },
    {
     "ids": [
@@ -58,7 +49,7 @@
      "europe-alertes-bombe-16-vols-5-novembre",
      "aeria-comite-facilitation-correspondances"
     ],
-    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté et le même exercice à Bouaké, Korhogo et Yamoussoukro."
+    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro."
    },
    {
     "ids": [
@@ -66,10 +57,10 @@
      "ue-liste-securite-aerienne-12-pays-africains",
      "afraa-espace-aerien-route-libre-abidjan-addis"
     ],
-    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031. Sans communiqué de la compagnie à ce stade, à confirmer avant usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire ; le nombre de compagnies nommées (87 ou 89) est à vérifier auprès de la Commission. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan : effet à suivre sur les émissions des vols vers Abidjan."
+    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031. Sans communiqué de la compagnie à ce stade, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire ; le nombre de compagnies nommées (87 ou 89) est à vérifier auprès de la Commission. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan."
    }
   ],
-  "prochaineCollecte": "2026-12-03T06:00:00Z"
+  "prochaineCollecte": "2026-12-03T10:00:00Z"
  },
  "items": [
   {
