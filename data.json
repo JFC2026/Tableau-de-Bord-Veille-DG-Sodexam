@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-03T18:20:52Z",
+ "exporte": "2026-12-03T22:21:00Z",
  "briefing": {
   "date": "2026-12-03",
-  "derniereCollecte": "2026-12-03T18:03:42Z",
-  "genereLe": "2026-12-03T18:03:42Z",
+  "derniereCollecte": "2026-12-03T22:02:43Z",
+  "genereLe": "2026-12-03T22:02:43Z",
   "points": [
    {
     "ids": [
@@ -26,9 +26,10 @@
      "omm-el-nino-record",
      "sodexam-saison-deficitaire",
      "cop31-afrique-financement-adaptation-differend",
-     "sodexam-alerte-forte-chaleur-35c"
+     "sodexam-alerte-forte-chaleur-35c",
+     "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. Le 19 novembre 2026, KOACI a repris ces chiffres sans citer de document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune et vérifier la source. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Le 16 novembre 2026, le DG a présenté VIGICLIMM à la COP31 (85 % du prêt AFD décaissé, 27 stations) : à reprendre dans le programme A et les dossiers FVC et SOFF."
+    "texte": "Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. Le 19 novembre 2026, KOACI a repris ces chiffres sans citer de document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune et vérifier la source. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Le 16 novembre 2026, le DG a présenté VIGICLIMM à la COP31 (85 % du prêt AFD décaissé, 27 stations) : à reprendre dans le programme A et les dossiers FVC et SOFF. Du 2 au 4 décembre 2026, le CILSS valide à Abidjan les prévisions agricoles 2026-2027 : vérifier que les prévisions de la DMN y sont prises en compte."
    },
    {
     "ids": [
@@ -63,7 +64,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars, en citant la hausse du carburant et le manque de pièces : une pression que subissent aussi les compagnies qui desservent FHB. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-03T22:00:00Z"
+  "prochaineCollecte": "2026-12-04T06:00:00Z"
  },
  "items": [
   {
@@ -258,6 +259,26 @@
    "url": "https://www.pulse.ci/article/des-avions-qui-volent-au-manioc-la-cote-divoire-veut-y-croire-des-2029-2026102313424566236",
    "zone": "ci",
    "id": "ci-saf-manioc-2029"
+  },
+  {
+   "ajoute": "2026-12-03T22:02:29Z",
+   "date": "2026-12-03",
+   "motscles": [
+    "CILSS",
+    "PREGEC",
+    "prévisions agricoles",
+    "sécurité alimentaire",
+    "Abidjan"
+   ],
+   "priorite": "veille",
+   "resume": "Depuis le 2 décembre 2026, des experts du Sahel, d'Afrique de l'Ouest et du Cameroun se réunissent à Abidjan, jusqu'au 4 décembre, à l'initiative du CILSS (dispositif PREGEC). Ils valident les prévisions de production, les bilans céréaliers de 2025-2026 et les résultats du Cadre harmonisé sur l'insécurité alimentaire dans 18 pays. Les estimations de septembre donnaient une production céréalière entre moins 3 % et plus 2 % sur un an, selon l'hypothèse.",
+   "secteur": "meteorologie",
+   "sodexam": "Les données agro-climatiques de la DMN alimentent ce type de concertation. Il serait utile de vérifier si la SODEXAM y est représentée et si ses prévisions saisonnières, notamment sur El Niño, y sont reprises.",
+   "source": "AIP",
+   "titre": "Le CILSS réunit à Abidjan les experts régionaux sur les prévisions agricoles 2026-2027",
+   "url": "https://www.aip.ci/cote-divoire-aip-securite-alimentaire-le-cilss-reunit-les-experts-regionaux-a-abidjan-pour-affiner-les-previsions-agricoles-2026-2027/",
+   "zone": "ci",
+   "id": "cilss-abidjan-previsions-agricoles-2026-2027"
   },
   {
    "ajoute": "2026-10-30T09:43:43Z",
