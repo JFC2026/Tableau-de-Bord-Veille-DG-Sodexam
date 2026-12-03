@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-03T06:21:08Z",
+ "exporte": "2026-12-03T10:20:42Z",
  "briefing": {
   "date": "2026-12-03",
-  "derniereCollecte": "2026-12-03T06:03:37Z",
-  "genereLe": "2026-12-03T06:03:37Z",
+  "derniereCollecte": "2026-12-03T10:03:20Z",
+  "genereLe": "2026-12-03T10:03:20Z",
   "points": [
    {
     "ids": [
@@ -55,12 +55,14 @@
     "ids": [
      "air-cote-divoire-deux-a319-supplementaires",
      "ue-liste-securite-aerienne-12-pays-africains",
-     "afraa-espace-aerien-route-libre-abidjan-addis"
+     "afraa-espace-aerien-route-libre-abidjan-addis",
+     "kenya-airways-seabury-investisseur-strategique",
+     "nigeria-jamaique-accord-services-aeriens"
     ],
-    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031. Sans communiqué de la compagnie à ce stade, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire ; le nombre de compagnies nommées (87 ou 89) est à vérifier auprès de la Commission. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan."
+    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars, en citant la hausse du carburant et le manque de pièces : une pression que subissent aussi les compagnies qui desservent FHB. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-03T10:00:00Z"
+  "prochaineCollecte": "2026-12-03T14:00:00Z"
  },
  "items": [
   {
@@ -1676,6 +1678,25 @@
    "id": "ghana-awa-kumasi-dement-evacuation-e190"
   },
   {
+   "ajoute": "2026-12-03T10:03:10Z",
+   "date": "2026-11-30",
+   "motscles": [
+    "Kenya Airways",
+    "carburant",
+    "financement",
+    "flotte"
+   ],
+   "priorite": "veille",
+   "resume": "Kenya Airways a mandaté le cabinet Seabury pour trouver un partenaire stratégique et lever jusqu'à 1,5 milliard de dollars en capital et dette. Sa perte avant impôt atteint 15 milliards de shillings kényans au premier semestre 2026, contre 12 milliards un an plus tôt. Le 26 novembre 2026, le conseil a annoncé un bénéfice annuel inférieur d'au moins 25 % à celui de 2025, en citant la hausse du carburant liée au conflit au Moyen-Orient et la pénurie de pièces détachées. La compagnie vise 30 avions opérationnels en mai 2027.",
+   "secteur": "aeronautique",
+   "sodexam": "Indirect. Le coût du carburant et l'immobilisation des flottes pèsent aussi sur les compagnies qui desservent FHB et les aéroports de l'intérieur : à garder en tête dans les projections de mouvements.",
+   "source": "Aviation Week",
+   "titre": "Kenya Airways cherche un investisseur stratégique et jusqu'à 1,5 milliard de dollars",
+   "url": "https://aviationweek.com/air-transport/airlines-lessors/kenya-airways-hires-seabury-find-strategic-investor",
+   "zone": "afrique",
+   "id": "kenya-airways-seabury-investisseur-strategique"
+  },
+  {
    "ajoute": "2026-11-21T18:02:32Z",
    "date": "2026-11-19",
    "motscles": [
@@ -1732,6 +1753,25 @@
    "url": "https://thewillnews.com/fg-approves-%E2%82%A645bn-to-strengthen-airport-defences-against-ebola-other-pathogens/",
    "zone": "afrique",
    "id": "nigeria-45-milliards-biosurveillance-aeroports"
+  },
+  {
+   "ajoute": "2026-12-03T10:03:10Z",
+   "date": "2026-12-03",
+   "motscles": [
+    "Nigeria",
+    "Jamaïque",
+    "accord aérien",
+    "Air Peace"
+   ],
+   "priorite": "veille",
+   "resume": "Le Nigeria et la Jamaïque ont signé le 1er décembre 2026 à Kingston un accord de services aériens. Il autorise jusqu'à sept vols passagers et trois vols cargo par semaine, ainsi que des partages de codes. Aucun vol direct ne relie aujourd'hui la Jamaïque à l'Afrique. Air Peace, déjà présente vers la Barbade et Antigua depuis Lagos, est citée comme candidate probable.",
+   "secteur": "aeronautique",
+   "sodexam": "Indirect. Illustre la concurrence des hubs ouest-africains sur les liaisons Afrique-Caraïbes ; à suivre pour le positionnement d'Abidjan.",
+   "source": "Aviation Week",
+   "titre": "Nigeria et Jamaïque signent un accord de services aériens après quinze ans de discussions",
+   "url": "https://aviationweek.com/air-transport/airports-networks/nigeria-jamaica-sign-air-services-accord-eye-nonstop-flights",
+   "zone": "afrique",
+   "id": "nigeria-jamaique-accord-services-aeriens"
   },
   {
    "ajoute": "2026-11-19T06:02:22Z",
