@@ -1,18 +1,19 @@
 {
- "exporte": "2026-12-03T14:21:10Z",
+ "exporte": "2026-12-03T18:20:52Z",
  "briefing": {
   "date": "2026-12-03",
-  "derniereCollecte": "2026-12-03T14:03:06Z",
-  "genereLe": "2026-12-03T10:03:20Z",
+  "derniereCollecte": "2026-12-03T18:03:42Z",
+  "genereLe": "2026-12-03T18:03:42Z",
   "points": [
    {
     "ids": [
+     "ebola-ci-exercice-simulation-fhb-inhp",
      "ebola-rdc-6000-deces-12254-cas",
      "ebola-africa-cdc-pas-sous-controle-11200-cas",
      "ebola-nigeria-fin-suivi-62-contacts",
      "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
     ],
-    "texte": "Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas, 3 387 guérisons), avec une progression rapide au Nord-Kivu et une riposte freinée par les attaques armées. Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire et le Kenya n'a plus de nouveau cas : le risque d'importation en Afrique de l'Ouest recule. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
+    "texte": "Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte à Ebola (cas suspect, isolement, transport, prise en charge). Le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas). Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire, et le risque d'importation en Afrique de l'Ouest recule. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
    },
    {
     "ids": [
@@ -62,7 +63,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars, en citant la hausse du carburant et le manque de pièces : une pression que subissent aussi les compagnies qui desservent FHB. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-03T18:00:00Z"
+  "prochaineCollecte": "2026-12-03T22:00:00Z"
  },
  "items": [
   {
@@ -452,6 +453,26 @@
    "url": "https://www.koaci.com/article/2026/10/29/cote-divoire/sante/cote-divoire-prevention-contre-ebola-le-gouvernement-renforce-son-dispositif-sanitaire-avec-un-don-de-6-milliards-de-fcfa-a-la-nouvelle-psp_202102.html",
    "zone": "ci",
    "id": "ebola-ci-don-6-milliards-psp-equipements"
+  },
+  {
+   "ajoute": "2026-12-03T18:03:42Z",
+   "date": "2026-12-02",
+   "motscles": [
+    "Ebola",
+    "exercice",
+    "INHP",
+    "FHB",
+    "RSI"
+   ],
+   "priorite": "haute",
+   "resume": "Le 2 décembre 2026, l'Institut national d'hygiène publique, par son centre d'opérations d'urgence de santé publique, a conduit à l'aéroport Félix-Houphouët-Boigny un exercice de simulation du dispositif national contre la maladie à virus Ebola. Le scénario part de l'arrivée d'un voyageur présentant des signes évocateurs, puis teste la détection, l'alerte, l'isolement, le transport sécurisé et la prise en charge dans une structure de référence. L'exercice s'inscrit dans l'approche « Une seule santé » et le RSI, face à la recrudescence de l'épidémie en RDC. Aucun chiffre ni enseignement n'est publié à ce stade.",
+   "secteur": "medecine",
+   "sodexam": "L'exercice se tient sur la plateforme concédée à AERIA. Il faut vérifier si la SODEXAM, en tant qu'autorité concédante, y a participé et obtenir le retour d'expérience de l'INHP pour caler la procédure aéroportuaire de gestion d'un cas suspect.",
+   "source": "AIP",
+   "titre": "Ebola : exercice de simulation de riposte à l'aéroport d'Abidjan, piloté par l'INHP",
+   "url": "https://www.aip.ci/cote-divoire-aip-securite-sanitaire-aux-frontieres-la-cote-divoire-teste-son-dispositif-de-riposte-contre-ebola-a-laeroport-felix-houphouet-boigny/",
+   "zone": "ci",
+   "id": "ebola-ci-exercice-simulation-fhb-inhp"
   },
   {
    "ajoute": "2026-10-26T11:28:00Z",
