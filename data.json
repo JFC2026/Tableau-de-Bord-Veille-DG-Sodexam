@@ -1,22 +1,13 @@
 {
- "exporte": "2026-12-03T22:21:00Z",
+ "exporte": "2026-12-04T06:20:51Z",
  "briefing": {
-  "date": "2026-12-03",
-  "derniereCollecte": "2026-12-03T22:02:43Z",
-  "genereLe": "2026-12-03T22:02:43Z",
+  "date": "2026-12-04",
+  "derniereCollecte": "2026-12-04T06:03:50Z",
+  "genereLe": "2026-12-04T06:03:50Z",
   "points": [
    {
     "ids": [
-     "ebola-ci-exercice-simulation-fhb-inhp",
-     "ebola-rdc-6000-deces-12254-cas",
-     "ebola-africa-cdc-pas-sous-controle-11200-cas",
-     "ebola-nigeria-fin-suivi-62-contacts",
-     "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
-    ],
-    "texte": "Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte à Ebola (cas suspect, isolement, transport, prise en charge). Le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas). Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire, et le risque d'importation en Afrique de l'Ouest recule. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
-   },
-   {
-    "ids": [
+     "afd-vigiclimm-2-50-millions-euros",
      "vigiclimm-cop31-antalya-bilan-23-milliards",
      "cacao-el-nino-note-sodexam-baisse-25",
      "koaci-super-el-nino-2026-2027-secteurs-vitaux",
@@ -29,7 +20,17 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. Le 19 novembre 2026, KOACI a repris ces chiffres sans citer de document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune et vérifier la source. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Le 16 novembre 2026, le DG a présenté VIGICLIMM à la COP31 (85 % du prêt AFD décaissé, 27 stations) : à reprendre dans le programme A et les dossiers FVC et SOFF. Du 2 au 4 décembre 2026, le CILSS valide à Abidjan les prévisions agricoles 2026-2027 : vérifier que les prévisions de la DMN y sont prises en compte."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés) : calendrier de mise en vigueur et périmètre à vérifier, et lien à faire avec le programme A des dossiers FVC et SOFF. Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. KOACI a repris ces chiffres sans document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Du 2 au 4 décembre 2026, le CILSS valide à Abidjan les prévisions agricoles : vérifier que celles de la DMN y sont prises en compte."
+   },
+   {
+    "ids": [
+     "ebola-ci-exercice-simulation-fhb-inhp",
+     "ebola-rdc-6000-deces-12254-cas",
+     "ebola-africa-cdc-pas-sous-controle-11200-cas",
+     "ebola-nigeria-fin-suivi-62-contacts",
+     "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
+    ],
+    "texte": "Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte à Ebola (cas suspect, isolement, transport, prise en charge). Le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Le 30 novembre 2026, l'ONU a rapporté plus de 6 000 décès en RDC (12 254 cas). Le Nigeria a clos le 13 novembre 2026 le suivi de ses 62 contacts sans cas secondaire, et le risque d'importation en Afrique de l'Ouest recule. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
    },
    {
     "ids": [
@@ -61,10 +62,10 @@
      "kenya-airways-seabury-investisseur-strategique",
      "nigeria-jamaique-accord-services-aeriens"
     ],
-    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars, en citant la hausse du carburant et le manque de pièces : une pression que subissent aussi les compagnies qui desservent FHB. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
+    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-04T06:00:00Z"
+  "prochaineCollecte": "2026-12-04T10:00:00Z"
  },
  "items": [
   {
@@ -104,6 +105,26 @@
    "url": "https://corporate.airfrance.com/en/news/air-france-and-air-cote-divoire-strengthen-their-strategic-partnership-codeshare-agreement",
    "zone": "ci",
    "id": "af-hf-codeshare"
+  },
+  {
+   "ajoute": "2026-12-04T06:03:41Z",
+   "date": "2026-12-03",
+   "motscles": [
+    "VIGICLIMM 2",
+    "AFD",
+    "radars météo",
+    "alerte précoce",
+    "SODEXAM"
+   ],
+   "priorite": "haute",
+   "resume": "Deux accords de financement de l'AFD, d'un total de 90 millions d'euros (environ 60 milliards FCFA), ont été signés à Abidjan le 3 décembre 2026. Le second, de 50 millions d'euros, finance VIGICLIMM 2, mis en œuvre par la SODEXAM avec l'expertise de l'OMM : nouvelles stations, radars météo et alerte précoce aux inondations, avec plus de 700 000 riverains visés. Le premier, de 40 millions d'euros, finance le projet de mobilité urbaine MAMBO à Bouaké.",
+   "secteur": "meteorologie",
+   "sodexam": "C'est le prolongement du projet VIGICLIMM en cours. Il faut vérifier le calendrier de mise en vigueur, le périmètre des radars et stations, et l'articulation avec le programme A des dossiers FVC et SOFF.",
+   "source": "KOACI",
+   "titre": "AFD : 50 millions d'euros signés pour VIGICLIMM 2, porté par la SODEXAM",
+   "url": "https://www.koaci.com/article/2026/12/03/cote-divoire/economie/cote-divoire-60-milliards-fcfa-de-lafd-pour-accelerer-la-mobilite-urbaine-et-renforcer-la-securite-climatique_203298.html",
+   "zone": "ci",
+   "id": "afd-vigiclimm-2-50-millions-euros"
   },
   {
    "ajoute": "2026-12-02T22:05:09Z",
