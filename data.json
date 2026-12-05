@@ -1,18 +1,18 @@
 {
- "exporte": "2026-12-05T18:21:06Z",
+ "exporte": "2026-12-05T22:20:49Z",
  "briefing": {
   "date": "2026-12-05",
-  "derniereCollecte": "2026-12-05T18:02:33Z",
-  "genereLe": "2026-12-05T18:02:33Z",
+  "derniereCollecte": "2026-12-05T22:03:08Z",
+  "genereLe": "2026-12-05T22:03:08Z",
   "points": [
    {
     "ids": [
+     "omm-el-nino-record-jusqu-en-mars-2027",
      "afd-vigiclimm-2-50-millions-euros",
      "vigiclimm-cop31-antalya-bilan-23-milliards",
      "cacao-el-nino-note-sodexam-baisse-25",
      "koaci-super-el-nino-2026-2027-secteurs-vitaux",
      "omm-etat-climat-cop31-147c-el-nino-decembre",
-     "omm-cop31-programme-alerte-precoce",
      "omm-alerte-precoce-afrique-lacune-ouest-centrale",
      "omm-el-nino-record",
      "sodexam-saison-deficitaire",
@@ -20,7 +20,7 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés) : calendrier de mise en vigueur et périmètre à vérifier, et lien à faire avec le programme A des dossiers FVC et SOFF. Le 11 novembre 2026, Reuters a cité une note de la SODEXAM : cacao en baisse de 21 % à 25 % en 2026-2027 et pluies annuelles en recul de 10 % à 27 % si El Niño est aussi intense que prévu. KOACI a repris ces chiffres sans document d'origine : la DIRCOM et la DMN doivent fixer une ligne commune. Le 12 novembre 2026, l'OMM a précisé que moins de la moitié des sinistrés d'Afrique de l'Ouest et centrale reçoivent une alerte, et que El Niño durera au moins jusqu'en février 2027. Du 2 au 4 décembre 2026, le CILSS a validé à Abidjan les prévisions agricoles : vérifier que celles de la DMN y sont prises en compte."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés) : calendrier de mise en vigueur et périmètre à vérifier, et lien à faire avec le programme A des dossiers FVC et SOFF. Le même jour, l'OMM a publié sa mise à jour d'El Niño : anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, épisode maintenu jusqu'en mars 2027 avec une probabilité proche de 100 %. La DMN peut caler son suivi et le bilan de saison de janvier sur ce calendrier. Le 11 novembre 2026, Reuters a cité une note de la SODEXAM (cacao en baisse de 21 % à 25 %, pluies annuelles en recul de 10 % à 27 %) : la DIRCOM et la DMN doivent fixer une ligne commune. Du 2 au 4 décembre 2026, le CILSS a validé à Abidjan les prévisions agricoles : vérifier que celles de la DMN y sont prises en compte."
    },
    {
     "ids": [
@@ -66,7 +66,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-05T22:00:00Z"
+  "prochaineCollecte": "2026-12-06T06:00:00Z"
  },
  "items": [
   {
@@ -1895,6 +1895,26 @@
    "url": "https://www.miragenews.com/wmo-details-activities-at-cop31-1771940/",
    "zone": "monde",
    "id": "omm-cop31-programme-alerte-precoce"
+  },
+  {
+   "ajoute": "2026-12-05T22:03:01Z",
+   "date": "2026-12-03",
+   "motscles": [
+    "El Niño",
+    "OMM",
+    "prévision saisonnière",
+    "2027",
+    "DMN"
+   ],
+   "priorite": "haute",
+   "resume": "Dans sa mise à jour de novembre, publiée sur son site le 3 décembre 2026, l'OMM prévoit une anomalie moyenne de +3,6 °C des eaux du Pacifique équatorial centre et est de décembre 2026 à février 2027, soit environ +3,7 °C en décembre, +3,8 °C en janvier et +3,4 °C en février. L'épisode persiste jusqu'en mars 2027 avec une probabilité proche de 100 %, 90 % pour février-avril et 80 % pour mars-mai. Certaines eaux sous la surface dépassent la moyenne de plus de 8 °C. La page ne donne pas de prévision propre à l'Afrique de l'Ouest et renvoie à la mise à jour saisonnière globale décembre-février. Elle précise les chiffres de novembre déjà suivis (anomalie de 3,8 °C annoncée le 12 novembre).",
+   "secteur": "meteorologie",
+   "sodexam": "La durée annoncée donne un cadre jusqu'à mars-mai 2027 pour le suivi de la DMN et le bilan de saison prévu en janvier. À vérifier : la lecture régionale de la mise à jour saisonnière de l'OMM, pour la caler avec la prévision publiée par la SODEXAM et les dossiers FVC et SOFF.",
+   "source": "OMM",
+   "titre": "OMM : El Niño record attendu jusqu'en mars 2027, pic en décembre et janvier",
+   "url": "https://wmo.int/media/news/record-breaking-el-nino-set-continue-until-least-march-2027",
+   "zone": "monde",
+   "id": "omm-el-nino-record-jusqu-en-mars-2027"
   },
   {
    "ajoute": "2026-10-26T11:28:00Z",
