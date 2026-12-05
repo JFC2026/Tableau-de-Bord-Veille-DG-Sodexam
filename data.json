@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-05T14:20:50Z",
+ "exporte": "2026-12-05T18:21:06Z",
  "briefing": {
   "date": "2026-12-05",
-  "derniereCollecte": "2026-12-05T14:02:53Z",
-  "genereLe": "2026-12-05T06:02:17Z",
+  "derniereCollecte": "2026-12-05T18:02:33Z",
+  "genereLe": "2026-12-05T18:02:33Z",
   "points": [
    {
     "ids": [
@@ -60,12 +60,13 @@
      "ue-liste-securite-aerienne-12-pays-africains",
      "afraa-espace-aerien-route-libre-abidjan-addis",
      "kenya-airways-seabury-investisseur-strategique",
-     "nigeria-jamaique-accord-services-aeriens"
+     "nigeria-jamaique-accord-services-aeriens",
+     "iata-octobre-2026-afrique-trafic-international-6-5"
     ],
-    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
+    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-05T18:00:00Z"
+  "prochaineCollecte": "2026-12-05T22:00:00Z"
  },
  "items": [
   {
@@ -1720,6 +1721,25 @@
    "url": "https://www.ghanaweb.com/GhanaHomePage/business/AWA-debunks-Kumasi-Airport-evacuation-reports-says-aircraft-was-on-demonstration-flight-2060308",
    "zone": "afrique",
    "id": "ghana-awa-kumasi-dement-evacuation-e190"
+  },
+  {
+   "ajoute": "2026-12-05T18:02:30Z",
+   "date": "2026-12-02",
+   "motscles": [
+    "IATA",
+    "trafic",
+    "Afrique",
+    "coefficient de remplissage"
+   ],
+   "priorite": "veille",
+   "resume": "Selon les chiffres IATA d'octobre 2026, publiés le 30 novembre, le trafic international des compagnies africaines augmente de 6,5 % sur un an, pour une capacité en hausse de 7,2 %. Le coefficient de remplissage international recule de 0,5 point, à 73,7 %. Le marché africain total, domestique compris, progresse de 3,1 %. Le trafic mondial baisse de 0,3 %, troisième mois de recul consécutif, et l'Afrique pèse 2,2 % du trafic mondial.",
+   "secteur": "aeronautique",
+   "sodexam": "Indicateur indirect : la demande africaine reste solide, ce qui va dans le sens des projections de mouvements à FHB et dans les aéroports de l'intérieur. Les prix du pétrole, cités par l'IATA, pèsent en revanche sur la marge des compagnies qui nous desservent.",
+   "source": "ATTA (données IATA)",
+   "titre": "IATA : le trafic international des compagnies africaines progresse de 6,5 % en octobre 2026",
+   "url": "https://atta.travel/resource/african-airlines-buck-global-slowdown-with-6-5-international-growth.html",
+   "zone": "afrique",
+   "id": "iata-octobre-2026-afrique-trafic-international-6-5"
   },
   {
    "ajoute": "2026-12-03T10:03:10Z",
