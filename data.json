@@ -1,8 +1,8 @@
 {
- "exporte": "2026-12-05T22:20:49Z",
+ "exporte": "2026-12-06T06:21:02Z",
  "briefing": {
   "date": "2026-12-05",
-  "derniereCollecte": "2026-12-05T22:03:08Z",
+  "derniereCollecte": "2026-12-06T06:02:32Z",
   "genereLe": "2026-12-05T22:03:08Z",
   "points": [
    {
@@ -66,7 +66,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-06T06:00:00Z"
+  "prochaineCollecte": "2026-12-06T10:00:00Z"
  },
  "items": [
   {
@@ -1779,24 +1779,6 @@
    "url": "https://www.koaci.com/article/2026/11/19/cote-divoire/societe/cote-divoire-agriculture-eau-energie-sante-le-super-el-nino-2026-2027-annonce-une-periode-a-haut-risque-et-menace-tous-les-secteurs-vitaux_202796.html",
    "zone": "ci",
    "id": "koaci-super-el-nino-2026-2027-secteurs-vitaux"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-06",
-   "motscles": [
-    "accident",
-    "Nigeria",
-    "plan d'urgence"
-   ],
-   "priorite": "haute",
-   "resume": "L'appareil, qui reliait Benin City à Lagos, a disparu des radars le 5 octobre près d'Igbokoda, dans l'État d'Ondo. Les 25 passagers et 7 membres d'équipage ont péri. Une enquête est ouverte, aucune cause n'a été communiquée.",
-   "secteur": "aeronautique",
-   "sodexam": "Rappel pour les plans d'urgence d'aéroport : l'Annexe 14 demande un exercice général au moins tous les deux ans. Vérifier les dates des derniers exercices sur chaque plateforme.",
-   "source": "APAnews",
-   "titre": "Nigeria : un ATR 42 de l'armée de l'air s'écrase, 32 morts",
-   "url": "https://fr.apanews.net/society/nigeria-32-morts-dans-le-crash-dun-avion-militaire/",
-   "zone": "afrique",
-   "id": "naf-atr-crash"
   },
   {
    "ajoute": "2026-10-29T08:43:58Z",
