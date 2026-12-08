@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-08T15:20:46Z",
+ "exporte": "2026-12-08T18:20:55Z",
  "briefing": {
   "date": "2026-12-08",
-  "derniereCollecte": "2026-12-08T14:02:28Z",
-  "genereLe": "2026-12-08T14:02:28Z",
+  "derniereCollecte": "2026-12-08T18:02:31Z",
+  "genereLe": "2026-12-08T18:02:31Z",
   "points": [
    {
     "ids": [
@@ -60,18 +60,19 @@
    },
    {
     "ids": [
+     "iata-perspectives-2027-afrique-perte-nette",
      "air-cote-divoire-deux-a319-supplementaires",
+     "iata-octobre-2026-afrique-trafic-international-6-5",
+     "oag-afrique-sieges-decembre-2026-top10",
      "ue-liste-securite-aerienne-12-pays-africains",
      "afraa-espace-aerien-route-libre-abidjan-addis",
      "kenya-airways-seabury-investisseur-strategique",
-     "nigeria-jamaique-accord-services-aeriens",
-     "iata-octobre-2026-afrique-trafic-international-6-5",
-     "oag-afrique-sieges-decembre-2026-top10"
+     "nigeria-jamaique-accord-services-aeriens"
     ],
-    "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Selon OAG (4 décembre 2026), la capacité programmée en Afrique atteint 27,2 millions de sièges en décembre, Lagos et Addis-Abeba gagnant du poids, sans Abidjan dans le top 10. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
+    "texte": "Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, la plus forte hausse mondiale, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (capacité +5,3 %, demande +4,3 %, carburant record) : à intégrer avec prudence dans les hypothèses de trafic de FHB et de l'intérieur. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel. Selon OAG (4 décembre 2026), la capacité programmée en Afrique atteint 27,2 millions de sièges en décembre, sans Abidjan dans le top 10. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars."
    }
   ],
-  "prochaineCollecte": "2026-12-08T18:00:00Z"
+  "prochaineCollecte": "2026-12-08T22:00:00Z"
  },
  "items": [
   {
@@ -1824,6 +1825,26 @@
    "url": "https://atta.travel/resource/african-airlines-buck-global-slowdown-with-6-5-international-growth.html",
    "zone": "afrique",
    "id": "iata-octobre-2026-afrique-trafic-international-6-5"
+  },
+  {
+   "ajoute": "2026-12-08T18:02:25Z",
+   "date": "2026-12-08",
+   "motscles": [
+    "IATA",
+    "perspectives 2027",
+    "trafic Afrique",
+    "carburant",
+    "rentabilité"
+   ],
+   "priorite": "veille",
+   "resume": "Lors de son Global Media Day à Genève, l'IATA a indiqué le 8 décembre 2026 que le trafic passagers africain progresse de 6,8 % en 2026, la plus forte hausse mondiale. Pour 2027, elle prévoit une perte nette cumulée de 0,1 milliard de dollars pour les compagnies africaines : la capacité augmenterait de 5,3 % pour une demande en hausse de 4,3 %, ce qui pèserait sur les rendements. L'IATA cite le carburéacteur à des niveaux records et la faiblesse des monnaies locales. L'article ne traite ni de l'Afrique de l'Ouest ni de la Côte d'Ivoire.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect : une demande solide mais des compagnies fragilisées peuvent ralentir l'ouverture de nouvelles lignes vers Abidjan et l'intérieur. À prendre en compte dans les hypothèses de trafic et de redevances, et à confirmer avec le communiqué complet de l'IATA.",
+   "source": "Africanews (IATA)",
+   "titre": "IATA : l'Afrique croît de 6,8 % en 2026 mais les compagnies seraient en perte en 2027",
+   "url": "https://www.africanews.com/2026/12/08/iata-says-africas-passenger-market-will-continue-to-expand-in-2027/",
+   "zone": "afrique",
+   "id": "iata-perspectives-2027-afrique-perte-nette"
   },
   {
    "ajoute": "2026-12-03T10:03:10Z",
