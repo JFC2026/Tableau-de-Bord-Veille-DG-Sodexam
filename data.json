@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-08T18:20:55Z",
+ "exporte": "2026-12-08T22:20:49Z",
  "briefing": {
   "date": "2026-12-08",
-  "derniereCollecte": "2026-12-08T18:02:31Z",
-  "genereLe": "2026-12-08T18:02:31Z",
+  "derniereCollecte": "2026-12-08T22:02:18Z",
+  "genereLe": "2026-12-08T22:02:18Z",
   "points": [
    {
     "ids": [
@@ -60,6 +60,8 @@
    },
    {
     "ids": [
+     "anac-easa-atelier-programme-national-saf",
+     "ci-saf-manioc-2029",
      "iata-perspectives-2027-afrique-perte-nette",
      "air-cote-divoire-deux-a319-supplementaires",
      "iata-octobre-2026-afrique-trafic-international-6-5",
@@ -69,10 +71,10 @@
      "kenya-airways-seabury-investisseur-strategique",
      "nigeria-jamaique-accord-services-aeriens"
     ],
-    "texte": "Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, la plus forte hausse mondiale, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (capacité +5,3 %, demande +4,3 %, carburant record) : à intégrer avec prudence dans les hypothèses de trafic de FHB et de l'intérieur. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel. Selon OAG (4 décembre 2026), la capacité programmée en Afrique atteint 27,2 millions de sièges en décembre, sans Abidjan dans le top 10. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC réunit à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (carburant record) : à intégrer avec prudence dans les hypothèses de trafic. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel. Selon OAG (4 décembre 2026), Abidjan n'est pas dans le top 10 africain des sièges programmés en décembre."
    }
   ],
-  "prochaineCollecte": "2026-12-08T22:00:00Z"
+  "prochaineCollecte": "2026-12-09T06:00:00Z"
  },
  "items": [
   {
@@ -228,6 +230,26 @@
    "url": "https://www.koaci.com/article/2026/11/21/cote-divoire/economie/cote-divoire-air-cote-divoire-renforce-sa-flotte-avec-deux-airbus-a319-supplementaires_202892.html",
    "zone": "ci",
    "id": "air-cote-divoire-deux-a319-supplementaires"
+  },
+  {
+   "ajoute": "2026-12-08T22:02:10Z",
+   "date": "2026-12-08",
+   "motscles": [
+    "SAF",
+    "ANAC",
+    "EASA",
+    "manioc",
+    "comité national"
+   ],
+   "priorite": "haute",
+   "resume": "L'ANAC a ouvert le 8 décembre 2026 à Abidjan, avec l'appui de l'EASA, un atelier sur le programme national de mise en œuvre des carburants d'aviation durables, qui se termine le 10 décembre. Deux filières sont retenues : le co-traitement de charges agricoles et les résidus de manioc. L'atelier doit produire un programme validé, avec actions prioritaires, projets pilotes, indicateurs et un comité national de suivi. Ce texte donne suite à l'étude de faisabilité de septembre déjà suivie. L'article ne donne aucun chiffre.",
+   "secteur": "aeronautique",
+   "sodexam": "Le comité national à venir est le lieu où la SODEXAM peut faire valoir FHB et les besoins d'avitaillement de l'intérieur, en cohérence avec le PSED 2026-2035. À vérifier avec l'ANAC : si la SODEXAM est invitée à l'atelier et à ce comité.",
+   "source": "AIP",
+   "titre": "ANAC et EASA ouvrent l'atelier du programme national sur les carburants d'aviation durables",
+   "url": "https://www.aip.ci/cote-divoire-aip-transport-aerien-lanac-prepare-une-feuille-de-route-pour-developper-les-carburants-daviation-durables/",
+   "zone": "ci",
+   "id": "anac-easa-atelier-programme-national-saf"
   },
   {
    "ajoute": "2026-11-17T10:02:45Z",
