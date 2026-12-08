@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-07T22:20:58Z",
+ "exporte": "2026-12-08T06:20:50Z",
  "briefing": {
-  "date": "2026-12-07",
-  "derniereCollecte": "2026-12-07T22:02:17Z",
-  "genereLe": "2026-12-07T10:02:37Z",
+  "date": "2026-12-08",
+  "derniereCollecte": "2026-12-08T06:02:25Z",
+  "genereLe": "2026-12-08T06:02:25Z",
   "points": [
    {
     "ids": [
@@ -24,6 +24,7 @@
    },
    {
     "ids": [
+     "ebola-africa-cdc-12515-cas-nigeria-kenya-fin",
      "ebola-ci-exercice-simulation-fhb-inhp",
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas",
@@ -31,7 +32,7 @@
      "ebola-nigeria-fin-suivi-62-contacts",
      "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
     ],
-    "texte": "Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte à Ebola (cas suspect, isolement, transport, prise en charge). Le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Selon un relevé du 1er décembre 2026 relayé par l'ACP le 4 décembre, la RDC compte environ 12 484 cas confirmés et 6 162 décès, dans huit provinces. Le Kenya reste à 9 cas et le Nigeria à un cas évacué en Suisse, dont le suivi de 62 contacts a été clos le 13 novembre 2026 sans cas secondaire. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
+    "texte": "Le 3 décembre 2026, l'Africa CDC comptait 12 515 cas confirmés et 6 166 décès en RDC, seul pays à transmission active. Elle envisage de déclarer l'épidémie terminée au Nigeria le 7 décembre, et le compte à rebours du Kenya s'achève le 23 décembre. À confirmer auprès de l'OMS avant tout usage. Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte à Ebola : le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Le dispositif de FHB est à maintenir, tout changement étant soumis à l'avis de l'INHP."
    },
    {
     "ids": [
@@ -68,7 +69,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Selon OAG (4 décembre 2026), la capacité programmée en Afrique atteint 27,2 millions de sièges en décembre, Lagos et Addis-Abeba gagnant du poids, sans Abidjan dans le top 10. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-08T06:00:00Z"
+  "prochaineCollecte": "2026-12-08T10:00:00Z"
  },
  "items": [
   {
@@ -324,6 +325,26 @@
    "url": "https://africasustainabilitymatters.com/?p=28244",
    "zone": "afrique",
    "id": "cop31-afrique-financement-adaptation-differend"
+  },
+  {
+   "ajoute": "2026-12-08T06:02:15Z",
+   "date": "2026-12-05",
+   "motscles": [
+    "Ebola",
+    "Africa CDC",
+    "Nigeria",
+    "Kenya",
+    "RDC"
+   ],
+   "priorite": "veille",
+   "resume": "Selon le point de presse de l'Africa CDC du 3 décembre 2026, relayé par Xinhua le 5 décembre, l'épidémie de souche Bundibugyo compte 12 515 cas confirmés, 6 166 décès et 3 501 guérisons, soit une létalité de 49,3 %. La RDC reste le seul pays à transmission active, dans 45 des 69 zones de santé touchées. L'Africa CDC envisage de déclarer l'épidémie terminée au Nigeria le 7 décembre en l'absence de nouveau cas, et le compte à rebours du Kenya s'achève le 23 décembre. Ces chiffres actualisent le relevé du 1er décembre déjà en base.",
+   "secteur": "medecine",
+   "sodexam": "Les deux pays reliés à Abidjan par des vols réguliers sortiraient de la liste des foyers d'ici fin décembre, mais la RDC reste active. Aucun allègement du dispositif sanitaire de FHB sans avis de l'INHP, et la fin officielle de l'épidémie au Nigeria est à confirmer auprès de l'OMS avant tout usage.",
+   "source": "China Daily (Xinhua)",
+   "titre": "Ebola : 12 515 cas selon l'Africa CDC, fin d'épidémie possible au Nigeria le 7 décembre",
+   "url": "https://www.chinadailyhk.com/hk/article/643774",
+   "zone": "afrique",
+   "id": "ebola-africa-cdc-12515-cas-nigeria-kenya-fin"
   },
   {
    "ajoute": "2026-11-02T17:56:58Z",
