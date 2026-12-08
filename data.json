@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-08T10:20:46Z",
+ "exporte": "2026-12-08T14:20:43Z",
  "briefing": {
   "date": "2026-12-08",
-  "derniereCollecte": "2026-12-08T10:02:10Z",
-  "genereLe": "2026-12-08T10:02:10Z",
+  "derniereCollecte": "2026-12-08T14:02:28Z",
+  "genereLe": "2026-12-08T14:02:28Z",
   "points": [
    {
     "ids": [
@@ -24,6 +24,7 @@
    },
    {
     "ids": [
+     "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
      "ebola-africa-cdc-12515-cas-nigeria-kenya-fin",
      "ebola-ci-exercice-simulation-fhb-inhp",
@@ -33,7 +34,7 @@
      "ebola-nigeria-fin-suivi-62-contacts",
      "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
     ],
-    "texte": "Le 7 décembre 2026, selon KOACI, le Nigeria s'est déclaré exempt d'Ebola après 42 jours sans nouveau cas ; l'organisme émetteur n'est pas nommé, la confirmation de l'OMS ou de l'Africa CDC reste à obtenir. Le Kenya doit finir son compte à rebours le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte : le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Aucun allègement du dispositif de FHB sans avis de l'INHP."
+    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie au Nigeria après 42 jours sans nouveau cas, ce que KOACI avait annoncé le même jour sans nommer l'émetteur ; les 62 contacts n'ont donné aucun cas secondaire. Le Kenya doit finir son compte à rebours le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte : le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Aucun allègement du dispositif de FHB sans avis de l'INHP."
    },
    {
     "ids": [
@@ -70,7 +71,7 @@
     "texte": "Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués (flotte de 16 avions) et vise 35 destinations en 2031, à confirmer avant tout usage officiel ; la hausse des mouvements est à intégrer dans les projections de FHB et des aéroports de l'intérieur. Selon l'IATA (données d'octobre 2026, publiées le 30 novembre), le trafic international des compagnies africaines progresse de 6,5 % sur un an, contre un recul mondial de 0,3 %. Selon OAG (4 décembre 2026), la capacité programmée en Afrique atteint 27,2 millions de sièges en décembre, Lagos et Addis-Abeba gagnant du poids, sans Abidjan dans le top 10. Le 27 novembre 2026, l'AFRAA a indiqué que les routes à trajectoire libre en Afrique de l'Ouest et centrale passent de 37 à 47, dont Addis-Abeba–Abidjan. Le 30 novembre 2026, Aviation Week a rapporté que Kenya Airways cherche un investisseur et jusqu'à 1,5 milliard de dollars. Le 17 novembre 2026, OkayAfrica a rapporté que l'UE maintient 12 pays africains sur sa liste de sécurité aérienne, sans la Côte d'Ivoire."
    }
   ],
-  "prochaineCollecte": "2026-12-08T14:00:00Z"
+  "prochaineCollecte": "2026-12-08T18:00:00Z"
  },
  "items": [
   {
@@ -990,6 +991,26 @@
    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/11/05/uk-doctor-with-ebola-evacuated-from-congo-to-london-for-treatment",
    "zone": "monde",
    "id": "ebola-medecin-britannique-evacue-londres"
+  },
+  {
+   "ajoute": "2026-12-08T14:02:16Z",
+   "date": "2026-12-07",
+   "motscles": [
+    "Ebola",
+    "Nigeria",
+    "Africa CDC",
+    "fin d'épidémie",
+    "RSI"
+   ],
+   "priorite": "veille",
+   "resume": "Le 7 décembre 2026, l'Africa CDC salue le Nigeria déclaré exempt d'Ebola après 42 jours consécutifs sans nouveau cas confirmé. Le seul cas, importé de souche Bundibugyo, avait été confirmé à Abuja le 20 octobre. Les 62 contacts ont terminé leurs 21 jours de suivi, sans cas secondaire, sans infection de soignant et sans décès. La page ne nomme pas l'autorité qui a prononcé la fin. L'agence rappelle que l'épidémie continue en RDC et demande aux États de l'UA de rester vigilants. Elle confirme l'information de KOACI du même jour, dont l'émetteur n'était pas cité.",
+   "secteur": "medecine",
+   "sodexam": "La fin de l'épidémie au Nigeria est désormais confirmée par l'Africa CDC. La RDC reste active : tout allègement du dispositif de FHB passe par l'avis de l'INHP, et l'OMS peut encore être sollicitée pour la confirmation formelle.",
+   "source": "Africa CDC",
+   "titre": "Ebola : l'Africa CDC déclare le Nigeria exempt, 62 contacts sans cas secondaire",
+   "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
+   "zone": "afrique",
+   "id": "ebola-nigeria-africa-cdc-confirme-fin-epidemie"
   },
   {
    "ajoute": "2026-11-01T12:43:46Z",
