@@ -1,15 +1,16 @@
 {
- "exporte": "2026-12-09T10:20:46Z",
+ "exporte": "2026-12-09T14:21:00Z",
  "briefing": {
   "date": "2026-12-09",
-  "derniereCollecte": "2026-12-09T10:02:20Z",
-  "genereLe": "2026-12-09T06:02:29Z",
+  "derniereCollecte": "2026-12-09T14:02:46Z",
+  "genereLe": "2026-12-09T14:02:46Z",
   "points": [
    {
     "ids": [
      "omm-el-nino-record-jusqu-en-mars-2027",
      "afd-vigiclimm-2-50-millions-euros",
      "vigiclimm-cop31-antalya-bilan-23-milliards",
+     "cop31-bilan-sans-accord-adaptation-afrique",
      "cacao-el-nino-note-sodexam-baisse-25",
      "koaci-super-el-nino-2026-2027-secteurs-vitaux",
      "omm-etat-climat-cop31-147c-el-nino-decembre",
@@ -20,7 +21,7 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés) : calendrier de mise en vigueur et périmètre à vérifier, et lien à faire avec le programme A des dossiers FVC et SOFF. Le même jour, l'OMM a publié sa mise à jour d'El Niño : anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, épisode maintenu jusqu'en mars 2027 avec une probabilité proche de 100 %. La DMN peut caler son suivi et le bilan de saison de janvier sur ce calendrier. Le 11 novembre 2026, Reuters a cité une note de la SODEXAM (cacao en baisse de 21 % à 25 %, pluies annuelles en recul de 10 % à 27 %) : la DIRCOM et la DMN doivent fixer une ligne commune. Du 2 au 4 décembre 2026, le CILSS a validé à Abidjan les prévisions agricoles : vérifier que celles de la DMN y sont prises en compte."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés) : calendrier de mise en vigueur et périmètre à vérifier, et lien à faire avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026) : les dossiers FVC et SOFF ne peuvent pas compter sur un apport nouveau issu de la conférence. Le 3 décembre 2026, l'OMM a publié sa mise à jour d'El Niño : anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, épisode maintenu jusqu'en mars 2027 avec une probabilité proche de 100 %. La DMN peut caler son suivi et le bilan de saison de janvier sur ce calendrier. Le 11 novembre 2026, Reuters a cité une note de la SODEXAM (cacao en baisse de 21 % à 25 %, pluies annuelles en recul de 10 % à 27 %) : la DIRCOM et la DMN doivent fixer une ligne commune."
    },
    {
     "ids": [
@@ -74,7 +75,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC réunit à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (carburant record) : à intégrer avec prudence dans les hypothèses de trafic. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel. Selon OAG (4 décembre 2026), Abidjan n'est pas dans le top 10 africain des sièges programmés en décembre."
    }
   ],
-  "prochaineCollecte": "2026-12-09T14:00:00Z"
+  "prochaineCollecte": "2026-12-09T18:00:00Z"
  },
  "items": [
   {
@@ -350,6 +351,26 @@
    "url": "https://africasustainabilitymatters.com/?p=28244",
    "zone": "afrique",
    "id": "cop31-afrique-financement-adaptation-differend"
+  },
+  {
+   "ajoute": "2026-12-09T14:02:34Z",
+   "date": "2026-12-08",
+   "motscles": [
+    "COP31",
+    "financement adaptation",
+    "Fonds d'adaptation",
+    "pertes et dommages",
+    "COP 2027"
+   ],
+   "priorite": "veille",
+   "resume": "Selon une dépêche AIP du 8 décembre 2026, la COP31 d'Antalya s'est achevée sans accord majeur sur la sortie des énergies fossiles ni sur le financement de l'adaptation. Des propositions chiffrées, dont une de 120 milliards de dollars, ont été retirées. Le 4 décembre, lors d'un webinaire, Cheikh Mbow, du Centre de suivi écologique du Sénégal, a demandé aux 54 États de l'Union africaine de former un bloc pour la COP de 2027 sur le continent. Il cite un fonds pertes et dommages sous-doté et un plafond par pays du Fonds d'adaptation relevé de 10 à 25 millions de dollars. Cet article donne la suite de l'ouverture de la COP31 déjà suivie.",
+   "secteur": "meteorologie",
+   "sodexam": "Sans accord sur l'adaptation, les dossiers FVC, SOFF et le programme A ne peuvent pas compter sur un financement nouveau issu de la COP31. Il faudrait vérifier ce que le relèvement du plafond du Fonds d'adaptation change pour une demande portée par l'État ivoirien. La dépêche ne traite pas d'alerte précoce.",
+   "source": "AIP",
+   "titre": "COP31 close sans accord sur l'adaptation : les Africains appelés à former un bloc pour 2027",
+   "url": "https://www.aip.ci/cote-divoire-aip-inter-les-etats-membres-de-lunion-africaine-appeles-a-batir-un-bloc-pour-lagenda-climatique-de-la-cop-2027-sur-le-continent/",
+   "zone": "afrique",
+   "id": "cop31-bilan-sans-accord-adaptation-afrique"
   },
   {
    "ajoute": "2026-12-08T06:02:15Z",
