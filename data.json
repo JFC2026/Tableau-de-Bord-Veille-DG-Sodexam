@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-10T10:20:54Z",
+ "exporte": "2026-12-10T14:20:49Z",
  "briefing": {
   "date": "2026-12-10",
-  "derniereCollecte": "2026-12-10T10:02:27Z",
-  "genereLe": "2026-12-10T06:02:15Z",
+  "derniereCollecte": "2026-12-10T14:02:48Z",
+  "genereLe": "2026-12-10T14:02:48Z",
   "points": [
    {
     "ids": [
@@ -64,6 +64,7 @@
      "anac-easa-atelier-programme-national-saf",
      "ci-saf-manioc-2029",
      "iata-perspectives-2027-afrique-perte-nette",
+     "ethiopian-air-mozambique-contrat-gestion",
      "air-cote-divoire-deux-a319-supplementaires",
      "iata-octobre-2026-afrique-trafic-international-6-5",
      "oag-afrique-sieges-decembre-2026-top10",
@@ -72,10 +73,10 @@
      "kenya-airways-seabury-investisseur-strategique",
      "nigeria-jamaique-accord-services-aeriens"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC réunit à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (carburant record) : à intégrer avec prudence dans les hypothèses de trafic. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel. Selon OAG (4 décembre 2026), Abidjan n'est pas dans le top 10 africain des sièges programmés en décembre."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC réunit à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (carburant record) : à intégrer avec prudence dans les hypothèses de trafic. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital : son poids grandit sur les correspondances africaines. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel."
    }
   ],
-  "prochaineCollecte": "2026-12-10T14:00:00Z"
+  "prochaineCollecte": "2026-12-10T18:00:00Z"
  },
  "items": [
   {
@@ -1697,6 +1698,25 @@
    "url": "https://www.aip.ci/cote-divoire-aip-long-espoir-handicap-mobilise-les-acteurs-du-transport-aerien-pour-une-meilleure-prise-en-compte-des-personnes-a-mobilite-reduite/",
    "zone": "ci",
    "id": "espoir-handicap-panel-transport-aerien-pmr"
+  },
+  {
+   "ajoute": "2026-12-10T14:02:38Z",
+   "date": "2026-12-09",
+   "motscles": [
+    "Ethiopian Airlines",
+    "Air Mozambique",
+    "contrat de gestion",
+    "compagnies africaines"
+   ],
+   "priorite": "veille",
+   "resume": "Le Mozambique a signé un accord confiant à Ethiopian Airlines la gestion de sa compagnie nationale Air Mozambique, lors d'une visite à Maputo du Premier ministre éthiopien Abiy Ahmed. Le directeur général d'Ethiopian, Mesfin Tasew, précise qu'il s'agit d'un contrat de gestion strict, sans prise de capital. Le président Daniel Chapo y voit une étape de modernisation et de restructuration d'une compagnie en difficulté depuis des années. L'article ne donne ni durée, ni montant, ni date exacte de signature.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect : Ethiopian étend son rôle de partenaire d'exploitation des compagnies africaines, ce qui renforce son poids sur les correspondances vers Abidjan. Point à garder pour les hypothèses de trafic et pour le positionnement d'Air Côte d'Ivoire.",
+   "source": "Africanews",
+   "titre": "Ethiopian Airlines va gérer Air Mozambique, sans prendre de participation",
+   "url": "https://www.africanews.com/2026/12/09/ethiopian-airlines-set-to-take-over-management-of-air-mozambique/",
+   "zone": "afrique",
+   "id": "ethiopian-air-mozambique-contrat-gestion"
   },
   {
    "ajoute": "2026-11-12T22:02:44Z",
