@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-10T18:20:52Z",
+ "exporte": "2026-12-10T22:20:46Z",
  "briefing": {
   "date": "2026-12-10",
-  "derniereCollecte": "2026-12-10T18:02:22Z",
-  "genereLe": "2026-12-10T14:02:48Z",
+  "derniereCollecte": "2026-12-10T22:02:40Z",
+  "genereLe": "2026-12-10T22:02:40Z",
   "points": [
    {
     "ids": [
@@ -28,14 +28,13 @@
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
      "ebola-africa-cdc-12515-cas-nigeria-kenya-fin",
+     "ebola-rdc-18-zones-42-jours-sans-cas",
+     "ebola-oms-tedros-violences-est-rdc-hors-controle",
      "ebola-ci-exercice-simulation-fhb-inhp",
      "ebola-rdc-12484-cas-6162-deces-acp",
-     "ebola-rdc-6000-deces-12254-cas",
-     "ebola-africa-cdc-pas-sous-controle-11200-cas",
-     "ebola-nigeria-fin-suivi-62-contacts",
-     "ebola-kenya-sixieme-guerison-760000-voyageurs-controles"
+     "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie au Nigeria après 42 jours sans nouveau cas, ce que KOACI avait annoncé le même jour sans nommer l'émetteur ; les 62 contacts n'ont donné aucun cas secondaire. Le Kenya doit finir son compte à rebours le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation de riposte : le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Aucun allègement du dispositif de FHB sans avis de l'INHP."
+    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie au Nigeria après 42 jours sans nouveau cas. Le Kenya doit finir son compte à rebours le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Le 7 décembre 2026, Kinshasa a fait état de 18 zones de santé sans cas depuis 42 jours, mais le 6 décembre le DG de l'OMS a averti que les violences dans l'est pourraient faire échapper l'épidémie à tout contrôle. Le 2 décembre 2026, l'INHP a mené à FHB un exercice de simulation : le retour d'expérience est à demander pour caler le rôle de la SODEXAM et d'AERIA. Aucun allègement du dispositif de FHB sans avis de l'INHP."
    },
    {
     "ids": [
@@ -76,7 +75,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC réunit à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 (carburant record) : à intégrer avec prudence dans les hypothèses de trafic. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital : son poids grandit sur les correspondances africaines. Le 21 novembre 2026, KOACI a relayé une information de Gate7 : Air Côte d'Ivoire ajoute deux A319 loués et vise 35 destinations en 2031, à confirmer avant tout usage officiel."
    }
   ],
-  "prochaineCollecte": "2026-12-10T22:00:00Z"
+  "prochaineCollecte": "2026-12-11T06:00:00Z"
  },
  "items": [
   {
@@ -1354,6 +1353,26 @@
    "id": "ebola-oms-tedros-levee-restrictions-voyage"
   },
   {
+   "ajoute": "2026-12-10T22:02:26Z",
+   "date": "2026-12-07",
+   "motscles": [
+    "Ebola",
+    "OMS",
+    "RDC",
+    "insécurité",
+    "Nord-Kivu"
+   ],
+   "priorite": "veille",
+   "resume": "Dans un communiqué du 6 décembre 2026, Tedros Adhanom Ghebreyesus affirme que les attaques contre les agents de santé accélèrent la transmission et qu'il serait presque impossible de contenir le virus Bundibugyo sans arrêt des violences. Le Nord-Kivu concentre plus de 95 % des nouveaux cas. Les attaques de novembre à Cantine ont fait 94 morts et déplacé 34 000 personnes, dont cinq patients confirmés et plus de 1 000 contacts à haut risque. Ces chiffres précisent l'attaque déjà suivie, alors chiffrée à au moins 33 morts. L'article ne parle ni de voyages ni d'aéroports.",
+   "secteur": "medecine",
+   "sodexam": "L'épidémie n'est pas près de s'éteindre en RDC malgré des progrès locaux. Le dispositif sanitaire de FHB et des aéroports de l'intérieur est à tenir dans la durée, en lien avec l'INHP.",
+   "source": "Tchadinfos (OMS)",
+   "titre": "Ebola : le DG de l'OMS craint un emballement si les violences continuent en RDC",
+   "url": "https://tchadinfos.com/2026/12/07/rdc-les-violences-armees-compromettent-la-lutte-contre-ebola-alerte-loms/",
+   "zone": "afrique",
+   "id": "ebola-oms-tedros-violences-est-rdc-hors-controle"
+  },
+  {
    "ajoute": "2026-10-27T06:44:30Z",
    "date": "2026-10-26",
    "motscles": [
@@ -1428,6 +1447,26 @@
    "url": "https://acp.cd/province/rdc-environ-12-484-cas-debola-notifies-dans-huit-provinces-du-pays/",
    "zone": "afrique",
    "id": "ebola-rdc-12484-cas-6162-deces-acp"
+  },
+  {
+   "ajoute": "2026-12-10T22:02:26Z",
+   "date": "2026-12-08",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "42 jours",
+    "Ituri",
+    "Nord-Kivu"
+   ],
+   "priorite": "veille",
+   "resume": "Selon le ministère congolais de la Santé, bilan communiqué le 7 décembre 2026, 18 des 69 zones de santé touchées n'ont plus enregistré de cas depuis 42 jours, soit quatre au Bas-Uélé, quatre au Nord-Kivu et quatre en Ituri pour les zones citées. C'est une première depuis le début de l'épidémie. Environ 75 % des cas restent concentrés dans 11 zones de l'Ituri et du Nord-Kivu. Un cas importé isolé à Bulu, dans le Sud-Ubangi, a été rapidement maîtrisé. L'article ne donne ni nombre total de cas ni décès.",
+   "secteur": "medecine",
+   "sodexam": "Signal d'amélioration locale, sans effet sur le dispositif de FHB tant que la transmission reste active dans l'est de la RDC. Tout allègement passe par l'avis de l'INHP.",
+   "source": "Senego (d'après RFI Afrique)",
+   "titre": "Ebola en RDC : 18 zones de santé sans nouveau cas depuis 42 jours",
+   "url": "https://senego.com/rdc-18-zones-sans-nouveau-cas-debola-depuis-42-jours-une-premiere-dans-lepidemie_2032560.html",
+   "zone": "afrique",
+   "id": "ebola-rdc-18-zones-42-jours-sans-cas"
   },
   {
    "ajoute": "2026-12-01T22:02:54Z",
