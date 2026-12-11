@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-11T06:20:52Z",
+ "exporte": "2026-12-11T10:20:45Z",
  "briefing": {
   "date": "2026-12-11",
-  "derniereCollecte": "2026-12-11T06:02:30Z",
-  "genereLe": "2026-12-11T06:02:30Z",
+  "derniereCollecte": "2026-12-11T10:02:38Z",
+  "genereLe": "2026-12-11T10:02:38Z",
   "points": [
    {
     "ids": [
@@ -29,12 +29,13 @@
      "ebola-nigeria-exempt-42-jours",
      "ebola-africa-cdc-12515-cas-nigeria-kenya-fin",
      "ebola-rdc-18-zones-42-jours-sans-cas",
+     "ebola-oms-ituri-sept-zones-coupees-reprise-cas",
      "ebola-oms-tedros-violences-est-rdc-hors-controle",
      "ebola-ci-exercice-simulation-fhb-inhp",
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Kinshasa fait état, le 7 décembre, de 18 zones de santé sans cas depuis 42 jours, mais l'OMS a averti le 6 décembre que les violences dans l'est pourraient faire échapper l'épidémie à tout contrôle. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
+    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : 12 515 cas confirmés et 6 166 décès au 3 décembre 2026 selon l'Africa CDC. Kinshasa fait état, le 7 décembre, de 18 zones de santé sans cas depuis 42 jours, mais l'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
    },
    {
     "ids": [
@@ -75,7 +76,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 : à intégrer avec prudence dans les hypothèses de trafic. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel."
    }
   ],
-  "prochaineCollecte": "2026-12-11T10:00:00Z"
+  "prochaineCollecte": "2026-12-11T14:00:00Z"
  },
  "items": [
   {
@@ -1311,6 +1312,26 @@
    "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON625",
    "zone": "monde",
    "id": "ebola-oms-don625-rdc-10668-cas"
+  },
+  {
+   "ajoute": "2026-12-11T10:02:38Z",
+   "date": "2026-12-08",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "Ituri",
+    "OMS",
+    "insécurité"
+   ],
+   "priorite": "veille",
+   "resume": "Selon Reuters, le 8 décembre 2026, des combats entre groupes armés sur la route reliant Bunia au reste de l'Ituri isolent sept zones de santé, sans fournitures médicales ni aide depuis environ deux semaines. Une responsable de l'OMS, Catherine Smallwood, s'attend à une remontée des cas là où l'épidémie reculait. Plus de 1 000 contacts ont été perdus de vue et 18 structures de santé ont fermé dans la zone de Nizi. Cet article nuance les 18 zones sans cas depuis 42 jours annoncées le 7 décembre.",
+   "secteur": "medecine",
+   "sodexam": "Impact indirect : la fin de l'épidémie en RDC n'est pas proche, malgré les progrès locaux. Le dispositif sanitaire de FHB et des aéroports de l'intérieur reste à tenir dans la durée, en lien avec l'INHP. L'article ne parle ni de vols ni d'aéroports.",
+   "source": "Reuters via bdnews24",
+   "titre": "Ebola : sept zones de l'Ituri coupées de l'aide, l'OMS craint une remontée des cas",
+   "url": "https://bdnews24.com/world/t38enomgxv",
+   "zone": "afrique",
+   "id": "ebola-oms-ituri-sept-zones-coupees-reprise-cas"
   },
   {
    "ajoute": "2026-11-13T18:02:50Z",
