@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-11T18:20:40Z",
+ "exporte": "2026-12-11T22:20:47Z",
  "briefing": {
   "date": "2026-12-11",
-  "derniereCollecte": "2026-12-11T18:02:36Z",
-  "genereLe": "2026-12-11T14:02:24Z",
+  "derniereCollecte": "2026-12-11T22:02:15Z",
+  "genereLe": "2026-12-11T22:02:15Z",
   "points": [
    {
     "ids": [
@@ -13,6 +13,7 @@
      "omm-el-nino-record-jusqu-en-mars-2027",
      "noaa-cpc-el-nino-10-decembre-record-moins-probable",
      "cacao-el-nino-note-sodexam-baisse-25",
+     "cacao-ci-arrivees-novembre-215000-t-el-nino",
      "koaci-super-el-nino-2026-2027-secteurs-vitaux",
      "omm-etat-climat-cop31-147c-el-nino-decembre",
      "omm-alerte-precoce-afrique-lacune-ouest-centrale",
@@ -22,7 +23,7 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés). Calendrier de mise en vigueur et périmètre sont à vérifier, ainsi que le lien avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026) : ces dossiers ne peuvent pas compter sur un apport nouveau issu de la conférence. Le 3 décembre 2026, l'OMM a prévu une anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, avec El Niño maintenu jusqu'en mars 2027. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Les chiffres attribués à la SODEXAM sur le cacao (baisse de 21 % à 25 %, Reuters du 11 novembre 2026) appellent une ligne commune DIRCOM et DMN."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés). Calendrier de mise en vigueur et périmètre sont à vérifier, ainsi que le lien avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026) : ces dossiers ne peuvent pas compter sur un apport nouveau issu de la conférence. Le 3 décembre 2026, l'OMM a prévu une anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, avec El Niño maintenu jusqu'en mars 2027. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt, avec la sécheresse liée à El Niño en cause : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026 (baisse de 21 % à 25 %), pour une ligne commune DIRCOM et DMN."
    },
    {
     "ids": [
@@ -77,7 +78,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027 : à intégrer avec prudence dans les hypothèses de trafic. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel."
    }
   ],
-  "prochaineCollecte": "2026-12-11T22:00:00Z"
+  "prochaineCollecte": "2026-12-12T06:00:00Z"
  },
  "items": [
   {
@@ -253,6 +254,26 @@
    "url": "https://www.aip.ci/cote-divoire-aip-transport-aerien-lanac-prepare-une-feuille-de-route-pour-developper-les-carburants-daviation-durables/",
    "zone": "ci",
    "id": "anac-easa-atelier-programme-national-saf"
+  },
+  {
+   "ajoute": "2026-12-11T22:02:08Z",
+   "date": "2026-12-09",
+   "motscles": [
+    "cacao",
+    "El Niño",
+    "sécheresse",
+    "Côte d'Ivoire",
+    "Reuters"
+   ],
+   "priorite": "veille",
+   "resume": "Les arrivées de cacao dans les ports d'Abidjan et de San Pedro ont atteint 215 000 tonnes en novembre 2026, contre 414 000 tonnes un an plus tôt et 300 000 à 350 000 tonnes attendues. Les exportateurs tablent sur 250 000 à 300 000 tonnes en décembre, et la campagne principale resterait sous 1 million de tonnes, pour un objectif de 1,2 million. Le manque de pluies lié à El Niño a freiné le développement des cabosses, et des exportateurs vendeurs à terme évoquent un risque de défaut de contrats début 2027. Ce texte prolonge la note attribuée à la SODEXAM le 11 novembre 2026, sans la citer.",
+   "secteur": "meteorologie",
+   "sodexam": "L'article ne cite pas la SODEXAM, mais il confirme sur le terrain l'effet sécheresse évoqué dans la note météo de novembre. À rapprocher des prévisions de la DMN pour caler une ligne commune avec la DIRCOM.",
+   "source": "Reuters via TimesLIVE",
+   "titre": "Cacao ivoirien : arrivées en forte baisse en novembre, sécheresse liée à El Niño",
+   "url": "https://www.timeslive.co.za/news/africa/2026-12-09-ivory-coast-cocoa-arrivals-slump-on-el-nino-drought-raising-risk-of-contract-defaults/",
+   "zone": "ci",
+   "id": "cacao-ci-arrivees-novembre-215000-t-el-nino"
   },
   {
    "ajoute": "2026-11-17T10:02:45Z",
