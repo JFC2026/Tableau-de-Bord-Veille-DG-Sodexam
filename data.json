@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-13T14:20:57Z",
+ "exporte": "2026-12-13T18:21:01Z",
  "briefing": {
   "date": "2026-12-13",
-  "derniereCollecte": "2026-12-13T14:02:09Z",
-  "genereLe": "2026-12-13T10:02:28Z",
+  "derniereCollecte": "2026-12-13T18:02:30Z",
+  "genereLe": "2026-12-13T18:02:30Z",
   "points": [
    {
     "ids": [
@@ -27,6 +27,7 @@
    },
    {
     "ids": [
+     "ebola-rdc-13037-cas-6495-deces-11-decembre",
      "ebola-ecdc-rdc-12956-cas-6445-deces-9-decembre",
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
@@ -38,7 +39,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : l'ECDC compte, dans sa mise à jour du 10 décembre 2026, 12 956 cas confirmés et 6 445 décès au 9 décembre, dans huit provinces et 69 zones de santé, et juge l'épidémie probablement plus étendue que déclarée. Kinshasa fait état, le 7 décembre, de 18 zones de santé sans cas depuis 42 jours, mais l'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
+    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : selon le ministère congolais de la Santé, relayé le 11 décembre 2026, elle dépasse 13 000 cas confirmés (13 037 cas, 6 495 décès), contre 12 956 cas au 9 décembre pour l'ECDC, qui juge l'épidémie probablement plus étendue que déclarée. Kinshasa fait état, le 7 décembre, de 18 zones de santé sans cas depuis 42 jours, mais l'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
    },
    {
     "ids": [
@@ -83,7 +84,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-13T18:00:00Z"
+  "prochaineCollecte": "2026-12-13T22:00:00Z"
  },
  "items": [
   {
@@ -1554,6 +1555,26 @@
    "url": "https://acp.cd/province/rdc-environ-12-484-cas-debola-notifies-dans-huit-provinces-du-pays/",
    "zone": "afrique",
    "id": "ebola-rdc-12484-cas-6162-deces-acp"
+  },
+  {
+   "ajoute": "2026-12-13T18:02:30Z",
+   "date": "2026-12-11",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "Bundibugyo",
+    "insécurité",
+    "bilan"
+   ],
+   "priorite": "veille",
+   "resume": "Selon le ministère congolais de la Santé, relayé le 11 décembre 2026, l'épidémie de souche Bundibugyo dépasse 13 000 cas confirmés : 13 037 cas et 6 495 décès depuis la mi-mai. L'article note que le bilan réel peut être plus élevé dans les zones de conflit. Les combats ont coupé sept zones de santé de l'aide pendant environ deux semaines, avec 1 000 contacts non suivis. L'OMS demande à l'ONU d'obtenir une trêve dans l'est du pays. Ces chiffres sont supérieurs à ceux de l'ECDC au 9 décembre (12 956 cas) déjà en base.",
+   "secteur": "medecine",
+   "sodexam": "Impact indirect : l'épidémie reste active en RDC et l'insécurité complique la riposte. Pas d'allègement du dispositif sanitaire de FHB et des aéroports de l'intérieur sans avis de l'INHP. L'article ne parle ni de vols ni d'aéroports.",
+   "source": "AFP, AP et Reuters via Al Jazeera",
+   "titre": "Ebola en RDC : 13 037 cas confirmés et 6 495 décès selon Kinshasa",
+   "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
+   "zone": "afrique",
+   "id": "ebola-rdc-13037-cas-6495-deces-11-decembre"
   },
   {
    "ajoute": "2026-12-10T22:02:26Z",
