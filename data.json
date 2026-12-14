@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-14T14:21:01Z",
+ "exporte": "2026-12-14T18:20:44Z",
  "briefing": {
   "date": "2026-12-14",
-  "derniereCollecte": "2026-12-14T14:02:15Z",
-  "genereLe": "2026-12-14T06:02:48Z",
+  "derniereCollecte": "2026-12-14T18:02:58Z",
+  "genereLe": "2026-12-14T18:02:58Z",
   "points": [
    {
     "ids": [
@@ -50,9 +50,10 @@
      "ebola-emirates-attestation-cdc-papier-18-decembre",
      "ebola-restrictions-kenya-rsi-article-43-coree-sud",
      "ebola-arabie-saoudite-interdit-provenances-kenya",
-     "ebola-saint-kitts-interdit-entree-huit-pays-nigeria"
+     "ebola-saint-kitts-interdit-entree-huit-pays-nigeria",
+     "ghana-cedeao-suppression-carte-jaune-fievre-jaune"
     ],
-    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43)."
+    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43). Autre sujet sanitaire à suivre : le 11 décembre 2026, le président ghanéen a annoncé qu'il proposerait à la CEDEAO de supprimer la carte jaune à l'entrée des États membres. Ce n'est qu'une proposition, sans date de réunion connue."
    },
    {
     "ids": [
@@ -84,7 +85,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-14T18:00:00Z"
+  "prochaineCollecte": "2026-12-14T22:00:00Z"
  },
  "items": [
   {
@@ -2036,6 +2037,26 @@
    "url": "https://www.ghanaweb.com/GhanaHomePage/business/AWA-debunks-Kumasi-Airport-evacuation-reports-says-aircraft-was-on-demonstration-flight-2060308",
    "zone": "afrique",
    "id": "ghana-awa-kumasi-dement-evacuation-e190"
+  },
+  {
+   "ajoute": "2026-12-14T18:02:49Z",
+   "date": "2026-12-13",
+   "motscles": [
+    "fièvre jaune",
+    "carte jaune",
+    "CEDEAO",
+    "RSI",
+    "contrôle sanitaire"
+   ],
+   "priorite": "veille",
+   "resume": "Le 11 décembre 2026 à Ouagadougou, le président ghanéen John Mahama a annoncé que son pays proposera à la prochaine réunion de la CEDEAO de supprimer l'exigence du carnet de vaccination contre la fièvre jaune pour entrer dans les États membres. Il s'agit d'une proposition à examiner, sans date de réunion annoncée. Le Règlement sanitaire international laisse chaque État libre d'exiger cette preuve.",
+   "secteur": "medecine",
+   "sodexam": "Aucun changement immédiat : le contrôle sanitaire des voyageurs à FHB relève de l'INHP et de la Santé. À suivre si la CEDEAO inscrit le sujet, car les compagnies et AERIA devraient alors être informées d'une éventuelle révision.",
+   "source": "KOACI",
+   "titre": "Ghana : Mahama veut retirer la carte jaune des conditions d'entrée dans la CEDEAO",
+   "url": "https://www.koaci.com/article/2026/12/13/ghana/societe/ghana-mahama-veut-des-voyages-dans-la-cedeao-sans-le-carnet-de-vaccination-contre-la-fievre-jaune_203625.html",
+   "zone": "afrique",
+   "id": "ghana-cedeao-suppression-carte-jaune-fievre-jaune"
   },
   {
    "ajoute": "2026-12-05T18:02:30Z",
