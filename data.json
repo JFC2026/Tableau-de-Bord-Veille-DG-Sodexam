@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-14T18:20:44Z",
+ "exporte": "2026-12-14T22:20:45Z",
  "briefing": {
   "date": "2026-12-14",
-  "derniereCollecte": "2026-12-14T18:02:58Z",
-  "genereLe": "2026-12-14T18:02:58Z",
+  "derniereCollecte": "2026-12-14T22:02:48Z",
+  "genereLe": "2026-12-14T22:02:48Z",
   "points": [
    {
     "ids": [
@@ -62,9 +62,10 @@
      "europe-alertes-bombe-16-vols-5-novembre",
      "aeria-comite-facilitation-correspondances",
      "changi-cyberattaque-1-7-million-passagers",
+     "immigration-six-pays-fuite-donnees-nigeria-ghana",
      "maroc-projet-loi-violences-aeroports-bord-avions"
     ],
-    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers dans un environnement cloud : la protection des données passagers à FHB et dans les aéroports de l'intérieur mérite une vérification avec AERIA et la Direction de la sûreté."
+    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). La Côte d'Ivoire n'est pas citée : la protection des données passagers à FHB et dans les aéroports de l'intérieur mérite une vérification avec AERIA et la Direction de la sûreté."
    },
    {
     "ids": [
@@ -85,7 +86,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-14T22:00:00Z"
+  "prochaineCollecte": "2026-12-15T06:00:00Z"
  },
  "items": [
   {
@@ -2096,6 +2097,26 @@
    "url": "https://www.africanews.com/2026/12/08/iata-says-africas-passenger-market-will-continue-to-expand-in-2027/",
    "zone": "afrique",
    "id": "iata-perspectives-2027-afrique-perte-nette"
+  },
+  {
+   "ajoute": "2026-12-14T22:02:38Z",
+   "date": "2026-12-12",
+   "motscles": [
+    "cybersécurité",
+    "passeports",
+    "contrôle aux frontières",
+    "Nigeria",
+    "Ghana"
+   ],
+   "priorite": "veille",
+   "resume": "Un chercheur indépendant, Eaton Zveare, a présenté le 10 décembre 2026 à Black Hat Europe des failles dans les systèmes de passeports, de visas et de contrôle aux frontières de six pays : Nigeria, Ghana, Éthiopie, Zambie, Fidji et Sri Lanka. Il dit avoir pu accéder à des millions de dossiers, le Nigeria étant le plus touché, et affirme que toutes les failles sont corrigées. Le Nigeria a confirmé une fuite importante, qu'il rattache à une cyberattaque de 2025 survenue pendant une maintenance. Ces chiffres sont des estimations du chercheur, non vérifiées. Complète l'article sur Changi du 10 décembre 2026.",
+   "secteur": "aeroportuaire",
+   "sodexam": "La Côte d'Ivoire ne figure pas parmi les six pays. Impact indirect : vérifier avec AERIA, la Direction de la sûreté et les prestataires de contrôle aux frontières comment les données passagers sont protégées dans les systèmes connectés aux aéroports ivoiriens.",
+   "source": "Al Jazeera",
+   "titre": "Données de passeports et visas exposées dans six pays, dont le Nigeria et le Ghana",
+   "url": "https://www.aljazeera.com/amp/news/2026/12/12/harry-meghan-altman-what-we-know-about-the-global-passport-data-exposure",
+   "zone": "afrique",
+   "id": "immigration-six-pays-fuite-donnees-nigeria-ghana"
   },
   {
    "ajoute": "2026-12-03T10:03:10Z",
