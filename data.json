@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-15T18:21:03Z",
+ "exporte": "2026-12-15T22:20:41Z",
  "briefing": {
   "date": "2026-12-15",
-  "derniereCollecte": "2026-12-15T18:02:16Z",
-  "genereLe": "2026-12-15T14:02:21Z",
+  "derniereCollecte": "2026-12-15T22:02:41Z",
+  "genereLe": "2026-12-15T22:02:41Z",
   "points": [
    {
     "ids": [
@@ -71,6 +71,7 @@
    },
    {
     "ids": [
+     "uk-saf-mandat-assoupli-hefa-ptl",
      "aci-world-previsions-2027-afrique-5-3",
      "anac-easa-atelier-programme-national-saf",
      "ci-saf-manioc-2029",
@@ -87,10 +88,10 @@
      "taag-luanda-dakar-praia-vol-inaugural",
      "somali-airlines-reprise-mogadiscio-nairobi"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-15T22:00:00Z"
+  "prochaineCollecte": "2026-12-16T06:00:00Z"
  },
  "items": [
   {
@@ -2666,6 +2667,26 @@
    "url": "https://www.ghanaweb.com/blogs/attractivenews/Uganda-Airlines-CEO-Ato-Girma-Wake-Calls-for-African-Unity-at-Accra-Route-Launch-20863",
    "zone": "afrique",
    "id": "uganda-airlines-entebbe-lagos-accra"
+  },
+  {
+   "ajoute": "2026-12-15T22:02:34Z",
+   "date": "2026-12-15",
+   "motscles": [
+    "SAF",
+    "Royaume-Uni",
+    "HEFA",
+    "mandat",
+    "décarbonation"
+   ],
+   "priorite": "veille",
+   "resume": "Le gouvernement britannique a annoncé le 14 décembre 2026 un assouplissement de son mandat sur les carburants d'aviation durables. Les cibles globales restent à 10 % en 2030 et 22 % en 2040, mais le plafond sur les carburants issus d'huiles de cuisson usagées (HEFA) est repoussé de 2027 à 2028, et l'obligation sur les carburants de synthèse (PtL) est ramenée à 25 % du niveau prévu. Les règles d'origine reviennent en 2032. Les compagnies, IAG en tête, demandent aussi un report du sous-objectif européen sur les carburants de synthèse, ce que la Commission européenne n'a pas accepté à ce stade.",
+   "secteur": "aeronautique",
+   "sodexam": "Effet indirect : le signal montre que les cibles SAF restent difficiles à tenir pour les compagnies. À garder en tête pour le futur programme national ivoirien, notamment sur le calendrier et le choix des filières.",
+   "source": "FlightGlobal",
+   "titre": "Royaume-Uni : le mandat SAF assoupli, plafond HEFA repoussé à 2028",
+   "url": "https://www.flightglobal.com/airlines/2026/12/uk-relaxes-sustainable-aviation-fuel-rules-following-pressure-from-airlines/",
+   "zone": "monde",
+   "id": "uk-saf-mandat-assoupli-hefa-ptl"
   },
   {
    "ajoute": "2026-11-19T10:02:29Z",
