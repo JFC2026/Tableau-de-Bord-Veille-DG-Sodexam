@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-15T06:21:09Z",
+ "exporte": "2026-12-15T10:20:48Z",
  "briefing": {
   "date": "2026-12-15",
-  "derniereCollecte": "2026-12-15T06:02:35Z",
-  "genereLe": "2026-12-15T06:02:35Z",
+  "derniereCollecte": "2026-12-15T10:02:31Z",
+  "genereLe": "2026-12-15T10:02:31Z",
   "points": [
    {
     "ids": [
@@ -63,9 +63,10 @@
      "aeria-comite-facilitation-correspondances",
      "changi-cyberattaque-1-7-million-passagers",
      "immigration-six-pays-fuite-donnees-nigeria-ghana",
+     "indigo-panne-azure-300-vols-annules",
      "maroc-projet-loi-violences-aeroports-bord-avions"
     ],
-    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). La Côte d'Ivoire n'est pas citée : la protection des données passagers à FHB et dans les aéroports de l'intérieur mérite une vérification avec AERIA et la Direction de la sûreté."
+    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). Le 14 décembre 2026, une panne Azure de onze heures a fait annuler environ 300 vols d'IndiGo. La Côte d'Ivoire n'est citée dans aucun de ces cas : la protection des données passagers et la continuité des systèmes à FHB et dans les aéroports de l'intérieur méritent une vérification avec AERIA et la Direction de la sûreté."
    },
    {
     "ids": [
@@ -82,12 +83,13 @@
      "kenya-airways-seabury-investisseur-strategique",
      "nigeria-jamaique-accord-services-aeriens",
      "somalie-avion-armee-crash-13-morts",
-     "taag-luanda-dakar-praia-vol-inaugural"
+     "taag-luanda-dakar-praia-vol-inaugural",
+     "somali-airlines-reprise-mogadiscio-nairobi"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-15T10:00:00Z"
+  "prochaineCollecte": "2026-12-15T14:00:00Z"
  },
  "items": [
   {
@@ -2120,6 +2122,25 @@
    "id": "immigration-six-pays-fuite-donnees-nigeria-ghana"
   },
   {
+   "ajoute": "2026-12-15T10:02:19Z",
+   "date": "2026-12-14",
+   "motscles": [
+    "cloud",
+    "Azure",
+    "panne",
+    "continuité des opérations"
+   ],
+   "priorite": "veille",
+   "resume": "Une défaillance du stockage Azure, d'une durée d'environ onze heures selon Microsoft, a paralysé la réservation, l'enregistrement et l'application mobile d'IndiGo. Environ 300 vols ont été annulés le 14 décembre 2026, soit 12 % des vols du jour, et 51 000 passagers touchés. Microsoft écarte une cyberattaque et évoque un composant défaillant et un changement récent de configuration.",
+   "secteur": "aeronautique",
+   "sodexam": "Indirect pour la SODEXAM : rappel de la dépendance des aéroports et des compagnies à des services cloud. À vérifier avec AERIA et la DMN : procédures dégradées en cas de panne des systèmes d'enregistrement ou de diffusion des données météo.",
+   "source": "Air Journal",
+   "titre": "Panne Microsoft Azure : IndiGo annule environ 300 vols le 14 décembre",
+   "url": "https://www.air-journal.fr/2026-12-14-panne-microsoft-azure-le-premier-transporteur-indien-indigo-annule-pres-de-300-vols-ce-lundi-5281419.html",
+   "zone": "monde",
+   "id": "indigo-panne-azure-300-vols-annules"
+  },
+  {
    "ajoute": "2026-12-03T10:03:10Z",
    "date": "2026-11-30",
    "motscles": [
@@ -2509,6 +2530,25 @@
    "url": "https://www.fratmat.info/article/2645376/societe/cote-divoire-el-nino-fait-craindre-un-deficit-pluviometrique-au-sud-du-pays",
    "zone": "ci",
    "id": "sodexam-saison-deficitaire"
+  },
+  {
+   "ajoute": "2026-12-15T10:02:19Z",
+   "date": "2026-12-14",
+   "motscles": [
+    "Somali Airlines",
+    "relance",
+    "A320",
+    "Mogadiscio"
+   ],
+   "priorite": "veille",
+   "resume": "Le 13 décembre 2026, Somali Airlines a effectué son premier vol commercial depuis 1991, entre Mogadiscio et Nairobi, avec 164 passagers à bord d'un A320. La flotte de relance compte trois appareils loués : un A320, un Boeing 737-400 et un Dash 8-400. La direction envisage un retour vers l'Europe plus tard, sans préciser de calendrier.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect pour la SODEXAM : un exemple de relance d'un pavillon national par la location d'appareils. À suivre comme élément de benchmark régional.",
+   "source": "AeroTime",
+   "titre": "Somali Airlines reprend ses vols après 35 ans, Mogadiscio–Nairobi en A320",
+   "url": "https://www.aerotime.aero/articles/somali-airlines-first-flight-35-years-nairobi",
+   "zone": "afrique",
+   "id": "somali-airlines-reprise-mogadiscio-nairobi"
   },
   {
    "ajoute": "2026-12-13T10:02:20Z",
