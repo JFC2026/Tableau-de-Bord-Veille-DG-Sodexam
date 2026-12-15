@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-15T10:20:48Z",
+ "exporte": "2026-12-15T14:21:03Z",
  "briefing": {
   "date": "2026-12-15",
-  "derniereCollecte": "2026-12-15T10:02:31Z",
-  "genereLe": "2026-12-15T10:02:31Z",
+  "derniereCollecte": "2026-12-15T14:02:21Z",
+  "genereLe": "2026-12-15T14:02:21Z",
   "points": [
    {
     "ids": [
@@ -51,9 +51,10 @@
      "ebola-restrictions-kenya-rsi-article-43-coree-sud",
      "ebola-arabie-saoudite-interdit-provenances-kenya",
      "ebola-saint-kitts-interdit-entree-huit-pays-nigeria",
-     "ghana-cedeao-suppression-carte-jaune-fievre-jaune"
+     "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
+     "cedeao-cnib-document-voyage-1er-janvier-2027"
     ],
-    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43). Autre sujet sanitaire à suivre : le 11 décembre 2026, le président ghanéen a annoncé qu'il proposerait à la CEDEAO de supprimer la carte jaune à l'entrée des États membres. Ce n'est qu'une proposition, sans date de réunion connue."
+    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweit, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43). Côté CEDEAO : le 11 décembre 2026, le président ghanéen a annoncé qu'il proposerait de supprimer la carte jaune à l'entrée des États membres, sans date de réunion connue. Le 13 décembre 2026, le sommet d'Abuja a par ailleurs entériné la reconnaissance de la carte d'identité biométrique comme document de voyage à compter du 1er janvier 2027 : à préparer avec la police aux frontières et AERIA pour les vols régionaux."
    },
    {
     "ids": [
@@ -89,7 +90,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-15T14:00:00Z"
+  "prochaineCollecte": "2026-12-15T18:00:00Z"
  },
  "items": [
   {
@@ -324,6 +325,25 @@
    "url": "https://connectionivoirienne.net/2026/11/12/cacao-ivoirien-el-nino-pourrait-faire-chuter-la-production-jusqua-25/",
    "zone": "ci",
    "id": "cacao-el-nino-note-sodexam-baisse-25"
+  },
+  {
+   "ajoute": "2026-12-15T14:02:14Z",
+   "date": "2026-12-14",
+   "motscles": [
+    "CEDEAO",
+    "libre circulation",
+    "carte d'identité biométrique",
+    "contrôle frontière"
+   ],
+   "priorite": "veille",
+   "resume": "Réunis à Abuja le 13 décembre 2026 pour la 70e session ordinaire de la CEDEAO, les chefs d'État et de gouvernement ont entériné la reconnaissance de la carte nationale d'identité biométrique comme document de voyage dans l'espace communautaire. La mesure s'applique à partir du 1er janvier 2027 et vise à harmoniser les contrôles aux frontières. L'article ne dit rien des vols ni des aéroports.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Impact indirect : les passagers des vols intra-régionaux pourraient présenter ce document dès janvier 2027 aux aéroports ivoiriens. À vérifier avec la police aux frontières, AERIA et les compagnies : modalités, équipements de lecture, information des passagers.",
+   "source": "AIP",
+   "titre": "CEDEAO : la carte d'identité biométrique reconnue comme document de voyage dès janvier 2027",
+   "url": "https://www.aip.ci/cote-divoire-aip-cedeao-les-dirigeants-ouest-africains-actent-la-reconnaissance-de-la-carte-didentite-biometrique-pour-faciliter-la-libre-circulation-des-janvier-2027/",
+   "zone": "afrique",
+   "id": "cedeao-cnib-document-voyage-1er-janvier-2027"
   },
   {
    "ajoute": "2026-12-12T10:02:37Z",
