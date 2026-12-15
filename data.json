@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-14T22:20:45Z",
+ "exporte": "2026-12-15T06:21:09Z",
  "briefing": {
-  "date": "2026-12-14",
-  "derniereCollecte": "2026-12-14T22:02:48Z",
-  "genereLe": "2026-12-14T22:02:48Z",
+  "date": "2026-12-15",
+  "derniereCollecte": "2026-12-15T06:02:35Z",
+  "genereLe": "2026-12-15T06:02:35Z",
   "points": [
    {
     "ids": [
@@ -81,12 +81,13 @@
      "afraa-espace-aerien-route-libre-abidjan-addis",
      "kenya-airways-seabury-investisseur-strategique",
      "nigeria-jamaique-accord-services-aeriens",
-     "somalie-avion-armee-crash-13-morts"
+     "somalie-avion-armee-crash-13-morts",
+     "taag-luanda-dakar-praia-vol-inaugural"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-15T06:00:00Z"
+  "prochaineCollecte": "2026-12-15T10:00:00Z"
  },
  "items": [
   {
@@ -2546,6 +2547,26 @@
    "url": "https://www.koaci.com/article/2026/11/04/somalie/societe/somalie-un-garde-du-corps-tue-par-lhelice-dun-avion-a-laeroport_202261.html",
    "zone": "afrique",
    "id": "somalie-dhusamareb-helice-mort-tarmac"
+  },
+  {
+   "ajoute": "2026-12-15T06:02:26Z",
+   "date": "2026-12-14",
+   "motscles": [
+    "TAAG",
+    "Dakar",
+    "Praia",
+    "nouvelle route",
+    "A220"
+   ],
+   "priorite": "veille",
+   "resume": "La compagnie angolaise TAAG a opéré le 12 décembre 2026 le vol inaugural de sa liaison Luanda–Dakar–Praia, selon un communiqué daté de Luanda et publié par l'AFRAA le 14 décembre 2026. Les départs de Luanda ont lieu le lundi et le samedi, les retours de Praia via Dakar le mardi et le dimanche, avec un Airbus A220-300.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect : la liaison ne touche pas Abidjan, mais elle montre la concurrence de Dakar comme plateforme de correspondance en Afrique de l'Ouest. À suivre dans le benchmark des hubs régionaux.",
+   "source": "AFRAA",
+   "titre": "TAAG lance Luanda–Dakar–Praia, deux vols par semaine en A220-300",
+   "url": "https://www.afraa.org/taag-operates-inaugural-flight-connecting-angola-senegal-and-cabo-verde/",
+   "zone": "afrique",
+   "id": "taag-luanda-dakar-praia-vol-inaugural"
   },
   {
    "ajoute": "2026-11-22T22:02:42Z",
