@@ -1,12 +1,13 @@
 {
- "exporte": "2026-12-15T22:20:41Z",
+ "exporte": "2026-12-16T06:21:13Z",
  "briefing": {
-  "date": "2026-12-15",
-  "derniereCollecte": "2026-12-15T22:02:41Z",
-  "genereLe": "2026-12-15T22:02:41Z",
+  "date": "2026-12-16",
+  "derniereCollecte": "2026-12-16T06:02:36Z",
+  "genereLe": "2026-12-16T06:02:36Z",
   "points": [
    {
     "ids": [
+     "ci-fonds-pertes-prejudices-50-millions-dollars",
      "afd-vigiclimm-2-50-millions-euros",
      "vigiclimm-cop31-antalya-bilan-23-milliards",
      "cop31-bilan-sans-accord-adaptation-afrique",
@@ -23,7 +24,7 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés). Calendrier de mise en vigueur et périmètre sont à vérifier, ainsi que le lien avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026) : ces dossiers ne peuvent pas compter sur un apport nouveau issu de la conférence. Le 3 décembre 2026, l'OMM a prévu une anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, avec El Niño maintenu jusqu'en mars 2027. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt, avec la sécheresse liée à El Niño en cause : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026 (baisse de 21 % à 25 %), pour une ligne commune DIRCOM et DMN."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés). Calendrier de mise en vigueur et périmètre sont à vérifier, ainsi que le lien avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026). Le 15 décembre 2026, le ministre de l'Environnement a fait état de 50 millions de dollars approuvés par le Fonds pertes et préjudices pour les communautés ivoiriennes touchées par le climat : vérifier avec son ministère si une part peut soutenir l'observation et l'alerte. Le 3 décembre 2026, l'OMM a prévu une anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, avec El Niño maintenu jusqu'en mars 2027. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt, avec la sécheresse liée à El Niño en cause : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026 (baisse de 21 % à 25 %), pour une ligne commune DIRCOM et DMN."
    },
    {
     "ids": [
@@ -91,7 +92,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-16T06:00:00Z"
+  "prochaineCollecte": "2026-12-16T10:00:00Z"
  },
  "items": [
   {
@@ -132,24 +133,6 @@
    "url": "https://www.yeclo.com/aeroport-dabidjan-aeria-veut-fluidifier-les-correspondances/",
    "zone": "ci",
    "id": "aeria-comite-facilitation-correspondances"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-16",
-   "motscles": [
-    "Air Côte d'Ivoire",
-    "Air France",
-    "hub"
-   ],
-   "priorite": "haute",
-   "resume": "Chaque compagnie vend désormais les vols de l'autre entre Roissy-Charles-de-Gaulle et Abidjan. Les programmes Flying Blue et sMiles doivent être rapprochés d'ici la fin de 2026. Aucune hausse de fréquences n'est annoncée.",
-   "secteur": "aeronautique",
-   "sodexam": "Abidjan se renforce comme porte d'entrée régionale. L'intérêt pour le réseau intérieur dépendra des correspondances ; à suivre dans les chiffres de trafic de FHB et des plateformes de l'intérieur.",
-   "source": "Air France",
-   "titre": "Air France et Air Côte d'Ivoire partagent leurs codes sur Paris–Abidjan depuis le 25 octobre",
-   "url": "https://corporate.airfrance.com/en/news/air-france-and-air-cote-divoire-strengthen-their-strategic-partnership-codeshare-agreement",
-   "zone": "ci",
-   "id": "af-hf-codeshare"
   },
   {
    "ajoute": "2026-12-04T06:03:41Z",
@@ -365,6 +348,25 @@
    "url": "https://www.aerotime.aero/articles/changi-airport-cyber-attack-passport-details-passengers",
    "zone": "monde",
    "id": "changi-cyberattaque-1-7-million-passagers"
+  },
+  {
+   "ajoute": "2026-12-16T06:02:22Z",
+   "date": "2026-12-15",
+   "motscles": [
+    "Fonds pertes et préjudices",
+    "financement climat",
+    "Côte d'Ivoire",
+    "phénomènes extrêmes"
+   ],
+   "priorite": "veille",
+   "resume": "Le 15 décembre 2026, devant les parlementaires, le ministre de l'Environnement et de la Transition écologique, Abou Bamba, a indiqué que le Fonds pour les pertes et préjudices a approuvé 50 millions de dollars pour les communautés ivoiriennes touchées par le changement climatique, notamment par les phénomènes météorologiques extrêmes. Il a aussi annoncé 29 milliards FCFA pour restaurer les sites dégradés par l'orpaillage illégal. L'article ne dit rien du calendrier de décaissement ni des organismes chargés de l'exécution.",
+   "secteur": "meteorologie",
+   "sodexam": "La SODEXAM n'est pas citée. Il faut vérifier auprès du ministère de l'Environnement si une part de ce financement peut soutenir l'observation et l'alerte météo, en complément de VIGICLIMM 2 et des dossiers FVC et SOFF.",
+   "source": "KOACI",
+   "titre": "Côte d'Ivoire : 50 millions de dollars du Fonds pertes et préjudices pour les communautés touchées par le climat",
+   "url": "https://www.koaci.com/article/2026/12/15/cote-divoire/environement/cote-divoire-29-milliards-fcfa-pour-restaurer-les-sites-devastes-par-lorpaillage-illegal-50-millions-de-dollars-pour-les-victimes-du-changement-climatique_203716.html",
+   "zone": "ci",
+   "id": "ci-fonds-pertes-prejudices-50-millions-dollars"
   },
   {
    "ajoute": "2026-10-27T10:44:37Z",
@@ -2456,24 +2458,6 @@
    "url": "https://www.sortiraparis.com/en/news/in-paris/articles/357220-november-5-airport-strike-flights-canceled-at-orly-and-roissy",
    "zone": "monde",
    "id": "paris-greve-dgac-aeroports-5-novembre"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-16",
-   "motscles": [
-    "SAF",
-    "ReFuelEU",
-    "décarbonation"
-   ],
-   "priorite": "veille",
-   "resume": "Lors de deux événements de l'IATA à Bruxelles, la Commission européenne a confirmé qu'elle ne reviendrait pas sur les obligations d'incorporation de carburant durable. Les compagnies demandaient un assouplissement.",
-   "secteur": "aeronautique",
-   "sodexam": "Les surcoûts se retrouveront dans les billets Europe–Abidjan. Pour le PSED, le signal est clair : la décarbonation du secteur ne ralentira pas côté européen.",
-   "source": "FlightGlobal",
-   "titre": "Carburant durable : Bruxelles maintient le mandat ReFuelEU malgré les compagnies",
-   "url": "https://www.flightglobal.com/airlines/2026/10/refueleu-sustainable-aviation-fuel-mandate-here-to-stay-european-commission/",
-   "zone": "monde",
-   "id": "refueleu-maintenu"
   },
   {
    "ajoute": "2026-10-26T11:28:00Z",
