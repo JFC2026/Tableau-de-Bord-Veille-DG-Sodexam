@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-17T06:20:58Z",
+ "exporte": "2026-12-17T10:20:44Z",
  "briefing": {
-  "date": "2026-12-16",
-  "derniereCollecte": "2026-12-17T06:02:24Z",
-  "genereLe": "2026-12-16T22:02:31Z",
+  "date": "2026-12-17",
+  "derniereCollecte": "2026-12-17T10:02:49Z",
+  "genereLe": "2026-12-17T10:02:49Z",
   "points": [
    {
     "ids": [
@@ -68,9 +68,10 @@
      "immigration-six-pays-fuite-donnees-nigeria-ghana",
      "indigo-panne-azure-300-vols-annules",
      "maroc-projet-loi-violences-aeroports-bord-avions",
-     "jfk-el-al-787-crj900-collision-repoussage"
+     "jfk-el-al-787-crj900-collision-repoussage",
+     "laguardia-air-canada-six-controleurs-licencies-faa-audit"
     ],
-    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). Le 14 décembre 2026, une panne Azure de onze heures a fait annuler environ 300 vols d'IndiGo. La Côte d'Ivoire n'est citée dans aucun de ces cas : la protection des données passagers et la continuité des systèmes à FHB et dans les aéroports de l'intérieur méritent une vérification avec AERIA et la Direction de la sûreté. Dans la nuit du 14 au 15 décembre 2026, deux avions se sont touchés au repoussage à JFK (El Al et Delta Connection) : sans lien avec la SODEXAM, mais un rappel pour les procédures de guidage sur les aires de trafic de l'intérieur."
+    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Le 5 novembre 2026, elle a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). Le 14 décembre 2026, une panne Azure de onze heures a fait annuler environ 300 vols d'IndiGo. La Côte d'Ivoire n'est citée dans aucun de ces cas : la protection des données passagers et la continuité des systèmes à FHB et dans les aéroports de l'intérieur méritent une vérification avec AERIA et la Direction de la sûreté. Dans la nuit du 14 au 15 décembre 2026, deux avions se sont touchés au repoussage à JFK (El Al et Delta Connection) : sans lien avec la SODEXAM, mais un rappel pour les procédures de guidage sur les aires de trafic de l'intérieur. Le 17 décembre 2026, les États-Unis ont annoncé le licenciement de six contrôleurs après la collision de LaGuardia du 22 mars 2026, avec un audit des pointages en janvier 2027 : un rappel sur la vérification des effectifs réellement présents en tour et aux secours."
    },
    {
     "ids": [
@@ -90,12 +91,13 @@
      "somalie-avion-armee-crash-13-morts",
      "taag-luanda-dakar-praia-vol-inaugural",
      "somali-airlines-reprise-mogadiscio-nairobi",
+     "somaliland-interdit-espace-aerien-somali-airlines",
      "air-peace-lagos-manchester-30-mars-2027"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué). Le 15 décembre 2026, Air Peace a annoncé l'accord britannique pour Lagos–Manchester dès le 30 mars 2027 en 777, autre signe de la pression sur les plateformes ouest-africaines. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
+    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué), et le 15 décembre 2026 le Somaliland lui a interdit son espace aérien. Le 15 décembre 2026, Air Peace a annoncé l'accord britannique pour Lagos–Manchester dès le 30 mars 2027 en 777, autre signe de la pression sur les plateformes ouest-africaines. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-17T10:00:00Z"
+  "prochaineCollecte": "2026-12-17T14:00:00Z"
  },
  "items": [
   {
@@ -2246,6 +2248,26 @@
    "id": "koaci-super-el-nino-2026-2027-secteurs-vitaux"
   },
   {
+   "ajoute": "2026-12-17T10:02:36Z",
+   "date": "2026-12-17",
+   "motscles": [
+    "LaGuardia",
+    "contrôle aérien",
+    "FAA",
+    "NTSB",
+    "collision"
+   ],
+   "priorite": "veille",
+   "resume": "Le département américain des Transports a licencié six contrôleurs aériens pour irrégularités de pointage, après la collision du 22 mars 2026 à LaGuardia entre un CRJ900 d'Air Canada Express et un véhicule de secours, qui a coûté la vie aux deux pilotes. Selon une note de l'inspection générale du 15 décembre, quatre contrôleurs étaient prévus en tour ce soir-là, deux seulement présents. La FAA lancera en janvier 2027 un audit des pointages dans les 20 aéroports les plus fréquentés. L'enquête du NTSB n'a pas encore fixé de cause probable.",
+   "secteur": "aeronautique",
+   "sodexam": "Sans lien direct avec la SODEXAM. Rappel que la présence effective des équipes de piste, de secours et de contrôle doit pouvoir se vérifier aux heures de pointe, y compris dans les aéroports de l'intérieur.",
+   "source": "Air Journal",
+   "titre": "LaGuardia : six contrôleurs licenciés après la collision du CRJ900, audit FAA en janvier",
+   "url": "https://www.air-journal.fr/2026-12-17-collision-dair-canada-a-new-york-laguardia-six-controleurs-licencies-la-faa-face-a-un-audit-sur-ses-pointages-5282025.html",
+   "zone": "monde",
+   "id": "laguardia-air-canada-six-controleurs-licencies-faa-audit"
+  },
+  {
    "ajoute": "2026-12-12T10:02:37Z",
    "date": "2026-12-11",
    "motscles": [
@@ -2655,6 +2677,25 @@
    "url": "https://www.koaci.com/article/2026/11/04/somalie/societe/somalie-un-garde-du-corps-tue-par-lhelice-dun-avion-a-laeroport_202261.html",
    "zone": "afrique",
    "id": "somalie-dhusamareb-helice-mort-tarmac"
+  },
+  {
+   "ajoute": "2026-12-17T10:02:36Z",
+   "date": "2026-12-16",
+   "motscles": [
+    "Somalie",
+    "Somaliland",
+    "espace aérien",
+    "Somali Airlines"
+   ],
+   "priorite": "veille",
+   "resume": "Le 15 décembre 2026, le ministère somalilandais de l'Aviation civile a interdit à Somali Airlines d'opérer vers ou depuis ses aéroports et dans son espace aérien, au nom de la souveraineté et de la sécurité aérienne. La compagnie avait repris ses vols le 13 décembre avec trois appareils loués, après 35 ans d'arrêt. Son réseau initial ne comprend ni Hargeisa ni Berbera, l'impact commercial paraît donc limité, mais le sort des survols reste flou. Complète l'article du 14 décembre sur la reprise de la compagnie.",
+   "secteur": "aeronautique",
+   "sodexam": "Sans lien direct avec la SODEXAM. Cas à suivre sur la gestion des régions d'information de vol contestées et la coordination des services de navigation aérienne, utile pour les échanges avec l'ASECNA.",
+   "source": "Air Journal",
+   "titre": "Somaliland interdit son espace aérien à Somali Airlines, relancée le 13 décembre",
+   "url": "https://www.air-journal.fr/2026-12-16-la-region-dissidente-du-somaliland-interdit-lacces-a-son-espace-aerien-a-somali-airlines-recemment-relancee-5281997.html",
+   "zone": "afrique",
+   "id": "somaliland-interdit-espace-aerien-somali-airlines"
   },
   {
    "ajoute": "2026-12-15T06:02:26Z",
