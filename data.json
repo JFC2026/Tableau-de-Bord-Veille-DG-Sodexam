@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-17T10:20:44Z",
+ "exporte": "2026-12-17T14:21:14Z",
  "briefing": {
   "date": "2026-12-17",
-  "derniereCollecte": "2026-12-17T10:02:49Z",
-  "genereLe": "2026-12-17T10:02:49Z",
+  "derniereCollecte": "2026-12-17T14:03:10Z",
+  "genereLe": "2026-12-17T14:02:28Z",
   "points": [
    {
     "ids": [
@@ -29,6 +29,7 @@
    },
    {
     "ids": [
+     "ebola-africa-cdc-plateau-27-pour-cent-contacts",
      "ebola-rdc-13037-cas-6495-deces-11-decembre",
      "ebola-ecdc-rdc-12956-cas-6445-deces-9-decembre",
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
@@ -41,7 +42,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : selon le ministère congolais de la Santé, relayé le 11 décembre 2026, elle dépasse 13 000 cas confirmés (13 037 cas, 6 495 décès), contre 12 956 cas au 9 décembre pour l'ECDC, qui juge l'épidémie probablement plus étendue que déclarée. Kinshasa fait état, le 7 décembre, de 18 zones de santé sans cas depuis 42 jours, mais l'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
+    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : selon le ministère congolais de la Santé, elle compte 13 037 cas confirmés et 6 495 décès au 9 décembre. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau, sans recul net : seuls 27 % des contacts estimés sont identifiés, et une baisse des cas déclarés peut refléter un accès limité au terrain. Cela nuance les 18 zones de santé sans cas depuis 42 jours annoncées à Kinshasa le 7 décembre. L'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
    },
    {
     "ids": [
@@ -97,7 +98,7 @@
     "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué), et le 15 décembre 2026 le Somaliland lui a interdit son espace aérien. Le 15 décembre 2026, Air Peace a annoncé l'accord britannique pour Lagos–Manchester dès le 30 mars 2027 en 777, autre signe de la pression sur les plateformes ouest-africaines. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
    }
   ],
-  "prochaineCollecte": "2026-12-17T14:00:00Z"
+  "prochaineCollecte": "2026-12-17T18:00:00Z"
  },
  "items": [
   {
@@ -571,6 +572,26 @@
    "url": "https://www.aljazeera.com/amp/news/2026/11/15/africa-cdc-says-ebola-outbreak-in-dr-congo-still-not-under-control",
    "zone": "afrique",
    "id": "ebola-africa-cdc-pas-sous-controle-11200-cas"
+  },
+  {
+   "ajoute": "2026-12-17T14:02:28Z",
+   "date": "2026-12-11",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "Africa CDC",
+    "suivi des contacts",
+    "surveillance"
+   ],
+   "priorite": "veille",
+   "resume": "Lors du point de presse du 11 décembre 2026, l'Africa CDC a estimé que l'épidémie d'Ebola en RDC reste sur un plateau, sans recul net, et qu'une baisse des cas déclarés peut venir d'un accès limité au terrain. Seuls 27 % des contacts estimés des cas confirmés sont identifiés et listés. L'OMS a recensé 119 attaques contre des structures de santé depuis mai. Le bilan cité est de 13 037 cas confirmés et 6 495 décès, sur 69 zones de santé de huit provinces. Cela nuance les chiffres de zones sans cas publiés à Kinshasa le 7 décembre.",
+   "secteur": "medecine",
+   "sodexam": "Un plateau avec un suivi des contacts aussi partiel ne justifie pas d'alléger la surveillance sanitaire à l'aéroport d'Abidjan. Le dispositif reste à caler avec l'INHP et AERIA.",
+   "source": "Xinhua via Bernama",
+   "titre": "Ebola en RDC : l'Africa CDC parle de plateau, 27 % des contacts seulement listés",
+   "url": "https://www.bernama.com/en/news.php?id=2646947",
+   "zone": "afrique",
+   "id": "ebola-africa-cdc-plateau-27-pour-cent-contacts"
   },
   {
    "ajoute": "2026-10-27T07:43:56Z",
