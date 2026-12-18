@@ -1,36 +1,41 @@
 {
- "exporte": "2026-12-17T22:20:54Z",
+ "exporte": "2026-12-18T06:20:56Z",
  "briefing": {
-  "date": "2026-12-17",
-  "derniereCollecte": "2026-12-17T22:03:05Z",
-  "genereLe": "2026-12-17T22:03:05Z",
+  "date": "2026-12-18",
+  "derniereCollecte": "2026-12-18T06:03:03Z",
+  "genereLe": "2026-12-18T06:03:03Z",
   "points": [
    {
     "ids": [
-     "ci-fonds-pertes-prejudices-50-millions-dollars",
      "afd-vigiclimm-2-50-millions-euros",
+     "ci-fonds-pertes-prejudices-50-millions-dollars",
      "vigiclimm-cop31-antalya-bilan-23-milliards",
      "cop31-bilan-sans-accord-adaptation-afrique",
-     "omm-el-nino-record-jusqu-en-mars-2027",
-     "noaa-cpc-el-nino-10-decembre-record-moins-probable",
-     "cacao-el-nino-note-sodexam-baisse-25",
-     "cacao-ci-arrivees-novembre-215000-t-el-nino",
-     "koaci-super-el-nino-2026-2027-secteurs-vitaux",
-     "omm-etat-climat-cop31-147c-el-nino-decembre",
-     "omm-alerte-precoce-afrique-lacune-ouest-centrale",
-     "omm-el-nino-record",
-     "sodexam-saison-deficitaire",
      "cop31-afrique-financement-adaptation-differend",
-     "sodexam-alerte-forte-chaleur-35c",
-     "cilss-abidjan-previsions-agricoles-2026-2027",
-     "mozambique-el-nino-semis-retardes-alertes-telephone"
+     "omm-alerte-precoce-afrique-lacune-ouest-centrale"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM (stations, radars météo, alerte aux inondations, plus de 700 000 riverains visés). Calendrier de mise en vigueur et périmètre sont à vérifier, ainsi que le lien avec le programme A des dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026). Le 15 décembre 2026, le ministre de l'Environnement a fait état de 50 millions de dollars approuvés par le Fonds pertes et préjudices pour les communautés ivoiriennes touchées par le climat : vérifier avec son ministère si une part peut soutenir l'observation et l'alerte. Le 3 décembre 2026, l'OMM a prévu une anomalie moyenne de +3,6 °C de décembre 2026 à février 2027, avec El Niño maintenu jusqu'en mars 2027. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt, avec la sécheresse liée à El Niño en cause : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026 (baisse de 21 % à 25 %), pour une ligne commune DIRCOM et DMN. Le 16 décembre 2026, Africanews montre au Mozambique des semis repoussés de deux mois et des alertes envoyées sur téléphone aux agriculteurs, un point de comparaison pour les services agricoles de la DMN."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM : calendrier de mise en vigueur et périmètre à vérifier, ainsi que le lien avec les dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation (dépêche AIP du 8 décembre 2026). Le 15 décembre 2026, le ministre de l'Environnement a fait état de 50 millions de dollars approuvés par le Fonds pertes et préjudices : vérifier avec son ministère si une part peut soutenir l'observation et l'alerte."
    },
    {
     "ids": [
-     "ebola-africa-cdc-plateau-27-pour-cent-contacts",
+     "omm-el-nino-record-jusqu-en-mars-2027",
+     "noaa-cpc-el-nino-10-decembre-record-moins-probable",
+     "cacao-ci-arrivees-novembre-215000-t-el-nino",
+     "cacao-el-nino-note-sodexam-baisse-25",
+     "koaci-super-el-nino-2026-2027-secteurs-vitaux",
+     "omm-etat-climat-cop31-147c-el-nino-decembre",
+     "mozambique-el-nino-semis-retardes-alertes-telephone",
+     "sodexam-saison-deficitaire",
+     "omm-el-nino-record",
+     "sodexam-alerte-forte-chaleur-35c",
+     "cilss-abidjan-previsions-agricoles-2026-2027"
+    ],
+    "texte": "Le 3 décembre 2026, l'OMM a maintenu El Niño jusqu'en mars 2027, avec une anomalie moyenne de +3,6 °C de décembre à février. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN."
+   },
+   {
+    "ids": [
      "ebola-rdc-13037-cas-6495-deces-11-decembre",
+     "ebola-africa-cdc-plateau-27-pour-cent-contacts",
      "ebola-ecdc-rdc-12956-cas-6445-deces-9-decembre",
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
@@ -42,7 +47,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Le 7 décembre 2026, l'Africa CDC a confirmé la fin de l'épidémie d'Ebola au Nigeria après 42 jours sans nouveau cas. Le compte à rebours du Kenya s'achève le 23 décembre. La RDC reste le seul pays à transmission active : selon le ministère congolais de la Santé, elle compte 13 037 cas confirmés et 6 495 décès au 9 décembre. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau, sans recul net : seuls 27 % des contacts estimés sont identifiés, et une baisse des cas déclarés peut refléter un accès limité au terrain. Cela nuance les 18 zones de santé sans cas depuis 42 jours annoncées à Kinshasa le 7 décembre. L'OMS a averti les 6 et 8 décembre que les combats dans l'Ituri et le Nord-Kivu, qui isolent sept zones de santé, pourraient provoquer une remontée des cas. Le retour d'expérience de l'exercice INHP du 2 décembre 2026 à FHB est à demander, et aucun allègement du dispositif ne se fait sans avis de l'INHP."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active, avec 13 037 cas confirmés et 6 495 décès au 9 décembre 2026 selon Kinshasa. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau et noté que 27 % seulement des contacts estimés sont identifiés. Le Nigeria est déclaré exempt depuis le 7 décembre, le compte à rebours du Kenya s'achève le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -57,50 +62,27 @@
      "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
      "cedeao-cnib-document-voyage-1er-janvier-2027"
     ],
-    "texte": "Depuis le 4 novembre 2026, l'OMS demande la levée des restrictions de voyage liées à Ebola. Madagascar a suivi le 6 novembre, mais les États-Unis, l'Arabie saoudite, le Koweit, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : l'information des passagers en correspondance à FHB est à caler avec AERIA et les compagnies. Toute mesure ivoirienne devra être justifiée et notifiée à l'OMS (RSI, article 43). Côté CEDEAO : le 11 décembre 2026, le président ghanéen a annoncé qu'il proposerait de supprimer la carte jaune à l'entrée des États membres, sans date de réunion connue. Le 13 décembre 2026, le sommet d'Abuja a par ailleurs entériné la reconnaissance de la carte d'identité biométrique comme document de voyage à compter du 1er janvier 2027 : à préparer avec la police aux frontières et AERIA pour les vols régionaux."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exige l'attestation américaine imprimée jusqu'au 18 décembre 2026 : information des passagers en correspondance à FHB à caler avec AERIA. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
      "fhb-extension-8-millions-2030",
      "air-cote-divoire-mro-abidjan-35-milliards-decret",
      "sodexam-exercice-crise-san-pedro",
-     "europe-alertes-bombe-16-vols-5-novembre",
-     "aeria-comite-facilitation-correspondances",
      "changi-cyberattaque-1-7-million-passagers",
      "immigration-six-pays-fuite-donnees-nigeria-ghana",
      "indigo-panne-azure-300-vols-annules",
-     "maroc-projet-loi-violences-aeroports-bord-avions",
      "jfk-el-al-787-crj900-collision-repoussage",
-     "laguardia-air-canada-six-controleurs-licencies-faa-audit"
-    ],
-    "texte": "Le 12 novembre 2026, le ministre des Infrastructures a annoncé une extension de FHB pour 8 millions de passagers en 2030, contre 2,4 millions en 2025, sans coût ni calendrier détaillé : la SODEXAM doit cadrer tôt le périmètre avec AERIA et la tutelle. Dans le même esprit, le conseil des ministres du 16 décembre 2026 a ratifié un prêt de 35 milliards FCFA pour le centre de maintenance d'aéronefs d'Air Côte d'Ivoire à Abidjan (Financial Afrik, 17 décembre 2026) : emplacement et calendrier sont à vérifier avec AERIA, car ils touchent le foncier de la plateforme. Le 5 novembre 2026, la SODEXAM a mené un exercice de crise complet à San Pedro. À prévoir : un retour d'expérience écrit avec plan d'actions daté, puis le même exercice à Bouaké, Korhogo et Yamoussoukro. Le 10 décembre 2026, Changi (Singapour) a révélé le vol de données de passeport de 1,7 million de passagers, et le même jour un chercheur a exposé des failles dans les systèmes d'immigration de six pays, dont le Nigeria et le Ghana (estimations non vérifiées, failles dites corrigées). Le 14 décembre 2026, une panne Azure de onze heures a fait annuler environ 300 vols d'IndiGo. La Côte d'Ivoire n'est citée dans aucun de ces cas : la protection des données passagers et la continuité des systèmes à FHB et dans les aéroports de l'intérieur méritent une vérification avec AERIA et la Direction de la sûreté. Dans la nuit du 14 au 15 décembre 2026, deux avions se sont touchés au repoussage à JFK (El Al et Delta Connection) : sans lien avec la SODEXAM, mais un rappel pour les procédures de guidage sur les aires de trafic de l'intérieur. Le 17 décembre 2026, les États-Unis ont annoncé le licenciement de six contrôleurs après la collision de LaGuardia du 22 mars 2026, avec un audit des pointages en janvier 2027 : un rappel sur la vérification des effectifs réellement présents en tour et aux secours."
-   },
-   {
-    "ids": [
-     "uk-saf-mandat-assoupli-hefa-ptl",
-     "aci-world-previsions-2027-afrique-5-3",
+     "laguardia-air-canada-six-controleurs-licencies-faa-audit",
      "anac-easa-atelier-programme-national-saf",
-     "ci-saf-manioc-2029",
+     "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette",
-     "ethiopian-air-mozambique-contrat-gestion",
-     "air-cote-divoire-deux-a319-supplementaires",
-     "iata-octobre-2026-afrique-trafic-international-6-5",
-     "oag-afrique-sieges-decembre-2026-top10",
-     "ue-liste-securite-aerienne-12-pays-africains",
-     "afraa-espace-aerien-route-libre-abidjan-addis",
-     "kenya-airways-seabury-investisseur-strategique",
-     "nigeria-jamaique-accord-services-aeriens",
-     "somalie-avion-armee-crash-13-morts",
-     "taag-luanda-dakar-praia-vol-inaugural",
-     "somali-airlines-reprise-mogadiscio-nairobi",
-     "somaliland-interdit-espace-aerien-somali-airlines",
-     "air-peace-lagos-manchester-30-mars-2027",
-     "enugu-air-lagos-gatwick-suspendu-apis"
+     "taag-luanda-dakar-praia-vol-inaugural"
     ],
-    "texte": "Du 8 au 10 décembre 2026, l'ANAC a réuni à Abidjan, avec l'EASA, un atelier sur le programme national des carburants d'aviation durables (manioc, co-traitement agricole) : vérifier si la SODEXAM siège au futur comité national. Le 14 décembre 2026, le Royaume-Uni a assoupli son mandat SAF (plafond HEFA repoussé à 2028, obligation sur les carburants de synthèse ramenée à 25 % du niveau prévu), signe que les calendriers restent difficiles à tenir pour les compagnies. Le 8 décembre 2026, l'IATA a indiqué que le trafic africain progresse de 6,8 % en 2026, mais que les compagnies africaines seraient en perte nette cumulée de 0,1 milliard de dollars en 2027. Le 9 décembre 2026, ACI World a vu l'Afrique en tête de croissance des aéroports en 2026 (+5,3 %) et un record mondial de 10,3 milliards de passagers en 2027 : ces hypothèses restent à prendre avec prudence pour FHB. Le 9 décembre 2026, Ethiopian Airlines a obtenu la gestion d'Air Mozambique par contrat, sans prise de capital. Le 12 décembre 2026, TAAG a lancé Luanda–Dakar–Praia (deux vols par semaine, A220-300) : un signal sur la concurrence de Dakar comme plateforme régionale. Le 13 décembre 2026, Somali Airlines a repris ses vols après 35 ans (Mogadiscio–Nairobi, A320 loué), et le 15 décembre 2026 le Somaliland lui a interdit son espace aérien. Le 15 décembre 2026, Air Peace a annoncé l'accord britannique pour Lagos–Manchester dès le 30 mars 2027 en 777, autre signe de la pression sur les plateformes ouest-africaines. Le 15 décembre 2026, les vols Lagos–Londres Gatwick d'Enugu Air ont été suspendus trois jours après leur lancement du 10 décembre, sur fond de montage d'exploitation contesté : un rappel de vérifier tôt les autorisations de toute nouvelle ligne vers Abidjan. Le 21 novembre 2026, KOACI a relayé une information de Gate7 sur deux A319 loués par Air Côte d'Ivoire, à confirmer avant tout usage officiel. Le 12 décembre 2026, un avion militaire somalien s'est écrasé avec 13 personnes à bord, sans lien direct avec la SODEXAM."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé, et le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire : emplacement et calendrier à vérifier avec AERIA. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
    }
   ],
-  "prochaineCollecte": "2026-12-18T06:00:00Z"
+  "prochaineCollecte": "2026-12-18T10:00:00Z"
  },
  "items": [
   {
