@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-19T10:21:04Z",
+ "exporte": "2026-12-19T14:20:51Z",
  "briefing": {
   "date": "2026-12-19",
-  "derniereCollecte": "2026-12-19T10:02:47Z",
-  "genereLe": "2026-12-19T10:02:47Z",
+  "derniereCollecte": "2026-12-19T14:02:33Z",
+  "genereLe": "2026-12-19T14:02:33Z",
   "points": [
    {
     "ids": [
@@ -70,6 +70,7 @@
     "ids": [
      "fhb-extension-8-millions-2030",
      "air-cote-divoire-mro-abidjan-35-milliards-decret",
+     "fhb-assistance-escale-delegation-air-cote-divoire-2030",
      "sodexam-exercice-crise-san-pedro",
      "changi-cyberattaque-1-7-million-passagers",
      "immigration-six-pays-fuite-donnees-nigeria-ghana",
@@ -81,10 +82,10 @@
      "iata-perspectives-2027-afrique-perte-nette",
      "taag-luanda-dakar-praia-vol-inaugural"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé, et le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire : emplacement et calendrier à vérifier avec AERIA. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
    }
   ],
-  "prochaineCollecte": "2026-12-19T14:00:00Z"
+  "prochaineCollecte": "2026-12-19T18:00:00Z"
  },
  "items": [
   {
@@ -2098,6 +2099,26 @@
    "url": "https://www.koaci.com/article/2026/10/22/cote-divoire/societe/cote-divoire-aeroport-dabidjan-les-usagers-et-passagers-invites-a-anticiper-les-departs_201872.html",
    "zone": "ci",
    "id": "fhb-anticiper-departs"
+  },
+  {
+   "ajoute": "2026-12-19T14:02:33Z",
+   "date": "2026-12-17",
+   "motscles": [
+    "assistance en escale",
+    "FHB",
+    "Air Côte d'Ivoire",
+    "AERIA",
+    "concession"
+   ],
+   "priorite": "haute",
+   "resume": "Le 17 décembre 2026, KOACI rapporte, d'après la page du ministre des Transports Amadou Koné, que le Gouvernement a aussi décidé de confier à Air Côte d'Ivoire, à l'horizon 2030, les services d'assistance en escale de l'aéroport Félix-Houphouët-Boigny. Cette décision accompagne le centre de maintenance de la compagnie, déjà signalé. L'article ne donne ni calendrier détaillé, ni coût, ni modalités de transfert.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Cette délégation touche l'organisation de la plateforme d'Abidjan, exploitée par AERIA sous concession. À vérifier avec la tutelle et AERIA : le texte qui l'encadre, l'effet sur le contrat de concession et sur les prestataires actuels.",
+   "source": "KOACI",
+   "titre": "FHB : l'assistance en escale sera déléguée à Air Côte d'Ivoire d'ici 2030",
+   "url": "https://www.koaci.com/article/2026/12/17/cote-divoire/societe/cote-divoire-air-cote-divoire-sera-dotee-dun-centre-de-maintenance-de-reparation-a-meme-dassurer-lentretien-des-flottes-des-compagnies-de-la-sous-region_203788.html",
+   "zone": "ci",
+   "id": "fhb-assistance-escale-delegation-air-cote-divoire-2030"
   },
   {
    "ajoute": "2026-11-15T06:02:45Z",
