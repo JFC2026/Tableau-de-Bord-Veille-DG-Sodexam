@@ -1,8 +1,8 @@
 {
- "exporte": "2026-12-19T14:20:51Z",
+ "exporte": "2026-12-19T18:21:05Z",
  "briefing": {
   "date": "2026-12-19",
-  "derniereCollecte": "2026-12-19T14:02:33Z",
+  "derniereCollecte": "2026-12-19T18:02:13Z",
   "genereLe": "2026-12-19T14:02:33Z",
   "points": [
    {
@@ -85,7 +85,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
    }
   ],
-  "prochaineCollecte": "2026-12-19T18:00:00Z"
+  "prochaineCollecte": "2026-12-19T22:00:00Z"
  },
  "items": [
   {
@@ -166,25 +166,6 @@
    "url": "https://www.afraa.org/press-release-afraa-honours-afreximbank-at-58th-aga-as-free-route-airspace-gains-momentum-across-africa/",
    "zone": "afrique",
    "id": "afraa-espace-aerien-route-libre-abidjan-addis"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-19",
-   "motscles": [
-    "sûreté",
-    "TSA",
-    "Sénégal",
-    "PARSA"
-   ],
-   "priorite": "haute",
-   "resume": "Les États-Unis, avec la TSA, livrent à l'aéroport Blaise-Diagne des systèmes d'inspection à rayons X de dernière génération, en vue des Jeux olympiques de la jeunesse. Le nombre d'appareils n'est pas précisé.",
-   "secteur": "aeroportuaire",
-   "sodexam": "Exemple d'équipement de sûreté apporté par un partenaire bilatéral. Piste à creuser pour une partie de la tranche 1 du PARSA, en parallèle des échanges déjà ouverts avec le Royaume-Uni.",
-   "source": "Dakarposte",
-   "titre": "Dakar : Washington équipe l'AIBD de scanners à rayons X avant les JOJ",
-   "url": "https://www.dakarposte.com/JOJ-Dakar-2026-Washington-dote-l-AIBD-de-scanners-de-derniere-generation-pour-renforcer-la-securite-aeroportuaire_a87941.html",
-   "zone": "afrique",
-   "id": "aibd-scanners-tsa"
   },
   {
    "ajoute": "2026-10-31T13:43:23Z",
