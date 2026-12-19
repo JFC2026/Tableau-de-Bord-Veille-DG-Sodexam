@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-19T06:21:16Z",
+ "exporte": "2026-12-19T10:21:04Z",
  "briefing": {
   "date": "2026-12-19",
-  "derniereCollecte": "2026-12-19T06:02:36Z",
-  "genereLe": "2026-12-19T06:02:36Z",
+  "derniereCollecte": "2026-12-19T10:02:47Z",
+  "genereLe": "2026-12-19T10:02:47Z",
   "points": [
    {
     "ids": [
@@ -34,6 +34,7 @@
    },
    {
     "ids": [
+     "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
      "ebola-africa-cdc-13241-cas-6602-deces-12-decembre",
      "ebola-rdc-13037-cas-6495-deces-11-decembre",
      "ebola-africa-cdc-plateau-27-pour-cent-contacts",
@@ -48,7 +49,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 241 cas confirmés et 6 602 décès dans cinq pays au 12 décembre 2026, Kinshasa 13 037 cas au 9 décembre. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau et noté que 27 % seulement des contacts estimés sont identifiés. Le Nigeria est déclaré exempt depuis le 7 décembre, le compte à rebours du Kenya s'achève le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'ECDC compte 13 392 cas confirmés et 6 710 décès au 15 décembre 2026 (publication du 17 décembre), l'Africa CDC 13 241 cas et 6 602 décès au 12 décembre. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau et noté que 27 % seulement des contacts estimés sont identifiés. Le Nigeria est déclaré exempt depuis le 7 décembre, le compte à rebours du Kenya s'achève le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -83,7 +84,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé, et le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire : emplacement et calendrier à vérifier avec AERIA. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
    }
   ],
-  "prochaineCollecte": "2026-12-19T10:00:00Z"
+  "prochaineCollecte": "2026-12-19T14:00:00Z"
  },
  "items": [
   {
@@ -849,6 +850,26 @@
    "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-10",
    "zone": "afrique",
    "id": "ebola-ecdc-rdc-12956-cas-6445-deces-9-decembre"
+  },
+  {
+   "ajoute": "2026-12-19T10:02:39Z",
+   "date": "2026-12-17",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "ECDC",
+    "Bundibugyo",
+    "dépistage"
+   ],
+   "priorite": "veille",
+   "resume": "Dans sa mise à jour du 17 décembre 2026, l'ECDC recense en RDC 13 392 cas confirmés et 6 710 décès liés, données arrêtées au 15 décembre, avec huit provinces touchées et 3 782 guérisons. La transmission communautaire se poursuit en RDC. Le Nigeria est déclaré exempt depuis le 7 décembre. L'ECDC ne recense aucune interdiction de voyage dans cette page et juge non démontrée l'efficacité du dépistage à l'arrivée en Europe. Ces chiffres prolongent ceux de l'Africa CDC au 12 décembre.",
+   "secteur": "medecine",
+   "sodexam": "Pas de changement pour FHB : le dispositif sanitaire reste à caler avec l'INHP et AERIA tant que la RDC garde une transmission active.",
+   "source": "ECDC",
+   "titre": "Ebola en RDC : l'ECDC compte 13 392 cas et 6 710 décès au 15 décembre",
+   "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00026/2026-12-17",
+   "zone": "afrique",
+   "id": "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre"
   },
   {
    "ajoute": "2026-11-07T23:43:14Z",
