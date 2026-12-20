@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-20T14:21:01Z",
+ "exporte": "2026-12-20T18:20:56Z",
  "briefing": {
   "date": "2026-12-20",
-  "derniereCollecte": "2026-12-20T14:02:09Z",
-  "genereLe": "2026-12-20T10:02:38Z",
+  "derniereCollecte": "2026-12-20T18:02:28Z",
+  "genereLe": "2026-12-20T18:02:28Z",
   "points": [
    {
     "ids": [
@@ -25,15 +25,17 @@
      "koaci-super-el-nino-2026-2027-secteurs-vitaux",
      "omm-etat-climat-cop31-147c-el-nino-decembre",
      "mozambique-el-nino-semis-retardes-alertes-telephone",
+     "tanzanie-dar-es-salaam-inondations-17-decembre",
      "sodexam-saison-deficitaire",
      "omm-el-nino-record",
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'OMM a maintenu El Niño jusqu'en mars 2027, avec une anomalie moyenne de +3,6 °C de décembre à février. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN."
+    "texte": "Le 3 décembre 2026, l'OMM a maintenu El Niño jusqu'en mars 2027, avec une anomalie moyenne de +3,6 °C de décembre à février. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN. Les crues de Dar es Salaam du 17 décembre 2026 (cinq morts) illustrent l'intérêt d'alertes d'impact précoces."
    },
    {
     "ids": [
+     "ebola-oms-tedros-bunia-treve-six-mois",
      "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
      "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
      "ebola-africa-cdc-13241-cas-6602-deces-12-decembre",
@@ -50,7 +52,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre), dont 13 392 cas et 6 710 décès en RDC, où 28 des 69 zones de santé touchées n'ont plus de cas depuis plus de 21 jours. Le Nigeria est déclaré exempt depuis le 7 décembre, la fin d'épidémie est attendue au Kenya le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, l'insécurité étant devenue le premier facteur de l'épidémie. Le Nigeria est déclaré exempt depuis le 7 décembre, la fin d'épidémie est attendue au Kenya le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -87,7 +89,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-20T18:00:00Z"
+  "prochaineCollecte": "2026-12-20T22:00:00Z"
  },
  "items": [
   {
@@ -1565,6 +1567,26 @@
    "id": "ebola-oms-rdc-11114-cas-situation-preoccupante"
   },
   {
+   "ajoute": "2026-12-20T18:02:17Z",
+   "date": "2026-12-20",
+   "motscles": [
+    "Ebola",
+    "OMS",
+    "RDC",
+    "insécurité",
+    "trêve"
+   ],
+   "priorite": "veille",
+   "resume": "Le directeur général de l'OMS, de passage à Bunia le 19 décembre 2026, juge que l'insécurité est désormais le premier facteur de l'épidémie d'Ebola. Il réclame une trêve de six mois pour que les soignants atteignent les communautés touchées. Plus de 6 000 décès sont recensés, soit environ la moitié des personnes infectées, et six décès sur dix surviennent hors des centres de traitement. Cet article précise l'alerte de l'OMS du 7 décembre 2026 déjà publiée.",
+   "secteur": "medecine",
+   "sodexam": "Aucune mesure de voyage n'est citée. Le risque d'importation reste lié à la durée de l'épidémie en RDC : le dispositif sanitaire de FHB ne se desserre pas sans avis de l'INHP.",
+   "source": "Africanews",
+   "titre": "Ebola : Tedros demande une trêve de six mois dans l'est de la RDC",
+   "url": "https://www.africanews.com/2026/12/20/violence-and-insecurity-driving-ebola-outbreak-who-chief-warns/",
+   "zone": "afrique",
+   "id": "ebola-oms-tedros-bunia-treve-six-mois"
+  },
+  {
    "ajoute": "2026-11-06T05:43:33Z",
    "date": "2026-11-06",
    "motscles": [
@@ -2847,6 +2869,25 @@
    "url": "https://www.afraa.org/taag-operates-inaugural-flight-connecting-angola-senegal-and-cabo-verde/",
    "zone": "afrique",
    "id": "taag-luanda-dakar-praia-vol-inaugural"
+  },
+  {
+   "ajoute": "2026-12-20T18:02:17Z",
+   "date": "2026-12-17",
+   "motscles": [
+    "Tanzanie",
+    "inondations",
+    "pluies",
+    "alerte"
+   ],
+   "priorite": "veille",
+   "resume": "Deux jours de fortes pluies ont fait déborder deux rivières à Dar es Salaam, submergeant plusieurs quartiers et laissant des centaines de personnes sans abri. Cinq décès sont confirmés par les autorités régionales. La route vers Morogoro a été coupée un temps. D'autres orages sont attendus sur la côte nord jusqu'au 20 décembre 2026. L'article ne cite pas El Niño.",
+   "secteur": "meteorologie",
+   "sodexam": "Impact indirect : un épisode de pluies extrêmes en Afrique de l'Est rappelle l'intérêt d'alertes d'impact diffusées tôt, objet du programme VIGICLIMM. À garder comme exemple pour la communication de la DMN.",
+   "source": "Africanews",
+   "titre": "Tanzanie : pluies et crues à Dar es Salaam, cinq morts le 17 décembre",
+   "url": "https://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
+   "zone": "afrique",
+   "id": "tanzanie-dar-es-salaam-inondations-17-decembre"
   },
   {
    "ajoute": "2026-11-22T22:02:42Z",
