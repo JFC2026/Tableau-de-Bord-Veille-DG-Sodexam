@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-20T06:21:16Z",
+ "exporte": "2026-12-20T10:20:47Z",
  "briefing": {
   "date": "2026-12-20",
-  "derniereCollecte": "2026-12-20T06:02:45Z",
-  "genereLe": "2026-12-20T06:02:45Z",
+  "derniereCollecte": "2026-12-20T10:02:38Z",
+  "genereLe": "2026-12-20T10:02:38Z",
   "points": [
    {
     "ids": [
@@ -34,6 +34,7 @@
    },
    {
     "ids": [
+     "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
      "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
      "ebola-africa-cdc-13241-cas-6602-deces-12-decembre",
      "ebola-rdc-13037-cas-6495-deces-11-decembre",
@@ -49,7 +50,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'ECDC compte 13 392 cas confirmés et 6 710 décès au 15 décembre 2026 (publication du 17 décembre), l'Africa CDC 13 241 cas et 6 602 décès au 12 décembre. Le 11 décembre 2026, l'Africa CDC a parlé d'un plateau et noté que 27 % seulement des contacts estimés sont identifiés. Le Nigeria est déclaré exempt depuis le 7 décembre, le compte à rebours du Kenya s'achève le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre), dont 13 392 cas et 6 710 décès en RDC, où 28 des 69 zones de santé touchées n'ont plus de cas depuis plus de 21 jours. Le Nigeria est déclaré exempt depuis le 7 décembre, la fin d'épidémie est attendue au Kenya le 23 décembre. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -77,15 +78,16 @@
      "indigo-panne-azure-300-vols-annules",
      "jfk-el-al-787-crj900-collision-repoussage",
      "laguardia-air-canada-six-controleurs-licencies-faa-audit",
+     "laguardia-controleurs-suspension-30-jours-faa",
      "anac-easa-atelier-programme-national-saf",
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette",
      "taag-luanda-dakar-praia-vol-inaugural"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-20T10:00:00Z"
+  "prochaineCollecte": "2026-12-20T14:00:00Z"
  },
  "items": [
   {
@@ -521,6 +523,26 @@
    "url": "https://allafrica.com/stories/202612160130.html",
    "zone": "afrique",
    "id": "ebola-africa-cdc-13241-cas-6602-deces-12-decembre"
+  },
+  {
+   "ajoute": "2026-12-20T10:02:38Z",
+   "date": "2026-12-19",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "Africa CDC",
+    "Kenya",
+    "RSI"
+   ],
+   "priorite": "veille",
+   "resume": "Au point de presse du 17 décembre 2026, l'Africa CDC a chiffré l'épidémie à 13 423 cas confirmés et 6 714 décès, avec une létalité proche de 50 %. La RDC, seul pays à transmission active, compte 13 392 cas et 6 710 décès dans 69 zones de santé : 28 n'ont plus de cas depuis plus de 21 jours, 41 restent actives. Le Nigeria a un cas confirmé et est déclaré exempt, le Kenya neuf cas et deux décès, avec une déclaration de fin attendue le 23 décembre. Ces chiffres prolongent ceux de l'ECDC du 15 décembre.",
+   "secteur": "medecine",
+   "sodexam": "Pas de changement pour le risque d'importation en Côte d'Ivoire. Le dispositif sanitaire de l'aéroport FHB reste à tenir avec l'INHP et AERIA jusqu'à la déclaration de fin au Kenya.",
+   "source": "Xinhua via The Star",
+   "titre": "Ebola : l'Africa CDC compte 13 423 cas et 6 714 décès au 18 décembre",
+   "url": "https://www.thestar.com.my/news/world/2026/12/19/roundup-ebola-cases-top-13400-at-7-month-mark-africa-cdc",
+   "zone": "afrique",
+   "id": "ebola-africa-cdc-13423-cas-6714-deces-18-decembre"
   },
   {
    "ajoute": "2026-11-02T17:56:58Z",
@@ -2355,6 +2377,26 @@
    "url": "https://www.air-journal.fr/2026-12-17-collision-dair-canada-a-new-york-laguardia-six-controleurs-licencies-la-faa-face-a-un-audit-sur-ses-pointages-5282025.html",
    "zone": "monde",
    "id": "laguardia-air-canada-six-controleurs-licencies-faa-audit"
+  },
+  {
+   "ajoute": "2026-12-20T10:02:38Z",
+   "date": "2026-12-18",
+   "motscles": [
+    "LaGuardia",
+    "FAA",
+    "contrôleurs aériens",
+    "sécurité",
+    "NATCA"
+   ],
+   "priorite": "veille",
+   "resume": "Selon AeroTime, qui cite le Wall Street Journal et Reuters, deux contrôleurs du LaGuardia avaient quitté leur poste le soir de la collision du 22 mars 2026 entre un CRJ900 d'Air Canada Express et un véhicule de pompiers. Ils recevront finalement 30 jours de suspension au lieu d'une révocation, après une procédure disciplinaire impliquant le syndicat NATCA. Ce point nuance l'article du 17 décembre 2026 sur des licenciements. Un audit du ministère des Transports sur le pointage à la FAA doit débuter en janvier 2027.",
+   "secteur": "aeronautique",
+   "sodexam": "Rappel utile pour la sûreté et la sécurité des opérations : les effectifs minimaux en tour et le suivi des présences sont à vérifier dans les aéroports de l'intérieur exploités par la SODEXAM, avec l'ANAC.",
+   "source": "AeroTime",
+   "titre": "LaGuardia : les deux contrôleurs visés écopent de 30 jours de suspension, pas d'un licenciement",
+   "url": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
+   "zone": "monde",
+   "id": "laguardia-controleurs-suspension-30-jours-faa"
   },
   {
    "ajoute": "2026-12-12T10:02:37Z",
