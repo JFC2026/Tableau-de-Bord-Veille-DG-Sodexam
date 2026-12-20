@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-19T22:21:06Z",
+ "exporte": "2026-12-20T06:21:16Z",
  "briefing": {
-  "date": "2026-12-19",
-  "derniereCollecte": "2026-12-19T22:02:23Z",
-  "genereLe": "2026-12-19T14:02:33Z",
+  "date": "2026-12-20",
+  "derniereCollecte": "2026-12-20T06:02:45Z",
+  "genereLe": "2026-12-20T06:02:45Z",
   "points": [
    {
     "ids": [
@@ -64,7 +64,7 @@
      "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
      "cedeao-cnib-document-voyage-1er-janvier-2027"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Emirates exigeait l'attestation américaine imprimée jusqu'au 18 décembre 2026 : information des passagers en correspondance à FHB à caler avec AERIA. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine pour les vols vers les États-Unis, exigée par Emirates sous forme imprimée, était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -85,7 +85,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté."
    }
   ],
-  "prochaineCollecte": "2026-12-20T06:00:00Z"
+  "prochaineCollecte": "2026-12-20T10:00:00Z"
  },
  "items": [
   {
