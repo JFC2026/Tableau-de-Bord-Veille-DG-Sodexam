@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-21T18:20:59Z",
+ "exporte": "2026-12-21T22:20:54Z",
  "briefing": {
   "date": "2026-12-21",
-  "derniereCollecte": "2026-12-21T18:02:21Z",
-  "genereLe": "2026-12-21T14:02:51Z",
+  "derniereCollecte": "2026-12-21T22:02:32Z",
+  "genereLe": "2026-12-21T22:02:32Z",
   "points": [
    {
     "ids": [
@@ -35,6 +35,7 @@
    },
    {
     "ids": [
+     "ebola-rdc-centres-traitement-violences-msf-beni",
      "ebola-oms-tedros-bunia-treve-six-mois",
      "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
      "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
@@ -52,7 +53,7 @@
      "ebola-rdc-12484-cas-6162-deces-acp",
      "ebola-rdc-6000-deces-12254-cas"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, l'insécurité étant devenue le premier facteur de l'épidémie. Le Nigeria est déclaré exempt depuis le 7 décembre, la fin d'épidémie est attendue au Kenya le 23 décembre 2026. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et une dépêche AP du 21 décembre 2026 signale des incendies criminels contre un centre de MSF à Beni : l'insécurité est devenue le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre, la fin d'épidémie est attendue au Kenya le 23 décembre 2026. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -90,7 +91,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-21T22:00:00Z"
+  "prochaineCollecte": "2026-12-22T06:00:00Z"
  },
  "items": [
   {
@@ -1800,6 +1801,26 @@
    "url": "https://en.sedaily.com/international/2026/10/27/ebola-spreads-beyond-congo-as-death-toll-tops-4800",
    "zone": "afrique",
    "id": "ebola-rdc-bilan-4803-deces"
+  },
+  {
+   "ajoute": "2026-12-21T22:02:32Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "MSF",
+    "insécurité",
+    "riposte"
+   ],
+   "priorite": "veille",
+   "resume": "Selon une dépêche AP reprise par Africanews le 21 décembre 2026, les violences contre les centres de traitement d'Ebola et les soignants se durcissent en RDC. Quatre des huit provinces touchées sont concernées. Le centre de MSF à Beni, au Nord-Kivu, qui soignait 36 patients, a subi deux incendies criminels, et un autre centre de santé soutenu par MSF a été visé sans faire de blessé. MSF décrit une méfiance et une hostilité sans précédent, nourries par la désinformation, et demande des moyens pour le dépistage et le suivi des contacts. Cet article complète le déplacement du directeur général de l'OMS à Bunia.",
+   "secteur": "medecine",
+   "sodexam": "Impact indirect : l'insécurité freine la riposte et prolonge le risque d'exportation de cas. Le dispositif sanitaire de FHB reste à maintenir avec l'INHP et AERIA, sans allègement avant leur avis.",
+   "source": "AP via Africanews",
+   "titre": "Ebola en RDC : les attaques contre les centres de traitement et les soignants s'aggravent",
+   "url": "https://www.africanews.com/2026/12/21/ebola-treatment-centres-in-dr-congo-face-increasing-violence-workers-warn/",
+   "zone": "afrique",
+   "id": "ebola-rdc-centres-traitement-violences-msf-beni"
   },
   {
    "ajoute": "2026-10-27T09:43:28Z",
