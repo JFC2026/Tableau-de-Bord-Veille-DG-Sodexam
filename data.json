@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-21T10:20:42Z",
+ "exporte": "2026-12-21T14:20:51Z",
  "briefing": {
   "date": "2026-12-21",
-  "derniereCollecte": "2026-12-21T10:02:28Z",
-  "genereLe": "2026-12-21T06:02:11Z",
+  "derniereCollecte": "2026-12-21T14:02:51Z",
+  "genereLe": "2026-12-21T14:02:51Z",
   "points": [
    {
     "ids": [
@@ -84,12 +84,13 @@
      "anac-easa-atelier-programme-national-saf",
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette",
-     "taag-luanda-dakar-praia-vol-inaugural"
+     "taag-luanda-dakar-praia-vol-inaugural",
+     "kenya-aviation-greve-suspendue-8-janvier-2027"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026)."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-21T14:00:00Z"
+  "prochaineCollecte": "2026-12-21T18:00:00Z"
  },
  "items": [
   {
@@ -2359,6 +2360,26 @@
    "url": "https://aviationweek.com/air-transport/airlines-lessors/kenya-airways-hires-seabury-find-strategic-investor",
    "zone": "afrique",
    "id": "kenya-airways-seabury-investisseur-strategique"
+  },
+  {
+   "ajoute": "2026-12-21T14:02:29Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "Kenya",
+    "grève",
+    "aviation civile",
+    "syndicat",
+    "Nairobi"
+   ],
+   "priorite": "veille",
+   "resume": "Le syndicat des travailleurs de l'aviation du Kenya et l'autorité de l'aviation civile ont annoncé dans une déclaration commune la suspension jusqu'au 8 janvier 2027 d'un préavis de grève de sept jours, qui visait le 23 décembre 2026. Le syndicat dit que trois conventions collectives, notamment sur les révisions de salaires, n'ont jamais été signées ni appliquées. Il explique ne pas vouloir perturber les voyageurs pendant les fêtes. Les agents de l'aviation kényane ont déjà fait grève plusieurs fois en 2026.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect : aucun effet attendu sur les aéroports ivoiriens. À suivre si le conflit reprend après le 8 janvier 2027, pour les correspondances via le Kenya.",
+   "source": "Reuters via Africanews",
+   "titre": "Kenya : le syndicat de l'aviation suspend son préavis de grève jusqu'au 8 janvier 2027",
+   "url": "https://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
+   "zone": "afrique",
+   "id": "kenya-aviation-greve-suspendue-8-janvier-2027"
   },
   {
    "ajoute": "2026-11-21T18:02:32Z",
