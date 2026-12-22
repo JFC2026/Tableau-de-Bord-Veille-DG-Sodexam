@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-22T10:20:50Z",
+ "exporte": "2026-12-22T12:20:46Z",
  "briefing": {
   "date": "2026-12-22",
-  "derniereCollecte": "2026-12-22T10:02:22Z",
-  "genereLe": "2026-12-22T10:02:22Z",
+  "derniereCollecte": "2026-12-22T12:02:39Z",
+  "genereLe": "2026-12-22T12:02:39Z",
   "points": [
    {
     "ids": [
@@ -88,12 +88,13 @@
      "taag-luanda-dakar-praia-vol-inaugural",
      "kenya-aviation-greve-suspendue-8-janvier-2027",
      "air-india-reseau-vol-pieces-detachees-plainte",
-     "maroc-onmt-objectif-2027-sieges-14-47-millions"
+     "maroc-onmt-objectif-2027-sieges-14-47-millions",
+     "lituanie-kaunas-ballons-contrebande-ryanair"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026). Côté sûreté des stocks, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance (Air Journal, 21 décembre 2026)."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026). Côté sûreté, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance (Air Journal, 21 décembre 2026), et des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas, en Lituanie, dans la nuit du 18 au 19 décembre 2026 (Air Journal, 21 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-22T14:00:00Z"
+  "prochaineCollecte": "2026-12-22T18:00:00Z"
  },
  "items": [
   {
@@ -2350,6 +2351,26 @@
    "url": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
    "zone": "monde",
    "id": "laguardia-controleurs-suspension-30-jours-faa"
+  },
+  {
+   "ajoute": "2026-12-22T12:02:30Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "sûreté",
+    "contrebande",
+    "ballons",
+    "Lituanie",
+    "incident au sol"
+   ],
+   "priorite": "veille",
+   "resume": "Dans la nuit du 18 au 19 décembre 2026, vers 2 h 10, deux ballons chargés d'environ 3 000 paquets de cigarettes de contrebande ont touché la queue d'un Ryanair en stationnement à l'aéroport de Kaunas, selon les autorités lituaniennes. L'avion n'a pas présenté de dégât après inspection et a volé vers Málaga, mais un autre appareil a dû retarder son atterrissage. Les ballons viendraient de Biélorussie, qui nie toute implication. Vilnius a fermé à de nombreuses reprises depuis octobre 2025 pour le même motif.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Cas lointain, sans lien direct avec l'Afrique de l'Ouest. Il rappelle qu'un objet aérien non habité de petite taille peut perturber l'exploitation d'une plateforme : à garder en repère pour les procédures de sûreté et de coordination avec l'ASECNA.",
+   "source": "Air Journal",
+   "titre": "Lituanie : des ballons de contrebande heurtent un Ryanair à l'arrêt à Kaunas",
+   "url": "https://www.air-journal.fr/2026-12-21-lituanie-des-ballons-de-contrebande-de-cigarettes-heurtent-un-vol-ryanair-en-partance-pour-malaga-5285036.html",
+   "zone": "monde",
+   "id": "lituanie-kaunas-ballons-contrebande-ryanair"
   },
   {
    "ajoute": "2026-12-22T06:02:32Z",
