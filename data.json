@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-22T06:20:54Z",
+ "exporte": "2026-12-22T10:20:50Z",
  "briefing": {
   "date": "2026-12-22",
-  "derniereCollecte": "2026-12-22T06:02:52Z",
-  "genereLe": "2026-12-22T06:02:52Z",
+  "derniereCollecte": "2026-12-22T10:02:22Z",
+  "genereLe": "2026-12-22T10:02:22Z",
   "points": [
    {
     "ids": [
@@ -68,7 +68,7 @@
      "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
      "cedeao-cnib-document-voyage-1er-janvier-2027"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine pour les vols vers les États-Unis, exigée par Emirates sous forme imprimée, était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine pour les vols vers les États-Unis, exigée par Emirates sous forme imprimée, était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA. Nairobi a installé dix portiques biométriques à l'immigration (Aviation Week, 21 décembre 2026), une référence possible pour FHB."
    },
    {
     "ids": [
@@ -93,7 +93,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026). Côté sûreté des stocks, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance (Air Journal, 21 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-22T10:00:00Z"
+  "prochaineCollecte": "2026-12-22T14:00:00Z"
  },
  "items": [
   {
@@ -2410,6 +2410,26 @@
    "url": "https://www.africanews.com/2026/12/16/mozambique-farmers-turn-to-climate-smart-technology-and-improved-seeds-as-el-nino-threaten/",
    "zone": "afrique",
    "id": "mozambique-el-nino-semis-retardes-alertes-telephone"
+  },
+  {
+   "ajoute": "2026-12-22T10:02:13Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "e-gates",
+    "biométrie",
+    "immigration",
+    "Nairobi",
+    "KAA"
+   ],
+   "priorite": "veille",
+   "resume": "L'aéroport Jomo Kenyatta de Nairobi a installé dix e-gates à l'immigration, cinq à l'arrivée et cinq au départ. Ils s'ouvrent après lecture de la puce du passeport, puis contrôle du visage et de l'empreinte. Selon la Kenya Airports Authority, un passage prend environ 30 secondes contre 3 minutes à un guichet. La première phase vise les Kényans de 16 à 60 ans inscrits avec un passeport à puce, et les guichets avec agent restent ouverts.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Point de comparaison pour FHB, où le contrôle aux frontières relève de la police et où AERIA exploite la plateforme. Utile si la carte d'identité biométrique CEDEAO, document de voyage dès le 1er janvier 2027, ouvre la voie à des portiques à Abidjan.",
+   "source": "Aviation Week",
+   "titre": "Nairobi : dix portiques biométriques à l'immigration de JKIA, 30 secondes par passage",
+   "url": "https://aviationweek.com/air-transport/airports-networks/airport-updates-latest-news-global-market-wc-december-21-2026",
+   "zone": "afrique",
+   "id": "nairobi-jkia-e-gates-immigration-30-secondes"
   },
   {
    "ajoute": "2026-10-29T08:43:58Z",
