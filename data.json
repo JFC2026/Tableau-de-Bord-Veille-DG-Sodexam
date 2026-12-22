@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-21T22:20:54Z",
+ "exporte": "2026-12-22T06:20:54Z",
  "briefing": {
-  "date": "2026-12-21",
-  "derniereCollecte": "2026-12-21T22:02:32Z",
-  "genereLe": "2026-12-21T22:02:32Z",
+  "date": "2026-12-22",
+  "derniereCollecte": "2026-12-22T06:02:52Z",
+  "genereLe": "2026-12-22T06:02:52Z",
   "points": [
    {
     "ids": [
@@ -86,12 +86,14 @@
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette",
      "taag-luanda-dakar-praia-vol-inaugural",
-     "kenya-aviation-greve-suspendue-8-janvier-2027"
+     "kenya-aviation-greve-suspendue-8-janvier-2027",
+     "air-india-reseau-vol-pieces-detachees-plainte",
+     "maroc-onmt-objectif-2027-sieges-14-47-millions"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026)."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À noter : à LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève du 23 décembre 2026 est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026). Côté sûreté des stocks, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance (Air Journal, 21 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-22T06:00:00Z"
+  "prochaineCollecte": "2026-12-22T10:00:00Z"
  },
  "items": [
   {
@@ -251,6 +253,26 @@
    "id": "air-cote-divoire-mro-abidjan-35-milliards-decret"
   },
   {
+   "ajoute": "2026-12-22T06:02:32Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "Air India",
+    "maintenance",
+    "traçabilité",
+    "sûreté",
+    "pièces détachées"
+   ],
+   "priorite": "veille",
+   "resume": "Le 18 décembre 2026, Air India a déposé plainte à New Delhi contre des employés accusés d'avoir sorti pendant environ un an des pièces de maintenance critiques du magasin de l'aéroport, puis de les avoir revendues à des intermédiaires. La perte est estimée à 25 millions de roupies, avec un risque de hausse. Quinze personnes et deux sociétés sont visées. Aucune pièce contrefaite n'est confirmée comme installée sur un appareil en service.",
+   "secteur": "aeronautique",
+   "sodexam": "Impact indirect. Le dossier rappelle l'intérêt du contrôle d'accès et de la traçabilité des magasins et zones réservées, à vérifier dans le cadre du plan de sûreté avec la Direction de la sûreté et AERIA.",
+   "source": "Air Journal, d'après Reuters",
+   "titre": "Air India porte plainte contre un réseau interne de vols de pièces détachées",
+   "url": "https://www.air-journal.fr/2026-12-21-air-india-denonce-un-reseau-interne-de-vols-de-pieces-davions-revendues-au-moyen-orient-et-en-asie-5285051.html",
+   "zone": "monde",
+   "id": "air-india-reseau-vol-pieces-detachees-plainte"
+  },
+  {
    "ajoute": "2026-12-16T22:02:24Z",
    "date": "2026-12-16",
    "motscles": [
@@ -387,26 +409,6 @@
    "url": "https://www.koaci.com/article/2026/12/15/cote-divoire/environement/cote-divoire-29-milliards-fcfa-pour-restaurer-les-sites-devastes-par-lorpaillage-illegal-50-millions-de-dollars-pour-les-victimes-du-changement-climatique_203716.html",
    "zone": "ci",
    "id": "ci-fonds-pertes-prejudices-50-millions-dollars"
-  },
-  {
-   "ajoute": "2026-10-27T10:44:37Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "SAF",
-    "ANAC",
-    "manioc",
-    "décarbonation",
-    "OACI ACT-SAF"
-   ],
-   "priorite": "haute",
-   "resume": "L'ANAC a présenté le 3 septembre 2026 une étude de faisabilité commerciale sur les carburants d'aviation durables, financée par la France via le programme ACT-SAF de l'OACI. L'éthanol de manioc est la piste privilégiée, la noix de cajou est aussi étudiée, avec un co-traitement possible à la SIR. La première production est visée pour 2028-2029, sans budget ni volume publiés. L'étude pose des conditions : pas de concurrence avec les usages alimentaires, certification, cadre réglementaire et gouvernance nationale.",
-   "secteur": "aeronautique",
-   "sodexam": "Le sujet rejoint directement le PSED 2026-2035 et le volet décarbonation des aéroports. La SODEXAM gagnerait à se positionner dans la future gouvernance nationale SAF, au titre de la plateforme FHB et des besoins d'avitaillement à l'intérieur.",
-   "source": "Pulse.ci",
-   "titre": "Carburant d'aviation durable : la Côte d'Ivoire vise une production nationale vers 2028-2029",
-   "url": "https://www.pulse.ci/article/des-avions-qui-volent-au-manioc-la-cote-divoire-veut-y-croire-des-2029-2026102313424566236",
-   "zone": "ci",
-   "id": "ci-saf-manioc-2029"
   },
   {
    "ajoute": "2026-12-03T22:02:29Z",
@@ -628,25 +630,6 @@
    "id": "ebola-africa-cdc-plateau-27-pour-cent-contacts"
   },
   {
-   "ajoute": "2026-10-27T07:43:56Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "Ebola",
-    "Africa CDC",
-    "Bundibugyo",
-    "coordination régionale"
-   ],
-   "priorite": "haute",
-   "resume": "Le directeur général d'Africa CDC, Jean Kaseya, a convoqué une réunion virtuelle extraordinaire des ministres africains de la Santé pour le 28 octobre, après le premier cas confirmé au Nigeria. L'épidémie, due à la souche Bundibugyo sans vaccin ni traitement homologué, dépassait alors 9 500 cas et 4 600 décès. L'OMS la décrit comme l'épidémie d'Ebola à la croissance la plus rapide jamais observée.",
-   "secteur": "medecine",
-   "sodexam": "Des recommandations continentales sur les voyages pourraient sortir de cette réunion. Il faudra en suivre les conclusions dès le 28 octobre pour ajuster le dispositif des aéroports.",
-   "source": "GBC Ghana",
-   "titre": "Ebola : Africa CDC réunit les ministres africains de la Santé le 28 octobre",
-   "url": "https://www.gbcghanaonline.com/news/ebola-spreads/2026/",
-   "zone": "afrique",
-   "id": "ebola-africa-cdc-reunion-ministres"
-  },
-  {
    "ajoute": "2026-10-31T06:43:48Z",
    "date": "2026-10-31",
    "motscles": [
@@ -742,24 +725,6 @@
    "url": "https://www.aip.ci/cote-divoire-aip-securite-sanitaire-aux-frontieres-la-cote-divoire-teste-son-dispositif-de-riposte-contre-ebola-a-laeroport-felix-houphouet-boigny/",
    "zone": "ci",
    "id": "ebola-ci-exercice-simulation-fhb-inhp"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "Ebola",
-    "INHP",
-    "COUSP"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministère de la Santé confirme qu'aucun cas n'a été détecté sur le territoire. Le Centre des opérations d'urgence de santé publique est en alerte depuis le 20 mai 2026 et les contrôles ont été renforcés à toutes les frontières. L'article ne détaille pas les mesures prises à l'aéroport d'Abidjan.",
-   "secteur": "medecine",
-   "sodexam": "Rien n'est dit sur les aéroports de l'intérieur. Un point avec les services de santé aux frontières permettrait de savoir ce qui est réellement en place à Bouaké, Korhogo, San Pedro et Yamoussoukro.",
-   "source": "Yeclo",
-   "titre": "Côte d'Ivoire : aucun cas d'Ebola, vigilance relevée aux frontières",
-   "url": "https://www.yeclo.com/ebola-aucun-cas-en-cote-divoire-vigilance-renforcee/",
-   "zone": "ci",
-   "id": "ebola-ci-vigilance"
   },
   {
    "ajoute": "2026-10-31T03:43:47Z",
@@ -957,26 +922,6 @@
    "url": "https://streamlinefeed.co.ke/news/health-expert-warns-ghana-against-relying-on-airport-temperature-checks-for-ebola-screening",
    "zone": "afrique",
    "id": "ebola-ghana-expert-limites-controle-temperature"
-  },
-  {
-   "ajoute": "2026-10-27T07:43:56Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "Ebola",
-    "Ghana",
-    "Kotoka",
-    "contrôle sanitaire",
-    "exercice"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministère ghanéen de la Santé a renforcé le contrôle sanitaire aux points d'entrée, surtout aux aéroports internationaux, avec Ghana Airports Company et l'autorité de l'aviation civile. Des exercices de simulation ont eu lieu à l'aéroport d'Accra. Les voyageurs venant de zones à risque seront suivis pendant 21 jours. Le Ghana, qui n'a aucun cas, cite les vols directs avec le Kenya et les liaisons fréquentes avec le Nigeria comme principaux risques.",
-   "secteur": "medecine",
-   "sodexam": "Le Ghana associe d'emblée l'exploitant aéroportuaire et l'aviation civile et organise un exercice sur site. Un exercice du même type à FHB, avec l'INHP et AERIA, serait un bon test de notre dispositif.",
-   "source": "GBC Ghana",
-   "titre": "Ebola : le Ghana renforce le filtrage aux aéroports et suit les arrivants 21 jours",
-   "url": "https://www.gbcghanaonline.com/news/health/ghana-intensifies-ebola-surveillance-after-cases-confirmed-in-kenya-nigeria/2026/",
-   "zone": "afrique",
-   "id": "ebola-ghana-filtrage-aeroports"
   },
   {
    "ajoute": "2026-10-28T14:44:20Z",
@@ -1408,26 +1353,6 @@
    "url": "https://www.ghanaweb.com/GhanaHomePage/africa/Nigeria-ends-21-day-Ebola-contact-monitoring-with-no-secondary-transmission-2061282",
    "zone": "afrique",
    "id": "ebola-nigeria-fin-suivi-62-contacts"
-  },
-  {
-   "ajoute": "2026-10-27T13:45:08Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "interdiction de vol",
-    "NCAA",
-    "FAAN"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministre nigérian de l'Aviation, Festus Keyamo, a fait inscrire sur une liste d'interdiction de vol, pour au moins 21 jours, 46 personnes ayant été en contact avec la patiente atteinte d'Ebola. L'autorité de l'aviation civile (NCAA) doit en informer les compagnies locales et étrangères. La FAAN renforce le dépistage dans tous les aéroports internationaux : contrôle de température, historique de voyage, déclaration sanitaire numérique. Le nombre de contacts suivis a depuis été porté à 53 par le ministère de la Santé.",
-   "secteur": "aeronautique",
-   "sodexam": "C'est le premier cas régional où l'aviation civile bloque des passagers sur une liste sanitaire transmise aux compagnies. Il faut vérifier avec l'ANAC et l'INHP si une telle liste pourrait être reçue et appliquée à FHB et sur nos aéroports de l'intérieur, et par qui.",
-   "source": "Arise News",
-   "titre": "Ebola : le Nigeria interdit de vol 46 contacts pendant 21 jours",
-   "url": "https://www.arise.tv/ebola-keyamo-orders-21-day-no-fly-restriction-for-46-contacts-tightens-airport-surveillance/",
-   "zone": "afrique",
-   "id": "ebola-nigeria-interdiction-vol-46-contacts"
   },
   {
    "ajoute": "2026-10-26T21:44:10Z",
@@ -2112,42 +2037,6 @@
    "id": "europe-alertes-bombe-16-vols-5-novembre"
   },
   {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "FAA",
-    "aptitude médicale",
-    "pilotes"
-   ],
-   "priorite": "veille",
-   "resume": "Un projet de règle permettrait aux pilotes diabétiques non traités par insuline d'obtenir leur certificat directement auprès d'un médecin examinateur, soit environ 3 000 dossiers par an. La FAA est passée de 52 à 78 médecins pour résorber ses retards.",
-   "secteur": "medecine",
-   "sodexam": "Pas d'effet direct : l'ANAC suit l'Annexe 1 de l'OACI. Utile en revanche si la question des délais d'aptitude médicale des personnels aéronautiques revient en Côte d'Ivoire.",
-   "source": "AVweb",
-   "titre": "FAA : la certification médicale des pilotes va être simplifiée",
-   "url": "https://avweb.com/air-shows-events/nbaa/faa-streamline-pilot-medical-certification/",
-   "zone": "monde",
-   "id": "faa-certification-medicale"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "AERIA",
-    "FHB",
-    "accès"
-   ],
-   "priorite": "haute",
-   "resume": "Plusieurs événements se tiennent en même temps à Abidjan en octobre et risquent de saturer les accès routiers à l'aéroport. AERIA invite les voyageurs à partir plus tôt pour ne pas manquer l'enregistrement.",
-   "secteur": "aeroportuaire",
-   "sodexam": "L'accès terrestre reste le point faible de FHB. Le sujet relève de l'exploitant, mais il pèse sur l'image de la plateforme et rejoint le projet de terminaux lagunaires.",
-   "source": "KOACI",
-   "titre": "FHB : AERIA demande aux passagers d'anticiper leur départ",
-   "url": "https://www.koaci.com/article/2026/10/22/cote-divoire/societe/cote-divoire-aeroport-dabidjan-les-usagers-et-passagers-invites-a-anticiper-les-departs_201872.html",
-   "zone": "ci",
-   "id": "fhb-anticiper-departs"
-  },
-  {
    "ajoute": "2026-12-19T14:02:33Z",
    "date": "2026-12-17",
    "motscles": [
@@ -2463,6 +2352,26 @@
    "id": "laguardia-controleurs-suspension-30-jours-faa"
   },
   {
+   "ajoute": "2026-12-22T06:02:32Z",
+   "date": "2026-12-20",
+   "motscles": [
+    "Maroc",
+    "capacité aérienne",
+    "ONMT",
+    "easyJet",
+    "benchmark"
+   ],
+   "priorite": "veille",
+   "resume": "L'Office national marocain du tourisme vise 21,8 millions d'arrivées en 2027 et 14,47 millions de sièges contractualisés, soit 8 % de plus qu'en 2026. En 2026, la capacité contractuelle atteint 13,39 millions de sièges (+8,6 %) et le réseau compte 335 routes, dont 35 nouvelles. easyJet a ouvert à Marrakech sa première base hors Union européenne.",
+   "secteur": "aeronautique",
+   "sodexam": "Benchmark utile : le Maroc adosse sa croissance aérienne à des contrats de capacité avec les compagnies. Impact indirect pour la SODEXAM, qui peut s'en inspirer pour la promotion des aéroports de l'intérieur.",
+   "source": "Air Journal",
+   "titre": "Maroc : 21,8 millions de touristes visés en 2027, 14,47 millions de sièges d'avion",
+   "url": "https://www.air-journal.fr/2026-12-20-le-maroc-veut-accueillir-218-millions-de-touristes-en-2027-avec-8-de-capacite-aerienne-en-plus-5284877.html",
+   "zone": "afrique",
+   "id": "maroc-onmt-objectif-2027-sieges-14-47-millions"
+  },
+  {
    "ajoute": "2026-12-12T10:02:37Z",
    "date": "2026-12-11",
    "motscles": [
@@ -2738,24 +2647,6 @@
    "url": "https://www.sortiraparis.com/en/news/in-paris/articles/357220-november-5-airport-strike-flights-canceled-at-orly-and-roissy",
    "zone": "monde",
    "id": "paris-greve-dgac-aeroports-5-novembre"
-  },
-  {
-   "ajoute": "2026-10-26T11:28:00Z",
-   "date": "2026-10-22",
-   "motscles": [
-    "plan d'urgence",
-    "Burkina Faso",
-    "exercice"
-   ],
-   "priorite": "veille",
-   "resume": "La Société des aéroports du Faso a formé les intervenants de la plateforme à son plan d'urgence révisé. Un exercice sur table suivra pour éprouver la chaîne d'alerte, la coordination et la continuité d'activité.",
-   "secteur": "aeroportuaire",
-   "sodexam": "Bon point de comparaison. Même question chez nous : à quand remonte le dernier exercice, et quels écarts ont été corrigés depuis ?",
-   "source": "Faso7",
-   "titre": "Ouagadougou : la SAFA révise son plan d'urgence et prépare un exercice sur table",
-   "url": "https://faso7.com/2026/10/22/aeroport-international-de-ouagadougou-la-safa-renforce-la-preparation-aux-situations-durgence/",
-   "zone": "afrique",
-   "id": "safa-plan-urgence"
   },
   {
    "ajoute": "2026-11-18T14:02:23Z",
