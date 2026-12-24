@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-24T12:20:53Z",
+ "exporte": "2026-12-24T18:20:59Z",
  "briefing": {
   "date": "2026-12-24",
-  "derniereCollecte": "2026-12-24T12:02:21Z",
-  "genereLe": "2026-12-24T06:02:35Z",
+  "derniereCollecte": "2026-12-24T18:02:55Z",
+  "genereLe": "2026-12-24T18:02:55Z",
   "points": [
    {
     "ids": [
@@ -36,6 +36,7 @@
    },
    {
     "ids": [
+     "ebola-kenya-fin-epidemie-23-decembre",
      "ebola-rdc-centres-traitement-violences-msf-beni",
      "ebola-oms-tedros-bunia-treve-six-mois",
      "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
@@ -45,7 +46,7 @@
      "ebola-nigeria-exempt-42-jours",
      "ebola-ci-exercice-simulation-fhb-inhp"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement est le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre ; le Kenya visait une déclaration de fin d'épidémie le 23 décembre 2026, qu'aucune page lue ne confirme à ce jour. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement est le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre, et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC), avec neuf cas et deux décès. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -58,7 +59,7 @@
      "cedeao-cnib-document-voyage-1er-janvier-2027",
      "nairobi-jkia-e-gates-immigration-30-secondes"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Le Kenya étant désormais déclaré exempt, suivre une éventuelle levée des mesures qui le visent. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -75,14 +76,15 @@
      "air-india-reseau-vol-pieces-detachees-plainte",
      "lituanie-kaunas-ballons-contrebande-ryanair",
      "dakar-aibd-saisie-mdma-18-decembre",
+     "ben-gurion-intrusion-avion-stationnement-20-decembre",
      "taag-luanda-dakar-praia-vol-inaugural",
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et les Douanes sénégalaises ont saisi 3,6 kg de MDMA sur un passager arrivé de Paris à Dakar le 18 décembre 2026 (APA News, 20 décembre 2026)."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, les Douanes sénégalaises ont saisi 3,6 kg de MDMA sur un passager arrivé de Paris à Dakar le 18 décembre 2026 (APA News, 20 décembre 2026), et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026 (Times of Israel)."
    }
   ],
-  "prochaineCollecte": "2026-12-24T18:00:00Z"
+  "prochaineCollecte": "2026-12-25T06:00:00Z"
  },
  "items": [
   {
@@ -300,6 +302,25 @@
    "url": "https://www.aip.ci/cote-divoire-aip-transport-aerien-lanac-prepare-une-feuille-de-route-pour-developper-les-carburants-daviation-durables/",
    "zone": "ci",
    "id": "anac-easa-atelier-programme-national-saf"
+  },
+  {
+   "ajoute": "2026-12-24T18:02:41Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "sûreté",
+    "intrusion",
+    "zone réservée",
+    "Tel Aviv"
+   ],
+   "priorite": "veille",
+   "resume": "Le soir du 20 décembre 2026, selon des médias hébreux repris par le Times of Israel, un homme a franchi l'inspection des bagages à main et le contrôle des passeports à l'aéroport Ben Gurion, puis est monté dans un avion en stationnement. Deux agents de nettoyage l'ont découvert à bord et ont alerté la sûreté, qui l'a interpellé. Plusieurs décollages ont été retardés. L'Autorité aéroportuaire israélienne parle d'un incident inhabituel, indique qu'elle enquête et dit que l'activité est revenue à la normale.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Impact indirect. Le cas rappelle l'intérêt des exercices de contrôle d'accès à la zone réservée, à évoquer au prochain point avec AERIA et la Direction de la sûreté.",
+   "source": "Times of Israel",
+   "titre": "Ben Gurion : un homme franchit les contrôles et monte dans un avion en stationnement",
+   "url": "https://www.timesofisrael.com/man-detained-after-evading-security-checks-at-ben-gurion-airport-boarding-parked-plane/amp/",
+   "zone": "monde",
+   "id": "ben-gurion-intrusion-avion-stationnement-20-decembre"
   },
   {
    "ajoute": "2026-12-11T22:02:08Z",
@@ -1089,6 +1110,26 @@
    "url": "https://www.medicaldaily.com/kenya-second-ebola-death-entebbe-airport-nigeria-link-480441",
    "zone": "afrique",
    "id": "ebola-kenya-deuxieme-deces"
+  },
+  {
+   "ajoute": "2026-12-24T18:02:41Z",
+   "date": "2026-12-23",
+   "motscles": [
+    "Ebola",
+    "Kenya",
+    "fin d'épidémie",
+    "Africa CDC",
+    "frontières"
+   ],
+   "priorite": "veille",
+   "resume": "Le 23 décembre 2026, le ministre kényan de la Santé a déclaré la fin de l'épidémie d'Ebola Bundibugyo, après 42 jours sans nouveau cas depuis le 12 novembre. Le Kenya a compté neuf cas confirmés, dont quatre soignants, et deux décès. Le cas importé avait été identifié à l'aéroport de Nairobi le 6 octobre. L'Africa CDC demande de maintenir la surveillance renforcée et le partage d'informations entre pays. Cette page confirme la fin d'épidémie que les synthèses précédentes donnaient comme attendue.",
+   "secteur": "medecine",
+   "sodexam": "Le Kenya sort des pays en épidémie, mais la RDC reste en transmission active : pas d'allègement du dispositif sanitaire à FHB sans avis de l'INHP. À suivre, la levée éventuelle des restrictions de voyage visant le Kenya, à vérifier avec AERIA et les compagnies.",
+   "source": "Africa CDC",
+   "titre": "Ebola : le Kenya déclare la fin de son épidémie après 42 jours sans cas",
+   "url": "https://africacdc.org/news-item/kenya-ends-ebola-outbreak-as-africa-cdc-commends-response/",
+   "zone": "afrique",
+   "id": "ebola-kenya-fin-epidemie-23-decembre"
   },
   {
    "ajoute": "2026-11-07T11:43:33Z",
