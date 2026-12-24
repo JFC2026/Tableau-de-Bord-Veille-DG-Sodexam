@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-23T18:21:00Z",
+ "exporte": "2026-12-24T06:20:48Z",
  "briefing": {
-  "date": "2026-12-23",
-  "derniereCollecte": "2026-12-23T18:02:07Z",
-  "genereLe": "2026-12-23T12:02:31Z",
+  "date": "2026-12-24",
+  "derniereCollecte": "2026-12-24T06:02:35Z",
+  "genereLe": "2026-12-24T06:02:35Z",
   "points": [
    {
     "ids": [
@@ -18,6 +18,7 @@
    },
    {
     "ids": [
+     "omm-el-nino-pic-janvier-2027-equipe-ua-acmad",
      "omm-el-nino-record-jusqu-en-mars-2027",
      "noaa-cpc-el-nino-10-decembre-record-moins-probable",
      "cacao-ci-arrivees-novembre-215000-t-el-nino",
@@ -31,7 +32,7 @@
      "sodexam-alerte-forte-chaleur-35c",
      "cilss-abidjan-previsions-agricoles-2026-2027"
     ],
-    "texte": "Le 3 décembre 2026, l'OMM a maintenu El Niño jusqu'en mars 2027, avec une anomalie moyenne de +3,6 °C de décembre à février. Le 10 décembre 2026, la NOAA confirme un épisode fort à très fort mais ne donne plus qu'environ une chance sur quatre d'un événement historique : la DMN et la DIRCOM gagneraient à parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN. Les crues de Dar es Salaam du 17 décembre 2026 (cinq morts) illustrent l'intérêt d'alertes d'impact précoces."
+    "texte": "Le 22 décembre 2026, l'OMM place le maximum d'El Niño autour de janvier 2027 et prévoit des températures supérieures à la normale en Afrique de janvier à mars, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Le 10 décembre 2026, la NOAA confirmait un épisode fort à très fort mais ne donnait plus qu'environ une chance sur quatre d'un événement historique : parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN."
    },
    {
     "ids": [
@@ -40,26 +41,15 @@
      "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
      "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
      "ebola-africa-cdc-13241-cas-6602-deces-12-decembre",
-     "ebola-rdc-13037-cas-6495-deces-11-decembre",
-     "ebola-africa-cdc-plateau-27-pour-cent-contacts",
-     "ebola-ecdc-rdc-12956-cas-6445-deces-9-decembre",
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
-     "ebola-africa-cdc-12515-cas-nigeria-kenya-fin",
-     "ebola-rdc-18-zones-42-jours-sans-cas",
-     "ebola-oms-ituri-sept-zones-coupees-reprise-cas",
-     "ebola-oms-tedros-violences-est-rdc-hors-controle",
-     "ebola-ci-exercice-simulation-fhb-inhp",
-     "ebola-rdc-12484-cas-6162-deces-acp",
-     "ebola-rdc-6000-deces-12254-cas"
+     "ebola-ci-exercice-simulation-fhb-inhp"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement est devenue le premier frein à la riposte (dépêches des 21 décembre 2026). Le Nigeria est déclaré exempt depuis le 7 décembre ; le Kenya vise une déclaration de fin d'épidémie le 23 décembre 2026, qu'aucune page lue ne confirme encore. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. L'Africa CDC compte 13 423 cas confirmés et 6 714 décès au 18 décembre 2026 (dépêche Xinhua du 19 décembre). Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement est le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre ; le Kenya visait une déclaration de fin d'épidémie le 23 décembre 2026, qu'aucune page lue ne confirme à ce jour. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
      "ebola-oms-tedros-levee-restrictions-voyage",
-     "ebola-oms-don625-rdc-10668-cas",
-     "ebola-madagascar-leve-quarantaine-kenya-nigeria",
      "ebola-emirates-attestation-cdc-papier-18-decembre",
      "ebola-restrictions-kenya-rsi-article-43-coree-sud",
      "ebola-arabie-saoudite-interdit-provenances-kenya",
@@ -68,7 +58,7 @@
      "cedeao-cnib-document-voyage-1er-janvier-2027",
      "nairobi-jkia-e-gates-immigration-30-secondes"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026, sans date de réunion), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA. Nairobi a installé dix portiques biométriques à l'immigration, une référence possible pour FHB."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -89,10 +79,10 @@
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. À LaGuardia, les deux contrôleurs visés auraient reçu 30 jours de suspension et non un licenciement (AeroTime, 18 décembre 2026). Au Kenya, le préavis de grève est suspendu jusqu'au 8 janvier 2027 (Reuters via Africanews, 21 décembre 2026). Côté sûreté, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas, en Lituanie, dans la nuit du 18 au 19 décembre 2026 (Air Journal, 21 décembre 2026), et les Douanes sénégalaises ont saisi 3,6 kg de MDMA sur un passager arrivé de Paris à l'aéroport de Dakar le 18 décembre 2026 (APA News, 20 décembre 2026)."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et les Douanes sénégalaises ont saisi 3,6 kg de MDMA sur un passager arrivé de Paris à Dakar le 18 décembre 2026 (APA News, 20 décembre 2026)."
    }
   ],
-  "prochaineCollecte": "2026-12-24T06:00:00Z"
+  "prochaineCollecte": "2026-12-24T12:00:00Z"
  },
  "items": [
   {
@@ -2550,6 +2540,26 @@
    "url": "https://www.miragenews.com/wmo-details-activities-at-cop31-1771940/",
    "zone": "monde",
    "id": "omm-cop31-programme-alerte-precoce"
+  },
+  {
+   "ajoute": "2026-12-24T06:02:26Z",
+   "date": "2026-12-22",
+   "motscles": [
+    "El Niño",
+    "OMM",
+    "ACMAD",
+    "saison sèche",
+    "Afrique"
+   ],
+   "priorite": "veille",
+   "resume": "Le 22 décembre 2026, l'OMM indique que El Niño approche de son maximum, attendu autour de janvier 2027. En novembre, la température de surface de la mer était 3,2 °C au-dessus de la normale dans la zone Niño 3.4, et novembre 2026 est le plus chaud jamais enregistré dans le monde. Pour janvier à mars 2027, l'OMM prévoit des températures supérieures à la normale sur presque toutes les terres, notamment en Afrique, avec davantage de pluie en Afrique de l'Est et un déficit en Afrique australe. La page ne donne pas de prévision pour l'Afrique de l'Ouest. L'Union africaine a créé une équipe de suivi appuyée par l'ACMAD. Cet article précise la synthèse du 3 décembre sur la durée de l'épisode.",
+   "secteur": "meteorologie",
+   "sodexam": "La DMN peut s'appuyer sur ce point pour sa communication sur la saison sèche, mais le bulletin ne dit rien de l'Afrique de l'Ouest : à demander à l'ACMAD ou à l'OMM avant tout message sur la Côte d'Ivoire.",
+   "source": "OMM",
+   "titre": "OMM : El Niño proche de son pic, effets attendus jusqu'en 2027",
+   "url": "https://wmo.int/ar/node/39389",
+   "zone": "monde",
+   "id": "omm-el-nino-pic-janvier-2027-equipe-ua-acmad"
   },
   {
    "ajoute": "2026-12-05T22:03:01Z",
