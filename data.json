@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-25T12:21:12Z",
+ "exporte": "2026-12-25T18:21:08Z",
  "briefing": {
   "date": "2026-12-25",
-  "derniereCollecte": "2026-12-25T12:02:38Z",
-  "genereLe": "2026-12-25T06:02:40Z",
+  "derniereCollecte": "2026-12-25T18:02:41Z",
+  "genereLe": "2026-12-25T18:02:41Z",
   "points": [
    {
     "ids": [
@@ -51,6 +51,7 @@
    {
     "ids": [
      "ebola-oms-tedros-levee-restrictions-voyage",
+     "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier",
      "ebola-emirates-attestation-cdc-papier-18-decembre",
      "ebola-restrictions-kenya-rsi-article-43-coree-sud",
      "ebola-arabie-saoudite-interdit-provenances-kenya",
@@ -59,7 +60,7 @@
      "cedeao-cnib-document-voyage-1er-janvier-2027",
      "nairobi-jkia-e-gates-immigration-30-secondes"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Le Kenya étant désormais déclaré exempt, suivre une éventuelle levée des mesures qui le visent. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Pour l'Ouganda, déclaré exempt le 27 août 2026, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027 (ATC News, 23 décembre 2026). Le Kenya étant désormais déclaré exempt, suivre une éventuelle levée des mesures qui le visent. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -80,12 +81,14 @@
      "ben-gurion-intrusion-avion-stationnement-20-decembre",
      "taag-luanda-dakar-praia-vol-inaugural",
      "aci-world-previsions-2027-afrique-5-3",
-     "iata-perspectives-2027-afrique-perte-nette"
+     "iata-perspectives-2027-afrique-perte-nette",
+     "afraa-rapport-connectivite-s1-2026-afrique-ouest-sud-3-pct",
+     "tripoli-aeroport-reouverture-apres-12-ans"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026."
    }
   ],
-  "prochaineCollecte": "2026-12-25T18:00:00Z"
+  "prochaineCollecte": "2026-12-26T06:00:00Z"
  },
  "items": [
   {
@@ -166,6 +169,25 @@
    "url": "https://www.afraa.org/press-release-afraa-honours-afreximbank-at-58th-aga-as-free-route-airspace-gains-momentum-across-africa/",
    "zone": "afrique",
    "id": "afraa-espace-aerien-route-libre-abidjan-addis"
+  },
+  {
+   "ajoute": "2026-12-25T18:02:25Z",
+   "date": "2026-12-24",
+   "motscles": [
+    "AFRAA",
+    "connectivité",
+    "Afrique de l'Ouest",
+    "OAG"
+   ],
+   "priorite": "veille",
+   "resume": "Le rapport de connectivité de l'AFRAA, fondé sur les données OAG du premier semestre 2026, compte 4,1 millions de passagers sur les 100 premières routes intra-africaines, contre 12,4 millions sur les routes intérieures et 13,1 millions sur les routes intercontinentales. Le lien entre l'Afrique du Nord et l'Afrique de l'Ouest atteint 35 %, celui entre l'Afrique australe et l'Afrique de l'Ouest seulement 3 %. Abuja-Lagos figure parmi les routes intérieures les plus fréquentées.",
+   "secteur": "aeronautique",
+   "sodexam": "Utile pour argumenter le positionnement d'Abidjan comme hub régional : les liaisons Afrique de l'Ouest vers l'Afrique australe restent très peu développées. À rapprocher des travaux de la Direction des aéroports sur les routes.",
+   "source": "ATC News (AFRAA)",
+   "titre": "AFRAA : 4,1 millions de passagers sur les 100 premières routes intra-africaines au S1 2026",
+   "url": "https://atcnews.org/opportunity-to-expand-africas-regional-air-connectivity-afraa-connectivity-report/",
+   "zone": "afrique",
+   "id": "afraa-rapport-connectivite-s1-2026-afrique-ouest-sud-3-pct"
   },
   {
    "ajoute": "2026-10-31T13:43:23Z",
@@ -1643,6 +1665,25 @@
    "id": "ebola-ouganda-entebbe-formulaire-localisation"
   },
   {
+   "ajoute": "2026-12-25T18:02:25Z",
+   "date": "2026-12-23",
+   "motscles": [
+    "Ebola",
+    "Ouganda",
+    "restrictions de voyage",
+    "OMS"
+   ],
+   "priorite": "veille",
+   "resume": "Le directeur général de l'OMS a demandé aux pays qui limitent encore les voyages à cause d'Ebola, dont les États-Unis et le Canada, de lever ces mesures pour l'Ouganda, dont l'épidémie a été déclarée terminée le 27 août 2026. L'interdiction américaine d'entrée de la plupart des non-citoyens passés par l'Ouganda court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027. Les États-Unis invoquent des passages terrestres non contrôlés depuis la RDC. Cet article complète la demande générale de levée des restrictions déjà suivie dans la base.",
+   "secteur": "medecine",
+   "sodexam": "Les mesures de ce type changent vite et touchent les compagnies et les routes. À suivre avec l'INHP et AERIA pour tout alignement éventuel du dispositif sanitaire à FHB.",
+   "source": "ATC News",
+   "titre": "Ebola : l'OMS demande la levée des restrictions visant l'Ouganda, maintenues par les États-Unis et le Canada",
+   "url": "https://atcnews.org/who-urges-uganda-to-put-ebola-related-business-losses-on-record/",
+   "zone": "monde",
+   "id": "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier"
+  },
+  {
    "ajoute": "2026-10-27T10:44:37Z",
    "date": "2026-10-27",
    "motscles": [
@@ -2915,6 +2956,25 @@
    "url": "https://www.africanews.com/2026/12/17/tanzania-dar-es-salaam-neighbourhoods-submerged-as-flood-death-toll-reaches-five/",
    "zone": "afrique",
    "id": "tanzanie-dar-es-salaam-inondations-17-decembre"
+  },
+  {
+   "ajoute": "2026-12-25T18:02:25Z",
+   "date": "2026-12-25",
+   "motscles": [
+    "Libye",
+    "Tripoli",
+    "réouverture",
+    "infrastructure"
+   ],
+   "priorite": "veille",
+   "resume": "Le Premier ministre libyen a inauguré le 25 décembre 2026 l'aéroport international de Tripoli, fermé depuis 2014 après sa destruction par les combats et présenté comme entièrement reconstruit. Les vols commerciaux intérieurs devaient reprendre le lendemain. Aucun vol international n'est annoncé, et la page ne donne ni la capacité ni le financement.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Pas d'effet direct sur la SODEXAM. C'est un repère sur la remise en service d'une plateforme après une longue fermeture, à suivre pour les enseignements d'exploitation et de sûreté.",
+   "source": "Africanews",
+   "titre": "Libye : l'aéroport de Tripoli rouvre après douze ans de fermeture",
+   "url": "https://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
+   "zone": "afrique",
+   "id": "tripoli-aeroport-reouverture-apres-12-ans"
   },
   {
    "ajoute": "2026-11-22T22:02:42Z",
