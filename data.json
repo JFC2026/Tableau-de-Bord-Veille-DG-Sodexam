@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-26T06:20:48Z",
+ "exporte": "2026-12-26T12:20:59Z",
  "briefing": {
   "date": "2026-12-26",
-  "derniereCollecte": "2026-12-26T06:02:34Z",
-  "genereLe": "2026-12-26T06:02:34Z",
+  "derniereCollecte": "2026-12-26T12:02:43Z",
+  "genereLe": "2026-12-26T12:02:43Z",
   "points": [
    {
     "ids": [
@@ -30,9 +30,10 @@
      "sodexam-saison-deficitaire",
      "omm-el-nino-record",
      "sodexam-alerte-forte-chaleur-35c",
-     "cilss-abidjan-previsions-agricoles-2026-2027"
+     "cilss-abidjan-previsions-agricoles-2026-2027",
+     "kinshasa-inondations-115-morts-25-decembre"
     ],
-    "texte": "Le 22 décembre 2026, l'OMM place le maximum d'El Niño autour de janvier 2027 et prévoit des températures supérieures à la normale en Afrique de janvier à mars, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Le 10 décembre 2026, la NOAA confirmait un épisode fort à très fort mais ne donnait plus qu'environ une chance sur quatre d'un événement historique : parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN."
+    "texte": "Le 22 décembre 2026, l'OMM place le maximum d'El Niño autour de janvier 2027 et prévoit des températures supérieures à la normale en Afrique de janvier à mars, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Le 10 décembre 2026, la NOAA confirmait un épisode fort à très fort mais ne donnait plus qu'environ une chance sur quatre d'un événement historique : parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN. Le 25 décembre 2026, les inondations de Kinshasa ont fait au moins 115 morts selon le gouverneur : exemple à citer pour l'alerte précoce."
    },
    {
     "ids": [
@@ -84,12 +85,13 @@
      "aci-world-previsions-2027-afrique-5-3",
      "iata-perspectives-2027-afrique-perte-nette",
      "afraa-rapport-connectivite-s1-2026-afrique-ouest-sud-3-pct",
-     "tripoli-aeroport-reouverture-apres-12-ans"
+     "tripoli-aeroport-reouverture-apres-12-ans",
+     "air-cote-divoire-deux-a319-flotte-16-airbus"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
    }
   ],
-  "prochaineCollecte": "2026-12-26T12:00:00Z"
+  "prochaineCollecte": "2026-12-26T18:00:00Z"
  },
  "items": [
   {
@@ -208,6 +210,26 @@
    "url": "https://www.aeroinside.com/22304/cote-ivory-a320-at-bamako-on-oct-23rd-2026-rejected-takeoff-due-to-animal-strike",
    "zone": "afrique",
    "id": "air-cote-divoire-a320-bamako-collision-animal"
+  },
+  {
+   "ajoute": "2026-12-26T12:02:31Z",
+   "date": "2026-12-25",
+   "motscles": [
+    "Air Côte d'Ivoire",
+    "flotte",
+    "A319",
+    "FHB",
+    "régional"
+   ],
+   "priorite": "veille",
+   "resume": "Deux Airbus A319 d'Air Côte d'Ivoire se sont posés le 24 décembre 2026 à l'aéroport Félix-Houphouët-Boigny. La flotte de la compagnie compte désormais 16 appareils Airbus. La direction dit viser la régularité et la ponctualité des vols régionaux. L'article ne précise ni le mode d'acquisition, ni la date de mise en service.",
+   "secteur": "aeronautique",
+   "sodexam": "Un trafic régional plus dense sur les aéroports de l'intérieur et à FHB demande de vérifier les capacités de stationnement et d'assistance. Impact indirect, à confirmer avec la Direction des aéroports.",
+   "source": "KOACI",
+   "titre": "Air Côte d'Ivoire reçoit deux Airbus A319 et compte 16 Airbus",
+   "url": "https://www.koaci.com/article/2026/12/25/cote-divoire/societe/cote-divoire-air-cote-divoire-renforce-sa-flotte-avec-deux-nouveaux-airbus-a319_204090.html",
+   "zone": "ci",
+   "id": "air-cote-divoire-deux-a319-flotte-16-airbus"
   },
   {
    "ajoute": "2026-11-25T14:03:02Z",
@@ -2210,6 +2232,25 @@
    "url": "https://www.africanews.com/2026/12/21/kenyan-aviation-workers-suspend-strike-notice-until-january/",
    "zone": "afrique",
    "id": "kenya-aviation-greve-suspendue-8-janvier-2027"
+  },
+  {
+   "ajoute": "2026-12-26T12:02:31Z",
+   "date": "2026-12-25",
+   "motscles": [
+    "Kinshasa",
+    "inondations",
+    "alerte précoce",
+    "choléra"
+   ],
+   "priorite": "veille",
+   "resume": "Selon le gouverneur de la province, les inondations et glissements de terrain à Kinshasa ont fait au moins 115 morts et 12 disparus, avec plus de 5 600 familles touchées. La pluie a commencé en début de semaine et s'est aggravée dans la nuit de mercredi à jeudi. Les autorités redoutent de nouvelles pluies et un risque de choléra. L'article ne mentionne pas d'effet sur le transport aérien.",
+   "secteur": "meteorologie",
+   "sodexam": "Cas concret pour l'argumentaire sur l'alerte précoce en Afrique centrale et de l'Ouest. Aucun effet direct sur les opérations de la SODEXAM.",
+   "source": "KOACI",
+   "titre": "Kinshasa : au moins 115 morts dans des pluies diluviennes",
+   "url": "https://www.koaci.com/article/2026/12/25/congo-rdc/societe/rdc-les-pluies-diluviennes-font-au-moins-115-morts-a-kinshasa_204075.html",
+   "zone": "afrique",
+   "id": "kinshasa-inondations-115-morts-25-decembre"
   },
   {
    "ajoute": "2026-11-21T18:02:32Z",
