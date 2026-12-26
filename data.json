@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-25T18:21:08Z",
+ "exporte": "2026-12-26T06:20:48Z",
  "briefing": {
-  "date": "2026-12-25",
-  "derniereCollecte": "2026-12-25T18:02:41Z",
-  "genereLe": "2026-12-25T18:02:41Z",
+  "date": "2026-12-26",
+  "derniereCollecte": "2026-12-26T06:02:34Z",
+  "genereLe": "2026-12-26T06:02:34Z",
   "points": [
    {
     "ids": [
@@ -50,6 +50,7 @@
    },
    {
     "ids": [
+     "ebola-us-declaration-sanitaire-prolongee-18-mars-2027",
      "ebola-oms-tedros-levee-restrictions-voyage",
      "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier",
      "ebola-emirates-attestation-cdc-papier-18-decembre",
@@ -60,7 +61,7 @@
      "cedeao-cnib-document-voyage-1er-janvier-2027",
      "nairobi-jkia-e-gates-immigration-30-secondes"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Pour l'Ouganda, déclaré exempt le 27 août 2026, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027 (ATC News, 23 décembre 2026). Le Kenya étant désormais déclaré exempt, suivre une éventuelle levée des mesures qui le visent. L'attestation américaine exigée par Emirates sous forme imprimée était prévue jusqu'au 18 décembre 2026 : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Les CDC ont renouvelé sans interruption, à partir du 18 décembre 2026, la déclaration sanitaire obligatoire pour les vols à destination des États-Unis ou en correspondance, jusqu'au 18 mars 2027 selon ATTA (21 décembre 2026) : le texte officiel porte une date mal libellée, à confirmer avec les compagnies. Pour l'Ouganda, déclaré exempt le 27 août 2026, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027 (ATC News, 23 décembre 2026). Le Kenya étant désormais déclaré exempt, suivre une éventuelle levée des mesures qui le visent. Pour l'attestation imprimée exigée par Emirates, aucune page lue ne confirme sa prolongation ou sa fin : à vérifier avec AERIA et les compagnies avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune (annonce du 11 décembre 2026), et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -88,7 +89,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026."
    }
   ],
-  "prochaineCollecte": "2026-12-26T06:00:00Z"
+  "prochaineCollecte": "2026-12-26T12:00:00Z"
  },
  "items": [
   {
@@ -207,25 +208,6 @@
    "url": "https://www.aeroinside.com/22304/cote-ivory-a320-at-bamako-on-oct-23rd-2026-rejected-takeoff-due-to-animal-strike",
    "zone": "afrique",
    "id": "air-cote-divoire-a320-bamako-collision-animal"
-  },
-  {
-   "ajoute": "2026-10-26T20:43:43Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Air Côte d'Ivoire",
-    "maintenance",
-    "péril aviaire",
-    "vols régionaux"
-   ],
-   "priorite": "haute",
-   "resume": "Air Côte d'Ivoire annonce le 26 octobre 2026 que plusieurs de ses appareils sont immobilisés pour maintenance. L'un d'eux est au sol après une collision avec des oiseaux à Bamako. Le programme régional est modifié de façon temporaire. La compagnie ne donne ni le nombre d'avions ni les lignes touchées.",
-   "secteur": "aeronautique",
-   "sodexam": "Moins de rotations régionales, c'est moins de mouvements et de redevances à FHB et peut-être sur l'intérieur. Bon moment pour faire le point avec la Direction des aéroports sur le péril animalier dans nos propres plateformes.",
-   "source": "Linfodrome",
-   "titre": "Air Côte d'Ivoire immobilise plusieurs avions et ajuste ses vols régionaux",
-   "url": "https://www.linfodrome.com/economie/126887-air-cote-d-ivoire-plusieurs-avions-immobilises-les-vols-regionaux-ajustes",
-   "zone": "ci",
-   "id": "air-cote-divoire-avions-immobilises"
   },
   {
    "ajoute": "2026-11-25T14:03:02Z",
@@ -702,26 +684,6 @@
    "id": "ebola-arabie-saoudite-interdit-provenances-kenya"
   },
   {
-   "ajoute": "2026-10-27T00:43:48Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "Bénin",
-    "Cameroun",
-    "contrôle sanitaire",
-    "caméras thermiques"
-   ],
-   "priorite": "haute",
-   "resume": "Après le cas confirmé à Abuja le 20 octobre, les pays voisins du Nigeria réagissent. Le Bénin est passé en pré-alerte le 21 octobre et contrôle les arrivées à l'aéroport de Cotonou par caméras thermiques. Le Cameroun, sans cas déclaré mais à « risque très élevé » selon son ministre de la Santé, a retenu sept priorités dont le renforcement des frontières. Au 20 octobre, l'OMS comptait 9 704 cas confirmés et 4 687 décès, presque tous en RDC.",
-   "secteur": "medecine",
-   "sodexam": "Le Bénin, à une frontière du Nigeria, a déjà équipé son aéroport principal. C'est un repère pour vérifier, avec l'INHP et AERIA, le niveau du dispositif à FHB et ce qui est prévu sur les aéroports de l'intérieur.",
-   "source": "Rio Times",
-   "titre": "Ebola : le Bénin et le Cameroun renforcent les contrôles aux frontières et aéroports",
-   "url": "https://riotimesonline.com/ebola-nigeria-cameroon-madagascar-response-2026",
-   "zone": "afrique",
-   "id": "ebola-benin-cameroun-alerte-aeroports"
-  },
-  {
    "ajoute": "2026-11-02T19:44:01Z",
    "date": "2026-11-02",
    "motscles": [
@@ -1135,26 +1097,6 @@
    "id": "ebola-kenya-deputes-lacunes-controle-aeroports"
   },
   {
-   "ajoute": "2026-10-27T01:43:30Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "Kenya",
-    "Entebbe",
-    "quarantaine",
-    "contacts"
-   ],
-   "priorite": "haute",
-   "resume": "Une femme de 65 ans, proche du premier malade kenyan, est morte le 23 octobre alors qu'elle était déjà en quarantaine. Le Kenya compte neuf cas confirmés, dont quatre soignants, et 118 contacts ont été mis en quarantaine. Le premier malade avait transité par Entebbe le 3 octobre avant d'atterrir à Nairobi, comme la patiente du Nigeria. Africa CDC répète qu'aucun lien n'est établi à ce stade.",
-   "secteur": "medecine",
-   "sodexam": "Deux pays reliés à Abidjan par des vols directs ou en correspondance ont maintenant des cas. Le questionnaire de provenance à FHB devrait couvrir les transits par l'Ouganda et le Kenya sur les 21 derniers jours.",
-   "source": "Medical Daily",
-   "titre": "Ebola : le Kenya enregistre un deuxième décès et neuf cas confirmés",
-   "url": "https://www.medicaldaily.com/kenya-second-ebola-death-entebbe-airport-nigeria-link-480441",
-   "zone": "afrique",
-   "id": "ebola-kenya-deuxieme-deces"
-  },
-  {
    "ajoute": "2026-12-24T18:02:41Z",
    "date": "2026-12-23",
    "motscles": [
@@ -1211,25 +1153,6 @@
    "url": "https://www.tradingview.com/news/reuters.com,2026-11-04:newsml_Zaw3MgnTW:0-zawya-ebola-kenya-uganda-pay-the-price-for-doing-the-right-thing/",
    "zone": "monde",
    "id": "ebola-koweit-salvador-restrictions-kenya"
-  },
-  {
-   "ajoute": "2026-10-26T22:44:00Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "Lagos",
-    "contrôle sanitaire",
-    "Port Health"
-   ],
-   "priorite": "haute",
-   "resume": "Le gouvernement de l'État de Lagos a renforcé le filtrage sanitaire des passagers à l'aéroport international Murtala Muhammed, avec la direction de l'aéroport et les Port Health Services. Les voyageurs venant de zones touchées doivent déclarer leur parcours et leur état de santé. Aucun cas suspect n'est signalé à Lagos. Au niveau national, les contacts suivis sont passés de 44 à 53, sans nouvelle infection.",
-   "secteur": "medecine",
-   "sodexam": "Lagos est une escale fréquente vers Abidjan. Le dispositif associe aéroport, santé aux frontières et partage d'informations : c'est le modèle à comparer avec la coordination INHP-AERIA à FHB.",
-   "source": "The Sun Nigeria",
-   "titre": "Ebola : Lagos renforce le contrôle sanitaire à l'aéroport Murtala Muhammed",
-   "url": "https://thesun.ng/ebola-contacts-rise-to-53-lagos-tightens-airport-surveillance/",
-   "zone": "afrique",
-   "id": "ebola-lagos-surveillance-aeroport"
   },
   {
    "ajoute": "2026-11-06T21:43:27Z",
@@ -1389,25 +1312,6 @@
    "id": "ebola-nigeria-deux-cas-suspects-nord-est"
   },
   {
-   "ajoute": "2026-10-26T19:43:40Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "évacuation sanitaire",
-    "Abuja",
-    "aviation d'affaires"
-   ],
-   "priorite": "haute",
-   "resume": "Le premier cas d'Ebola confirmé au Nigeria, une femme de 42 ans, a quitté le pays tôt le 26 octobre 2026 à bord d'un avion sanitaire, depuis l'aile des jets privés de l'aéroport Nnamdi Azikiwe d'Abuja. L'aile privée a été fermée pendant l'opération et la destination n'était pas confirmée officiellement au moment de la publication. Cet article complète la fiche sur la déclaration sanitaire nigériane : le cas index n'est plus sur le territoire, mais la surveillance aux points d'entrée continue, à Lagos notamment.",
-   "secteur": "medecine",
-   "sodexam": "Une évacuation sanitaire d'un patient contagieux par aviation d'affaires est un scénario que nos aéroports pourraient avoir à gérer. Il faut vérifier que le plan d'urgence de FHB et ceux de l'intérieur prévoient une procédure dédiée (zone isolée, circuit des véhicules, protection du personnel) avec l'INHP.",
-   "source": "ThisDay",
-   "titre": "Ebola : la patiente index du Nigeria évacuée par avion sanitaire depuis Abuja",
-   "url": "https://www.thisdaylive.com/2026/10/26/nigerias-index-ebola-patient-evacuated-abroad-by-air-ambulance/",
-   "zone": "afrique",
-   "id": "ebola-nigeria-evacuation-patiente"
-  },
-  {
    "ajoute": "2026-12-08T10:02:02Z",
    "date": "2026-12-07",
    "motscles": [
@@ -1446,26 +1350,6 @@
    "url": "https://www.ghanaweb.com/GhanaHomePage/africa/Nigeria-ends-21-day-Ebola-contact-monitoring-with-no-secondary-transmission-2061282",
    "zone": "afrique",
    "id": "ebola-nigeria-fin-suivi-62-contacts"
-  },
-  {
-   "ajoute": "2026-10-26T21:44:10Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "évacuation sanitaire",
-    "contacts",
-    "vols intérieurs"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministre nigérian de la Santé a confirmé le 26 octobre 2026 que la patiente, une Suissesse de 42 ans, a été évacuée vers la Suisse. Cela précise la fiche sur l'évacuation depuis Abuja, où la destination n'était pas encore officielle. Le Nigeria suit 53 contacts primaires, dont 44 soignants ; l'OMS avance un chiffre un peu différent. Le filtrage est renforcé dans les aéroports internationaux, mais les vols intérieurs ne font pas l'objet de contrôle des passagers.",
-   "secteur": "medecine",
-   "sodexam": "Le pays n'a plus de cas actif connu, mais la chaîne de contacts reste ouverte pendant 21 jours. Le point faible signalé au Nigeria, l'absence de contrôle sur les vols intérieurs, mérite d'être vérifié chez nous pour Bouaké, Korhogo, San Pedro et Yamoussoukro.",
-   "source": "Globe TV (ministère nigérian de la Santé)",
-   "titre": "Ebola : la patiente du Nigeria évacuée vers la Suisse, 53 contacts suivis",
-   "url": "https://globetv.app/news/nigeria-flies-its-only-ebola-patient-to-switzerland-as-53-contacts-are-traced-6adfb682b85a6",
-   "zone": "afrique",
-   "id": "ebola-nigeria-patiente-suisse-53-contacts"
   },
   {
    "ajoute": "2026-11-01T18:43:28Z",
@@ -1625,25 +1509,6 @@
    "url": "https://tchadinfos.com/2026/12/07/rdc-les-violences-armees-compromettent-la-lutte-contre-ebola-alerte-loms/",
    "zone": "afrique",
    "id": "ebola-oms-tedros-violences-est-rdc-hors-controle"
-  },
-  {
-   "ajoute": "2026-10-27T06:44:30Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "OOAS",
-    "CEDEAO",
-    "surveillance"
-   ],
-   "priorite": "veille",
-   "resume": "L'Organisation ouest-africaine de la santé a demandé le 26 octobre aux populations de la région de renforcer leur vigilance après le cas importé confirmé le 20 octobre à Abuja. Elle dit travailler avec le Nigeria et les États de la CEDEAO sur la surveillance épidémiologique pour éviter une propagation transfrontalière. L'appel porte sur l'hygiène, l'évitement des contacts avec les malades et la consultation rapide en cas de symptômes. Aucune mesure aux frontières ou dans les aéroports n'est annoncée.",
-   "secteur": "medecine",
-   "sodexam": "Impact indirect. Le cadre CEDEAO peut servir de canal pour harmoniser le filtrage sanitaire aux aéroports ; à voir avec l'INHP si la Côte d'Ivoire y relaie ses propres mesures.",
-   "source": "Icilome",
-   "titre": "Ebola : l'OOAS appelle l'Afrique de l'Ouest à la vigilance",
-   "url": "https://icilome.com/2026/10/ebola-looas-appelle-les-populations-ouest-africaines-a-la-vigilance/",
-   "zone": "afrique",
-   "id": "ebola-ooas-appel-vigilance"
   },
   {
    "ajoute": "2026-10-29T01:43:28Z",
@@ -1840,26 +1705,6 @@
    "id": "ebola-rdc-centres-traitement-violences-msf-beni"
   },
   {
-   "ajoute": "2026-10-27T09:43:28Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "vaccin",
-    "RDC",
-    "Bundibugyo",
-    "OMS"
-   ],
-   "priorite": "veille",
-   "resume": "L'OMS a annoncé le 23 octobre un essai de vaccination en anneau autour des contacts de malades à Bunia, en Ituri. Les participants reçoivent d'abord l'Ervebo, conçu pour la souche Zaïre, pour tester une protection croisée ; des candidats d'Oxford et de Moderna, financés par la CEPI, doivent suivre. Le CDC compte 9 847 cas confirmés et 4 761 décès au 23 octobre. L'article précise la mesure américaine déjà signalée : à partir du 3 novembre, un voyageur passé en RDC dans les 21 jours ne pourra pas embarquer vers les États-Unis.",
-   "secteur": "medecine",
-   "sodexam": "Pas d'effet direct à court terme : aucun vaccin efficace n'est encore disponible contre cette souche. Le contrôle aux frontières aériennes reste donc la principale barrière pour FHB et les aéroports de l'intérieur.",
-   "source": "Nature World News",
-   "titre": "Ebola : premier essai vaccinal contre la souche Bundibugyo lancé à Bunia en RDC",
-   "url": "https://www.natureworldnews.com/articles/73649/20261026/bundibugyo-ebola-cases-near-10000-congo-starts-first-vaccine-trial-us-adds-travel-attestation.htm",
-   "zone": "afrique",
-   "id": "ebola-rdc-essai-vaccinal-bunia"
-  },
-  {
    "ajoute": "2026-11-07T03:43:06Z",
    "date": "2026-11-07",
    "motscles": [
@@ -1994,6 +1839,26 @@
    "url": "https://www.riotimesonline.com/togo-tightens-borders-over-ebola/",
    "zone": "afrique",
    "id": "ebola-togo-depistage-thermique-lome"
+  },
+  {
+   "ajoute": "2026-12-26T06:02:18Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "Ebola",
+    "CDC",
+    "déclaration sanitaire",
+    "États-Unis",
+    "contrôle frontalier"
+   ],
+   "priorite": "veille",
+   "resume": "Les CDC américains ont renouvelé sans interruption, à partir du 18 décembre 2026, l'obligation pour tout passager à destination des États-Unis ou en correspondance de signer une déclaration attestant l'absence de séjour en RDC dans les 21 jours précédents. Le texte officiel porte une échéance mal libellée, lue comme le 18 mars 2027 par ATTA. Les compagnies doivent vérifier les déclarations et peuvent refuser l'embarquement. Cette page apporte un élément à la question de l'attestation exigée par Emirates, mais ne dit rien sur son format papier.",
+   "secteur": "medecine",
+   "sodexam": "Indirect pour la SODEXAM : les compagnies au départ d'Abidjan vers les États-Unis ou via un hub appliquent ce contrôle à l'embarquement. À confirmer avec AERIA et les compagnies avant le pic de fin d'année.",
+   "source": "ATTA",
+   "titre": "Ebola : les États-Unis prolongent la déclaration sanitaire obligatoire des voyageurs aériens",
+   "url": "https://atta.travel/resource/us-extends-ebola-health-declaration-for-air-travellers-likely-through-march-2027.html",
+   "zone": "monde",
+   "id": "ebola-us-declaration-sanitaire-prolongee-18-mars-2027"
   },
   {
    "ajoute": "2026-10-28T11:45:02Z",
@@ -2742,26 +2607,6 @@
    "url": "https://wmo.int/resources/publication-series/state-of-climate-update-cop/state-of-climate-update-cop31",
    "zone": "monde",
    "id": "omm-etat-climat-cop31-147c-el-nino-decembre"
-  },
-  {
-   "ajoute": "2026-10-26T13:52:00Z",
-   "date": "2026-10-26",
-   "motscles": [
-    "Ebola",
-    "Ouganda",
-    "quarantaine",
-    "Entebbe",
-    "fiche de localisation"
-   ],
-   "priorite": "veille",
-   "resume": "Le ministre ougandais de la Santé a annoncé une quarantaine obligatoire de 21 jours, à leurs frais, pour les Ougandais revenant de RDC. Le pays se dit toujours indemne. Le contrôle sanitaire est renforcé à Entebbe et aux frontières terrestres, et tout voyageur entrant doit remplir une fiche de localisation. L'examen des vidéos de l'aéroport n'a montré aucun contact entre les deux malades passés par Entebbe le 3 octobre.",
-   "secteur": "medecine",
-   "sodexam": "Impact indirect. Les pays de transit durcissent leurs règles un par un ; à suivre pour savoir si une fiche de localisation passager devient la norme dans la région et ce qu'elle demanderait à FHB.",
-   "source": "Voice of Nigeria",
-   "titre": "Ebola : l'Ouganda impose 21 jours de quarantaine aux retours de RDC",
-   "url": "https://von.gov.ng/uganda-tightens-ebola-control-introduces-21-day-quarantine",
-   "zone": "afrique",
-   "id": "ouganda-quarantaine-21-jours"
   },
   {
    "ajoute": "2026-11-04T19:43:17Z",
