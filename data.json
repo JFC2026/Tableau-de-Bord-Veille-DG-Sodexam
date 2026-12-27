@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-27T06:20:57Z",
+ "exporte": "2026-12-27T12:20:58Z",
  "briefing": {
   "date": "2026-12-27",
-  "derniereCollecte": "2026-12-27T06:02:34Z",
-  "genereLe": "2026-12-27T06:02:34Z",
+  "derniereCollecte": "2026-12-27T12:02:53Z",
+  "genereLe": "2026-12-27T12:02:53Z",
   "points": [
    {
     "ids": [
@@ -71,6 +71,7 @@
      "fhb-assistance-escale-delegation-air-cote-divoire-2030",
      "sodexam-exercice-crise-san-pedro",
      "changi-cyberattaque-1-7-million-passagers",
+     "aena-cyberattaque-donnees-clients-parking-16-decembre",
      "immigration-six-pays-fuite-donnees-nigeria-ghana",
      "indigo-panne-azure-300-vols-annules",
      "jfk-el-al-787-crj900-collision-repoussage",
@@ -80,6 +81,8 @@
      "lituanie-kaunas-ballons-contrebande-ryanair",
      "dakar-aibd-saisie-mdma-18-decembre",
      "nigeria-ndlea-saisies-aeroports-lagos-enugu-decembre",
+     "accra-nacoc-controle-prealable-aeroport-stupefiants",
+     "abuja-passager-clandestin-air-france-19-decembre",
      "ben-gurion-intrusion-avion-stationnement-20-decembre",
      "taag-luanda-dakar-praia-vol-inaugural",
      "aci-world-previsions-2027-afrique-5-3",
@@ -88,12 +91,50 @@
      "tripoli-aeroport-reouverture-apres-12-ans",
      "air-cote-divoire-deux-a319-flotte-16-airbus"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026) et l'attaque contre l'exploitant espagnol Aena, rendue publique le 16 décembre 2026 (données de clients de parking, sans perturbation des vols), appellent une vérification de la protection des données passagers et clients et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté en Afrique de l'Ouest : la NDLEA nigériane a signalé le 20 décembre 2026 des saisies dans les aéroports d'Enugu et de Lagos, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, la NACOC ghanéenne contrôle désormais les bagages avant l'entrée du terminal d'Accra (GhanaWeb, 22 décembre 2026), et un homme a été retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026, sans précision sur son accès à l'appareil. Ailleurs : Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
    }
   ],
-  "prochaineCollecte": "2026-12-27T12:00:00Z"
+  "prochaineCollecte": "2026-12-27T18:00:00Z"
  },
  "items": [
+  {
+   "ajoute": "2026-12-27T12:02:38Z",
+   "date": "2026-12-23",
+   "motscles": [
+    "sûreté",
+    "passager clandestin",
+    "Nigeria",
+    "Air France"
+   ],
+   "priorite": "veille",
+   "resume": "Le 19 décembre 2026, à l'aéroport international d'Abuja, un homme a été découvert vivant sous un avion d'Air France par le personnel d'un prestataire de sûreté, lors de contrôles après l'arrivée de l'appareil. L'autorité aéroportuaire nigériane a confirmé l'incident. Son identité, la manière dont il a accédé à l'appareil et ses motifs n'ont pas été précisés, et certains médias évoquent un départ du Sénégal.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Air France dessert Abidjan. Il serait utile de demander à la Direction de la sûreté et à AERIA si les contrôles de l'appareil à l'arrivée à FHB ont été revus après cet épisode.",
+   "source": "Air Journal, citant la FAAN",
+   "titre": "Abuja : un homme retrouvé caché sous un avion d'Air France à l'aéroport",
+   "url": "https://www.air-journal.fr/2026-12-23-air-france-un-passager-clandestin-decouvert-cache-dans-un-compartiment-sous-un-appareil-a-laeroport-dabuja-au-nigeria-5285107.html",
+   "zone": "afrique",
+   "id": "abuja-passager-clandestin-air-france-19-decembre"
+  },
+  {
+   "ajoute": "2026-12-27T12:02:38Z",
+   "date": "2026-12-22",
+   "motscles": [
+    "sûreté",
+    "stupéfiants",
+    "Accra",
+    "contrôle d'accès"
+   ],
+   "priorite": "veille",
+   "resume": "La Commission ghanéenne de contrôle des stupéfiants a mis en place un contrôle préalable des bagages à l'entrée de l'aéroport d'Accra, avant l'accès au terminal, en référence à l'annexe 17 de l'OACI. Trois interceptions sont citées : environ 15,9 kg de cannabis le 23 octobre 2026, un passager soupçonné d'avoir ingéré des stupéfiants le 13 novembre, et environ 5,1 kg de substances suspectes le 8 décembre. L'exploitant indique une attente de 10 à 15 minutes aux heures de pointe.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Dispositif régional de référence pour la sûreté à FHB. L'effet sur la fluidité passagers et le partage des rôles entre douane, police et exploitant seraient à examiner avec la Direction de la sûreté et AERIA.",
+   "source": "GhanaWeb",
+   "titre": "Accra : la NACOC contrôle les bagages avant l'entrée du terminal, trois interceptions",
+   "url": "https://www.ghanaweb.com/GhanaHomePage/business/artikel.php?ID=2067106&nav=next",
+   "zone": "afrique",
+   "id": "accra-nacoc-controle-prealable-aeroport-stupefiants"
+  },
   {
    "ajoute": "2026-12-12T06:02:33Z",
    "date": "2026-12-10",
@@ -112,6 +153,25 @@
    "url": "https://aerospaceglobalnews.com/news/aci-world-airport-passenger-forecast-2027/",
    "zone": "monde",
    "id": "aci-world-previsions-2027-afrique-5-3"
+  },
+  {
+   "ajoute": "2026-12-27T12:02:38Z",
+   "date": "2026-12-16",
+   "motscles": [
+    "cybersécurité",
+    "données personnelles",
+    "Aena",
+    "exploitant aéroportuaire"
+   ],
+   "priorite": "veille",
+   "resume": "Aena, exploitant des aéroports espagnols, a eu connaissance le 14 décembre 2026 d'une attaque externe et l'a rendue publique le 16. Des noms, adresses électroniques, numéros de téléphone et immatriculations de clients ayant réservé un parking ont été dérobés, sans indication sur le nombre de personnes. Aena ne signale pas de perturbation des vols ni des services, et a informé la police et l'autorité de protection des données.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Cas à ajouter au dossier cyber en cours (Changi, pannes cloud). Les données de clients de services annexes (parking, réservations) sont à inclure dans la revue de protection des données avec AERIA.",
+   "source": "Euro Weekly News",
+   "titre": "Espagne : Aena victime d'une cyberattaque, données de clients de parking volées",
+   "url": "https://euroweeklynews.com/2026/12/16/cyberattack-hits-spains-airport-operator-as-personal-data-is-stolen/",
+   "zone": "monde",
+   "id": "aena-cyberattaque-donnees-clients-parking-16-decembre"
   },
   {
    "ajoute": "2026-11-11T18:02:40Z",
