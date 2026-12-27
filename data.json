@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-26T18:20:57Z",
+ "exporte": "2026-12-27T06:20:57Z",
  "briefing": {
-  "date": "2026-12-26",
-  "derniereCollecte": "2026-12-26T18:02:08Z",
-  "genereLe": "2026-12-26T12:02:43Z",
+  "date": "2026-12-27",
+  "derniereCollecte": "2026-12-27T06:02:34Z",
+  "genereLe": "2026-12-27T06:02:34Z",
   "points": [
    {
     "ids": [
@@ -37,17 +37,17 @@
    },
    {
     "ids": [
+     "ebola-rdc-13946-cas-7021-deces-26-decembre",
      "ebola-cdc-13668-cas-6847-deces-19-decembre",
      "ebola-kenya-fin-epidemie-23-decembre",
      "ebola-rdc-centres-traitement-violences-msf-beni",
      "ebola-oms-tedros-bunia-treve-six-mois",
      "ebola-africa-cdc-13423-cas-6714-deces-18-decembre",
-     "ebola-ecdc-rdc-13392-cas-6710-deces-15-decembre",
      "ebola-nigeria-africa-cdc-confirme-fin-epidemie",
      "ebola-nigeria-exempt-42-jours",
      "ebola-ci-exercice-simulation-fhb-inhp"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. Le CDC américain compte 13 668 cas confirmés et 6 847 décès au 19 décembre 2026 (mise à jour du 21 décembre), contre 13 423 cas et 6 714 décès au 18 décembre selon l'Africa CDC. Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement est le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre, et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. Selon Kinshasa (Africanews, 26 décembre 2026), le bilan atteint 13 946 cas confirmés et 7 021 décès, avec plus de 130 attaques contre des structures de santé depuis mai ; quatre provinces ont passé 42 jours sans nouveau cas. Le 19 décembre 2026 à Bunia, le directeur général de l'OMS a réclamé une trêve de six mois, et l'insécurité autour des centres de traitement reste le premier frein à la riposte. Le Nigeria est déclaré exempt depuis le 7 décembre, et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -91,7 +91,7 @@
     "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi et les pannes cloud (IndiGo, 14 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté, la NDLEA nigériane a signalé le 20 décembre 2026 des saisies de cocaïne et de cannabis dans les aéroports d'Enugu et de Lagos, dont un cas touchant un employé de compagnie, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas (Lituanie) dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
    }
   ],
-  "prochaineCollecte": "2026-12-27T06:00:00Z"
+  "prochaineCollecte": "2026-12-27T12:00:00Z"
  },
  "items": [
   {
@@ -804,25 +804,6 @@
    "id": "ebola-ecdc-bilan-10274-cas-62-contacts"
   },
   {
-   "ajoute": "2026-10-27T20:43:30Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "ECDC",
-    "Nigeria",
-    "contrôle sanitaire"
-   ],
-   "priorite": "veille",
-   "resume": "Le Centre européen de prévention et de contrôle des maladies a annoncé le 27 octobre 2026 l'envoi au Nigeria d'une équipe dirigée par son expert principal en veille épidémiologique. Elle conseille la délégation de l'UE à Abuja et propose son appui aux autorités nigérianes pour la surveillance, le suivi des contacts et la prévention des infections. L'ECDC juge le risque faible pour les voyageurs européens se rendant dans les zones touchées du Kenya et du Nigeria, et très faible pour l'Europe. En juin, il avait mené une mission sur le contrôle sanitaire au départ des aéroports de RDC et d'Ouganda.",
-   "secteur": "medecine",
-   "sodexam": "Impact indirect. Les conclusions de la mission de juin sur le contrôle au départ des aéroports de RDC et d'Ouganda pourraient servir de référence pour évaluer le dispositif de FHB ; à demander via l'INHP.",
-   "source": "ECDC",
-   "titre": "Ebola : l'ECDC envoie une équipe d'experts au Nigeria",
-   "url": "https://www.ecdc.europa.eu/en/news-events/ecdc-deploy-experts-ebola-cases-emerge-kenya-and-nigeria",
-   "zone": "monde",
-   "id": "ebola-ecdc-equipe-nigeria"
-  },
-  {
    "ajoute": "2026-11-05T00:43:24Z",
    "date": "2026-11-04",
    "motscles": [
@@ -961,26 +942,6 @@
    "id": "ebola-genomique-lien-entebbe-confirme"
   },
   {
-   "ajoute": "2026-10-27T14:44:11Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "contrôle sanitaire",
-    "Ghana",
-    "fiches passagers",
-    "RSI"
-   ],
-   "priorite": "haute",
-   "resume": "Le professeur John Amuasi, du KCCR de Kumasi, estime que la prise de température et le lavage des mains aux aéroports protègent peu, car les voyageurs infectés partent souvent avant les premiers symptômes. Il rappelle que la patiente d'Abuja, venue d'Ouganda, a eu ses symptômes quatre jours après son arrivée. Sa priorité : des fiches passagers fiables, avec des numéros de téléphone vérifiés, et un point de santé tous les deux ou trois jours pour les arrivants à risque. Il écarte le test PCR systématique, jugé irréaliste.",
-   "secteur": "medecine",
-   "sodexam": "Le dispositif de FHB repose lui aussi sur la caméra thermique. Il faudrait vérifier avec l'INHP et AERIA comment les coordonnées des passagers sont collectées et contrôlées, car c'est ce qui permet le suivi pendant 21 jours.",
-   "source": "Streamline Feed",
-   "titre": "Ebola : un expert ghanéen juge insuffisants les contrôles de température aux aéroports",
-   "url": "https://streamlinefeed.co.ke/news/health-expert-warns-ghana-against-relying-on-airport-temperature-checks-for-ebola-screening",
-   "zone": "afrique",
-   "id": "ebola-ghana-expert-limites-controle-temperature"
-  },
-  {
    "ajoute": "2026-10-28T14:44:20Z",
    "date": "2026-10-28",
    "motscles": [
@@ -1059,25 +1020,6 @@
    "url": "https://www.jpost.com/health-and-wellness/article-913710",
    "zone": "monde",
    "id": "ebola-israel-deux-cas-suspects-retour-rdc"
-  },
-  {
-   "ajoute": "2026-10-29T10:44:00Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "Kenya",
-    "traçage",
-    "personnel aéroportuaire"
-   ],
-   "priorite": "veille",
-   "resume": "Le Kenya a libéré le 26 octobre 20 contacts de son premier cas, après 21 jours de suivi ; 98 restent en quarantaine. Le patient était rentré de RDC par l'Ouganda le 3 octobre. Le traçage a couvert les passagers, les équipages et les agents d'aéroport, tous retrouvés au 22 octobre. Le pays compte neuf cas confirmés et deux décès, sans transmission communautaire établie.",
-   "secteur": "medecine",
-   "sodexam": "Le cas kényan montre que les agents d'aéroport entrent dans le périmètre des contacts. À vérifier avec l'INHP et AERIA : la liste nominative des personnels exposés en zone arrivée à FHB et la procédure pour les retrouver vite.",
-   "source": "ONU Info",
-   "titre": "Ebola : le Kenya lève la quarantaine de 20 contacts, équipages et agents aéroportuaires tracés",
-   "url": "https://news.un.org/en/story/2026/10/1168676",
-   "zone": "afrique",
-   "id": "ebola-kenya-20-contacts-leves-equipages-traces"
   },
   {
    "ajoute": "2026-11-03T18:44:26Z",
@@ -1571,25 +1513,6 @@
    "id": "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier"
   },
   {
-   "ajoute": "2026-10-27T10:44:37Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "RDC",
-    "épidémie",
-    "bilan"
-   ],
-   "priorite": "veille",
-   "resume": "Selon une dépêche AP du 27 octobre 2026, l'épidémie d'Ebola en RD Congo a franchi le seuil de 10 000 cas confirmés. Les autorités cherchent à freiner sa diffusion sur le continent. La dépêche ne donne pas de nouveau bilan des décès. Elle actualise le chiffre de 9 876 cas au 25 octobre déjà suivi dans la veille.",
-   "secteur": "medecine",
-   "sodexam": "Pas d'effet direct nouveau, mais la dynamique ne ralentit pas. Le dispositif sanitaire de FHB et des aéroports de l'intérieur doit être tenu dans la durée, pas seulement pour quelques semaines.",
-   "source": "AP / ABC News",
-   "titre": "Ebola : l'épidémie en RDC dépasse 10 000 cas confirmés",
-   "url": "https://abcnews.com/US/wireStory/congos-fast-moving-ebola-outbreak-tops-10000-confirmed-137595727",
-   "zone": "afrique",
-   "id": "ebola-rdc-10000-cas"
-  },
-  {
    "ajoute": "2026-12-06T14:02:50Z",
    "date": "2026-12-04",
    "motscles": [
@@ -1627,6 +1550,25 @@
    "url": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas",
    "zone": "afrique",
    "id": "ebola-rdc-13037-cas-6495-deces-11-decembre"
+  },
+  {
+   "ajoute": "2026-12-27T06:02:22Z",
+   "date": "2026-12-26",
+   "motscles": [
+    "Ebola",
+    "RDC",
+    "bilan",
+    "frontières sanitaires"
+   ],
+   "priorite": "veille",
+   "resume": "Le ministère congolais de la Santé recense 13 946 cas confirmés, 7 021 décès et 3 921 guérisons. Plus de 130 attaques contre des structures de santé ont été signalées depuis mai, et quatre des huit provinces touchées sont submergées par les violences. Quatre provinces (Sud-Kivu, Nord-Ubangi, Sud-Ubangi, Bas-Uélé) ont passé 42 jours sans nouveau cas confirmé. Le Kenya, le Nigeria et l'Ouganda, touchés, sont désormais déclarés exempts.",
+   "secteur": "medecine",
+   "sodexam": "Le seuil de 7 000 décès ne change pas le dispositif sanitaire à FHB. Le maintien du contrôle sanitaire reste à valider avec l'INHP.",
+   "source": "Africanews, avec l'AP",
+   "titre": "Ebola en RDC : 13 946 cas confirmés et 7 021 décès selon Kinshasa",
+   "url": "https://www.africanews.com/2026/12/26/ebola-deaths-top-7000-in-dr-congo-as-violence-hinders-response/",
+   "zone": "afrique",
+   "id": "ebola-rdc-13946-cas-7021-deces-26-decembre"
   },
   {
    "ajoute": "2026-12-10T22:02:26Z",
@@ -1686,25 +1628,6 @@
    "url": "https://citizen.digital/article/militants-kill-33-in-drc-raid-force-ebola-patients-to-flee-n393500",
    "zone": "afrique",
    "id": "ebola-rdc-attaque-adf-patients-fuient-nord-kivu"
-  },
-  {
-   "ajoute": "2026-10-27T04:43:40Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "RDC",
-    "bilan",
-    "épidémie"
-   ],
-   "priorite": "veille",
-   "resume": "Selon l'Institut national de santé publique de la RDC, repris par Reuters et l'AFP le 26 octobre, l'épidémie déclarée le 15 mai compte 9 876 cas et 4 803 décès au 25 octobre. L'IRC estime le bilan à environ deux fois celui de l'épidémie de 2018-2020. Le Kenya reste à 9 cas et 2 décès, le Nigeria à un cas avec 53 contacts suivis sans nouveau cas signalé.",
-   "secteur": "medecine",
-   "sodexam": "Pas de fait nouveau pour nos plateformes, mais ce bilan actualise les chiffres à citer dans les points avec l'INHP et AERIA. L'ampleur de l'épidémie plaide pour un dispositif tenu dans la durée plutôt qu'un renfort ponctuel.",
-   "source": "Seoul Economic Daily",
-   "titre": "Ebola : 9 876 cas et 4 803 décès en RDC au 25 octobre",
-   "url": "https://en.sedaily.com/international/2026/10/27/ebola-spreads-beyond-congo-as-death-toll-tops-4800",
-   "zone": "afrique",
-   "id": "ebola-rdc-bilan-4803-deces"
   },
   {
    "ajoute": "2026-12-21T22:02:32Z",
@@ -1881,25 +1804,6 @@
    "url": "https://atta.travel/resource/us-extends-ebola-health-declaration-for-air-travellers-likely-through-march-2027.html",
    "zone": "monde",
    "id": "ebola-us-declaration-sanitaire-prolongee-18-mars-2027"
-  },
-  {
-   "ajoute": "2026-10-28T11:45:02Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "aéroports secondaires",
-    "contrôle sanitaire"
-   ],
-   "priorite": "veille",
-   "resume": "Au Nigeria, l'État de Zamfara a déployé une équipe de riposte Ebola à l'aéroport international de Gusau, avec dépistage des passagers aériens et contrôles dans les gares routières. Le déclencheur a été l'arrivée d'un passager fiévreux venu d'Arabie saoudite via EgyptAir. L'article ne dit pas si ce passager a été testé positif. D'autres États nigérians, comme l'Adamawa et le Taraba, annoncent des mesures comparables.",
-   "secteur": "medecine",
-   "sodexam": "Le contrôle sanitaire s'étend aux aéroports secondaires chez le voisin nigérian. À vérifier : ce qui est prévu à Bouaké, Korhogo, San Pedro et Yamoussoukro, pas seulement à FHB.",
-   "source": "Premium Times / allAfrica",
-   "titre": "Ebola : l'État de Zamfara organise le dépistage des voyageurs à l'aéroport de Gusau",
-   "url": "https://allafrica.com/stories/202610280127.html",
-   "zone": "afrique",
-   "id": "ebola-zamfara-depistage-aeroport-gusau"
   },
   {
    "ajoute": "2026-12-17T22:02:54Z",
@@ -2530,25 +2434,6 @@
    "url": "https://wmo.int/ar/node/39238",
    "zone": "afrique",
    "id": "omm-alerte-precoce-afrique-lacune-ouest-centrale"
-  },
-  {
-   "ajoute": "2026-10-28T12:55:07Z",
-   "date": "2026-10-27",
-   "motscles": [
-    "OMM",
-    "gaz à effet de serre",
-    "CO2",
-    "COP31"
-   ],
-   "priorite": "veille",
-   "resume": "Le Bulletin de l'OMM sur les gaz à effet de serre, publié le 27 octobre 2026, établit la concentration moyenne de CO2 à 426,8 ppm en 2025, soit 153 % du niveau de 1750. La hausse 2024-2025 est de 2,8 ppm, après 3,5 ppm l'année précédente. Méthane et protoxyde d'azote atteignent aussi des records. L'OMM s'attend à une nouvelle hausse en 2026, El Niño compris, et destine ce bulletin aux négociateurs de la COP31 à Antalya du 9 au 20 novembre.",
-   "secteur": "meteorologie",
-   "sodexam": "Impact indirect. Ces chiffres peuvent alimenter les messages de la SODEXAM sur le climat et les dossiers de financement climat en préparation à l'approche de la COP31.",
-   "source": "ONU Info",
-   "titre": "OMM : le CO2 atmosphérique atteint un record de 426,8 ppm en 2025",
-   "url": "https://news.un.org/en/story/2026/10/1168677",
-   "zone": "monde",
-   "id": "omm-bulletin-ges-record-2025"
   },
   {
    "ajoute": "2026-11-07T07:43:36Z",
