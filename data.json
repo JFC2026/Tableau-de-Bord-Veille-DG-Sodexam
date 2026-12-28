@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-27T18:20:44Z",
+ "exporte": "2026-12-28T06:21:02Z",
  "briefing": {
-  "date": "2026-12-27",
-  "derniereCollecte": "2026-12-27T18:02:21Z",
-  "genereLe": "2026-12-27T12:02:53Z",
+  "date": "2026-12-28",
+  "derniereCollecte": "2026-12-28T06:03:03Z",
+  "genereLe": "2026-12-28T06:03:03Z",
   "points": [
    {
     "ids": [
@@ -33,7 +33,7 @@
      "cilss-abidjan-previsions-agricoles-2026-2027",
      "kinshasa-inondations-115-morts-25-decembre"
     ],
-    "texte": "Le 22 décembre 2026, l'OMM place le maximum d'El Niño autour de janvier 2027 et prévoit des températures supérieures à la normale en Afrique de janvier à mars, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Le 10 décembre 2026, la NOAA confirmait un épisode fort à très fort mais ne donnait plus qu'environ une chance sur quatre d'un événement historique : parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN. Le 25 décembre 2026, les inondations de Kinshasa ont fait au moins 115 morts selon le gouverneur : exemple à citer pour l'alerte précoce."
+    "texte": "Le 22 décembre 2026, l'OMM place le maximum d'El Niño autour de janvier 2027 et prévoit des températures supérieures à la normale en Afrique de janvier à mars, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Le 10 décembre 2026, la NOAA confirmait un épisode fort à très fort mais ne donnait plus qu'environ une chance sur quatre d'un événement historique : parler d'un El Niño très fort plutôt que d'un record. Le 9 décembre 2026, Reuters a rapporté des arrivées de cacao de 215 000 tonnes en novembre contre 414 000 un an plus tôt : à rapprocher des chiffres attribués à la SODEXAM le 11 novembre 2026, pour une ligne commune DIRCOM et DMN. Le 25 décembre 2026, les inondations de Kinshasa ont fait au moins 115 morts selon le gouverneur : exemple à citer pour l'alerte précoce. L'OMM publiera ses chiffres consolidés de température 2026 le 14 janvier 2027."
    },
    {
     "ids": [
@@ -89,12 +89,13 @@
      "iata-perspectives-2027-afrique-perte-nette",
      "afraa-rapport-connectivite-s1-2026-afrique-ouest-sud-3-pct",
      "tripoli-aeroport-reouverture-apres-12-ans",
-     "air-cote-divoire-deux-a319-flotte-16-airbus"
+     "air-cote-divoire-deux-a319-flotte-16-airbus",
+     "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026) et l'attaque contre l'exploitant espagnol Aena, rendue publique le 16 décembre 2026 (données de clients de parking, sans perturbation des vols), appellent une vérification de la protection des données passagers et clients et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté en Afrique de l'Ouest : la NDLEA nigériane a signalé le 20 décembre 2026 des saisies dans les aéroports d'Enugu et de Lagos, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, la NACOC ghanéenne contrôle désormais les bagages avant l'entrée du terminal d'Accra (GhanaWeb, 22 décembre 2026), et un homme a été retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026, sans précision sur son accès à l'appareil. Ailleurs : Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an : un chiffre à reprendre dans les messages sur la décarbonation. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026) et l'attaque contre l'exploitant espagnol Aena, rendue publique le 16 décembre 2026 (données de clients de parking, sans perturbation des vols), appellent une vérification de la protection des données passagers et clients et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté en Afrique de l'Ouest : la NDLEA nigériane a signalé le 20 décembre 2026 des saisies dans les aéroports d'Enugu et de Lagos, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, la NACOC ghanéenne contrôle désormais les bagages avant l'entrée du terminal d'Accra (GhanaWeb, 22 décembre 2026), et un homme a été retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026, sans précision sur son accès à l'appareil. Ailleurs : Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
    }
   ],
-  "prochaineCollecte": "2026-12-28T06:00:00Z"
+  "prochaineCollecte": "2026-12-28T12:00:00Z"
  },
  "items": [
   {
@@ -234,6 +235,26 @@
    "id": "afraa-espace-aerien-route-libre-abidjan-addis"
   },
   {
+   "ajoute": "2026-12-28T06:02:50Z",
+   "date": "2026-12-21",
+   "motscles": [
+    "espace aérien",
+    "routes libres",
+    "AFRAA",
+    "décarbonation",
+    "Afrique de l'Ouest"
+   ],
+   "priorite": "veille",
+   "resume": "Dans un communiqué du 21 décembre 2026, l'AFRAA dresse le bilan de l'espace aérien à routes libres. En Afrique de l'Ouest et centrale, introduit le 30 octobre 2025, il a couvert 16 108 vols sur 37 routes avec six compagnies, pour environ 14 millions de dollars économisés et 23 823 tonnes de CO2 évitées. En Afrique orientale et australe, les essais menés depuis juin 2026 annoncent environ 2 millions de dollars d'économies, avec une mise en service prévue le 21 janvier 2027. Le communiqué ne mentionne pas l'ASECNA.",
+   "secteur": "aeronautique",
+   "sodexam": "Ces gains viennent de la navigation aérienne et non de l'exploitation aéroportuaire. Ils donnent un chiffre utile pour les messages sur la décarbonation et pour le dialogue avec l'ASECNA et l'ANAC sur les routes desservant Abidjan.",
+   "source": "AFRAA",
+   "titre": "AFRAA : l'espace aérien à routes libres a fait économiser 14 millions de dollars en Afrique de l'Ouest et centrale",
+   "url": "https://www.afraa.org/afraa-honours-afreximbank-at-58th-aga-as-free-route-airspace-saves-african-airlines-us2-million-in-trials/",
+   "zone": "afrique",
+   "id": "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf"
+  },
+  {
    "ajoute": "2026-12-25T18:02:25Z",
    "date": "2026-12-24",
    "motscles": [
@@ -251,25 +272,6 @@
    "url": "https://atcnews.org/opportunity-to-expand-africas-regional-air-connectivity-afraa-connectivity-report/",
    "zone": "afrique",
    "id": "afraa-rapport-connectivite-s1-2026-afrique-ouest-sud-3-pct"
-  },
-  {
-   "ajoute": "2026-10-31T13:43:23Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Air Côte d'Ivoire",
-    "péril animalier",
-    "décollage interrompu",
-    "Bamako"
-   ],
-   "priorite": "haute",
-   "resume": "Le 23 octobre 2026, l'A320 TU-TSW d'Air Côte d'Ivoire, vol HF-724 Bamako–Conakry, a heurté un animal sur la piste 24 pendant sa course au décollage. L'équipage a interrompu le décollage à environ 115 nœuds et l'avion a regagné l'aire de stationnement. Au 28 octobre, l'appareil était toujours au sol à Bamako. La source ne fait état ni de blessés ni de l'étendue des dommages.",
-   "secteur": "aeronautique",
-   "sodexam": "Effet indirect : un avion de la flotte régionale reste bloqué, alors qu'Air Côte d'Ivoire ajuste déjà ses vols. C'est l'occasion de vérifier l'état des clôtures et du suivi du péril animalier sur les aéroports de l'intérieur.",
-   "source": "Aeroinside",
-   "titre": "Bamako : un A320 d'Air Côte d'Ivoire interrompt son décollage après une collision animalière",
-   "url": "https://www.aeroinside.com/22304/cote-ivory-a320-at-bamako-on-oct-23rd-2026-rejected-takeoff-due-to-animal-strike",
-   "zone": "afrique",
-   "id": "air-cote-divoire-a320-bamako-collision-animal"
   },
   {
    "ajoute": "2026-12-26T12:02:31Z",
@@ -526,26 +528,6 @@
    "url": "https://www.aip.ci/cote-divoire-aip-securite-alimentaire-le-cilss-reunit-les-experts-regionaux-a-abidjan-pour-affiner-les-previsions-agricoles-2026-2027/",
    "zone": "ci",
    "id": "cilss-abidjan-previsions-agricoles-2026-2027"
-  },
-  {
-   "ajoute": "2026-10-30T09:43:43Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Conakry",
-    "terminal",
-    "trafic",
-    "Albayrak",
-    "benchmark"
-   ],
-   "priorite": "veille",
-   "resume": "L'aéroport de Conakry a accueilli 545 330 passagers au premier semestre 2026, soit 22,2 % de plus qu'un an plus tôt, et devrait franchir le million sur l'année. Le terminal actuel est conçu pour environ 500 000 passagers par an ; un nouveau terminal de 32 000 m² porterait la capacité à 3 millions, avec une nouvelle tour de contrôle et des voies de circulation supplémentaires. La deuxième phase relève d'un protocole signé en décembre 2025 avec le turc Albayrak. Air Algérie prévoit trois vols par semaine depuis Alger et EgyptAir discute d'une ligne pour l'été 2027.",
-   "secteur": "aeroportuaire",
-   "sodexam": "Impact indirect : Conakry renforce sa position régionale face à FHB. Le montage avec un partenaire privé turc est un point de comparaison utile pour le dossier de Yamoussoukro.",
-   "source": "ATTA / Aviation Week",
-   "titre": "Conakry dépasse les prévisions de trafic et prépare un terminal de 3 millions de passagers",
-   "url": "https://atta.travel/resource/conakry-airport-eyes-air-algerie-and-egyptair-routes-as-passenger-numbers-surge-22.html",
-   "zone": "afrique",
-   "id": "conakry-aeroport-croissance-nouveau-terminal"
   },
   {
    "ajoute": "2026-11-13T10:02:32Z",
@@ -980,46 +962,6 @@
    "url": "https://www.timeslive.co.za/news/africa/2026-10-26-two-ebola-patients-one-airport-experts-asked-if-there-is-a-link/",
    "zone": "afrique",
    "id": "ebola-entebbe-enquete"
-  },
-  {
-   "ajoute": "2026-10-30T13:43:12Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Ebola",
-    "Entebbe",
-    "génomique",
-    "transit",
-    "RDC"
-   ],
-   "priorite": "haute",
-   "resume": "Les analyses génétiques placent les cas du Nigeria et du Kenya dans la même lignée que l'épidémie de RDC, qui compte 10 141 cas confirmés et 4 928 décès, avec 50 à 80 nouveaux cas par jour. Les deux patients index étaient à l'aéroport d'Entebbe le 3 octobre. Environ 80 % des cas en RDC échappent aux chaînes de transmission connues. Ces éléments confirment la piste d'Entebbe décrite le 26 octobre ; le Nigeria ne signale pas de nouveau cas.",
-   "secteur": "medecine",
-   "sodexam": "Le risque passe clairement par les hubs de transit et non par les seuls pays touchés. Il faut s'assurer avec l'INHP et AERIA que les passagers arrivant à FHB via Entebbe ou Nairobi sont bien identifiés, y compris en correspondance.",
-   "source": "CIDRAP",
-   "titre": "Ebola : la génomique rattache les cas du Nigeria et du Kenya à la souche de RDC",
-   "url": "https://www.cidrap.umn.edu/ebola/ebola-outbreak-dr-congo-approaches-5000-deaths-us-issues-new-travel-rule",
-   "zone": "afrique",
-   "id": "ebola-genomique-lien-entebbe-confirme"
-  },
-  {
-   "ajoute": "2026-10-28T14:44:20Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Ebola",
-    "Ghana",
-    "Kotoka",
-    "déclaration sanitaire",
-    "RSI"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministre ghanéen de la Santé, Kwabena Mintah Akandoh, s'est exprimé le 28 octobre 2026 à l'aéroport international de Kotoka. Des scanners thermiques y sont installés et les formulaires électroniques de déclaration sanitaire ont été révisés : tout passager à l'arrivée devra les remplir, pour le filtrage et le suivi des contacts. Le pays dit disposer d'un centre d'isolement et renforce ses capacités de laboratoire. Aucun cas suspect n'est signalé au Ghana.",
-   "secteur": "medecine",
-   "sodexam": "Le Ghana suit le Nigeria et les États-Unis sur la déclaration obligatoire à l'arrivée. À FHB, il faut savoir si l'INHP prévoit un formulaire équivalent et comment il serait collecté avec AERIA, y compris pour les vols intérieurs vers nos aéroports.",
-   "source": "Ghanamma",
-   "titre": "Ebola : le Ghana impose une déclaration sanitaire électronique révisée à Kotoka",
-   "url": "https://www.ghanamma.com/2026/10/28/ghana-ready-to-respond-to-possible-ebola-outbreak-akandoh/",
-   "zone": "afrique",
-   "id": "ebola-ghana-kotoka-declaration-electronique"
   },
   {
    "ajoute": "2026-11-03T20:43:56Z",
@@ -1535,25 +1477,6 @@
    "id": "ebola-oms-tedros-violences-est-rdc-hors-controle"
   },
   {
-   "ajoute": "2026-10-29T01:43:28Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Ebola",
-    "Entebbe",
-    "formulaire de localisation",
-    "points d'entrée"
-   ],
-   "priorite": "haute",
-   "resume": "Selon l'alerte sanitaire de l'ambassade américaine du 28 octobre 2026, les autorités ougandaises ont renforcé le contrôle sanitaire à l'aéroport d'Entebbe et à tous les postes frontières terrestres. Chaque voyageur entrant doit remplir un formulaire de localisation et passer un contrôle sanitaire. La frontière avec la RDC reste fermée, sauf exceptions humanitaires et fret. L'alerte ne signale aucun cas confirmé en Ouganda ; les mesures font suite aux cas détectés chez des voyageurs passés par le pays.",
-   "secteur": "medecine",
-   "sodexam": "Entebbe est le point de transit commun relevé dans l'enquête d'Africa CDC. Le formulaire de localisation ougandais peut servir de modèle pour l'échange avec l'INHP sur la traçabilité des passagers à FHB et dans nos aéroports de l'intérieur.",
-   "source": "Ambassade des États-Unis à Kampala",
-   "titre": "Ebola : l'Ouganda impose un formulaire de localisation et un contrôle sanitaire à Entebbe",
-   "url": "https://ug.usembassy.gov/health-alert-u-s-embassy-kampala-uganda-october-28-2026/",
-   "zone": "afrique",
-   "id": "ebola-ouganda-entebbe-formulaire-localisation"
-  },
-  {
    "ajoute": "2026-12-25T18:02:25Z",
    "date": "2026-12-23",
    "motscles": [
@@ -1788,25 +1711,6 @@
    "id": "ebola-restrictions-kenya-rsi-article-43-coree-sud"
   },
   {
-   "ajoute": "2026-10-28T23:43:31Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Ebola",
-    "points d'entrée",
-    "Africa CDC",
-    "RSI"
-   ],
-   "priorite": "haute",
-   "resume": "La réunion ministérielle virtuelle du 28 octobre a dégagé un consensus sur le renforcement de la surveillance aux points d'entrée et la protection des personnels de première ligne. La RDC compte 10 141 cas confirmés et 4 928 décès, ce qui actualise le bilan précédent. Le Kenya, avec neuf cas, garde ses frontières ouvertes aux voyages et au commerce. L'Ouganda propose un sommet extraordinaire de l'Union africaine sur Ebola.",
-   "secteur": "medecine",
-   "sodexam": "Pas de restriction de voyage décidée, mais une attente claire sur les points d'entrée. C'est le moment de faire valider avec l'INHP et AERIA le dispositif de FHB et des aéroports de l'intérieur, et de vérifier l'équipement de protection des agents.",
-   "source": "Infobae (EFE)",
-   "titre": "Ebola : les ministres africains s'accordent sur une surveillance renforcée aux points d'entrée",
-   "url": "https://infobae.com/america/agencias/2026/10/28/la-ua-y-la-oms-urgen-a-actuar-ante-un-brote-de-ebola-que-supera-los-10000-casos-en-la-rdc",
-   "zone": "afrique",
-   "id": "ebola-reunion-ministres-points-entree"
-  },
-  {
    "ajoute": "2026-11-05T01:43:38Z",
    "date": "2026-11-04",
    "motscles": [
@@ -2000,26 +1904,6 @@
    "url": "https://www.koaci.com/article/2026/11/13/cote-divoire/societe/cote-divoire-aeroport-fhb-ports-et-rails-les-grands-projets-prevus-dici-2030_202569.html",
    "zone": "ci",
    "id": "fhb-extension-8-millions-2030"
-  },
-  {
-   "ajoute": "2026-10-29T18:43:06Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "FHB",
-    "qualité de service",
-    "AERIA",
-    "image",
-    "personnels"
-   ],
-   "priorite": "veille",
-   "resume": "Les autorités ont annoncé des sanctions contre la mendicité à l'aéroport Félix-Houphouët-Boigny d'Abidjan. Des messages de mise en garde passent désormais au micro, entre les annonces d'embarquement. Selon KOACI, des voyageurs se plaignent de demandes d'argent, parfois venant d'agents chargés de les accueillir. L'article, au ton de commentaire, ne donne aucun chiffre et doute de l'effet de l'annonce sans sanctions appliquées.",
-   "secteur": "aeroportuaire",
-   "sodexam": "C'est l'image de l'aéroport concédé qui est en cause. À voir avec AERIA : qui sanctionne, sur quels personnels, et si le sujet est suivi dans les indicateurs de qualité de service de la concession.",
-   "source": "KOACI",
-   "titre": "FHB : les autorités annoncent des sanctions contre la mendicité des agents",
-   "url": "https://www.koaci.com/article/2026/10/28/cote-divoire/societe/cote-divoire-a-laeroport-dabidjan-le-micro-monte-au-creneau-contre-la-mendicite-des-agents_202064.html",
-   "zone": "ci",
-   "id": "fhb-sanctions-mendicite-agents"
   },
   {
    "ajoute": "2026-11-08T06:43:42Z",
@@ -2825,26 +2709,6 @@
    "url": "https://www.okayafrica.com/today-in-africa-nov-17-2026-eu-keeps-aviation-bans-on-12-african-countries-naming-87-airlines-mo-abudu-launches-50m-afro-film-fund/1442009",
    "zone": "afrique",
    "id": "ue-liste-securite-aerienne-12-pays-africains"
-  },
-  {
-   "ajoute": "2026-10-28T12:55:07Z",
-   "date": "2026-10-28",
-   "motscles": [
-    "Uganda Airlines",
-    "Entebbe",
-    "Accra",
-    "Ebola",
-    "connectivité"
-   ],
-   "priorite": "haute",
-   "resume": "Uganda Airlines a inauguré le 27 octobre 2026 à Accra sa liaison avec Entebbe, à raison de quatre vols par semaine, avec escale à Lagos selon New Vision. Le ministre ougandais des Transports annonce un trajet ramené à environ cinq heures, contre sept à dix heures avec correspondance. Aucune mesure sanitaire liée à Ebola n'est mentionnée lors du lancement.",
-   "secteur": "aeronautique",
-   "sodexam": "Cette ligne relie directement Entebbe, au cœur de l'enquête d'Africa CDC sur Ebola, à Lagos et Accra, deux plateformes en correspondance fréquente avec Abidjan. À intégrer dans le suivi des provenances à risque à FHB avec l'INHP et AERIA.",
-   "source": "GhanaWeb",
-   "titre": "Uganda Airlines ouvre une ligne Entebbe–Lagos–Accra quatre fois par semaine",
-   "url": "https://www.ghanaweb.com/blogs/attractivenews/Uganda-Airlines-CEO-Ato-Girma-Wake-Calls-for-African-Unity-at-Accra-Route-Launch-20863",
-   "zone": "afrique",
-   "id": "uganda-airlines-entebbe-lagos-accra"
   },
   {
    "ajoute": "2026-12-15T22:02:34Z",
