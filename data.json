@@ -1,9 +1,9 @@
 {
- "exporte": "2026-12-28T18:21:20Z",
+ "exporte": "2026-12-29T06:21:07Z",
  "briefing": {
-  "date": "2026-12-28",
-  "derniereCollecte": "2026-12-28T18:03:03Z",
-  "genereLe": "2026-12-28T18:03:03Z",
+  "date": "2026-12-29",
+  "derniereCollecte": "2026-12-29T06:02:53Z",
+  "genereLe": "2026-12-29T06:02:53Z",
   "points": [
    {
     "ids": [
@@ -84,6 +84,7 @@
      "dakar-aibd-saisie-mdma-18-decembre",
      "nigeria-ndlea-saisies-aeroports-lagos-enugu-decembre",
      "accra-nacoc-controle-prealable-aeroport-stupefiants",
+     "omd-aircop-cocair-ix-saisies-aeroports-afrique-ouest",
      "abuja-passager-clandestin-air-france-19-decembre",
      "ben-gurion-intrusion-avion-stationnement-20-decembre",
      "taag-luanda-dakar-praia-vol-inaugural",
@@ -94,10 +95,10 @@
      "air-cote-divoire-deux-a319-flotte-16-airbus",
      "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an : un chiffre à reprendre dans les messages sur la décarbonation. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026), l'attaque contre l'exploitant espagnol Aena (16 décembre 2026) et, le 27 décembre 2026, les données de clients de Nice-Côte d'Azur exposées par le piratage d'un prestataire appellent une vérification de la protection des données passagers et clients, des sous-traitants et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté en Afrique de l'Ouest : la NDLEA nigériane a signalé le 20 décembre 2026 des saisies dans les aéroports d'Enugu et de Lagos, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, la NACOC ghanéenne contrôle désormais les bagages avant l'entrée du terminal d'Accra (GhanaWeb, 22 décembre 2026), et un homme a été retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026, sans précision sur son accès à l'appareil. Ailleurs : Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Le rapport de l'AFRAA du 24 décembre 2026 note que le lien Afrique australe vers Afrique de l'Ouest ne pèse que 3 % : argument pour le positionnement d'Abidjan. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an : un chiffre à reprendre dans les messages sur la décarbonation. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026), l'attaque contre l'exploitant espagnol Aena (16 décembre 2026) et, le 27 décembre 2026, les données de clients de Nice-Côte d'Azur exposées par le piratage d'un prestataire appellent une vérification de la protection des données passagers et clients, des sous-traitants et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Côté sûreté en Afrique de l'Ouest : la NDLEA nigériane a signalé le 20 décembre 2026 des saisies dans les aéroports d'Enugu et de Lagos, les Douanes sénégalaises ont saisi 3,6 kg de MDMA à Dakar le 18 décembre 2026, la NACOC ghanéenne contrôle désormais les bagages avant l'entrée du terminal d'Accra (GhanaWeb, 22 décembre 2026), et un homme a été retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026, sans précision sur son accès à l'appareil. Le 18 décembre 2026, l'OMD a publié le bilan de l'opération AIRCOP-COCAIR IX (1,36 tonne de drogues saisies dans 23 pays, Côte d'Ivoire parmi les participants) : demander à la Direction de la sûreté le volet ivoirien. Ailleurs : Air India a porté plainte le 18 décembre 2026 contre un réseau de vol de pièces de maintenance, des ballons de contrebande ont heurté un Ryanair à l'arrêt à Kaunas dans la nuit du 18 au 19 décembre 2026, et un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026. Air Côte d'Ivoire a reçu deux A319 à FHB le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports."
    }
   ],
-  "prochaineCollecte": "2026-12-29T06:00:00Z"
+  "prochaineCollecte": "2026-12-29T12:00:00Z"
  },
  "items": [
   {
@@ -789,25 +790,6 @@
    "id": "ebola-cdc-13668-cas-6847-deces-19-decembre"
   },
   {
-   "ajoute": "2026-11-01T22:43:47Z",
-   "date": "2026-10-29",
-   "motscles": [
-    "Ebola",
-    "Nouvelle PSP",
-    "points d'entrée",
-    "équipements de protection"
-   ],
-   "priorite": "haute",
-   "resume": "Le ministre de la Santé a remis le 29 octobre 2026, à la Nouvelle PSP, un lot de matériel estimé à 6 milliards FCFA aux directions régionales et départementales : tenues de protection, masques, gants, thermomètres infrarouges, boîtes à déchets infectieux et matériel de laboratoire. Le pays reste en préparation, sans cas signalé dans l'article. Le gouvernement annonce une surveillance renforcée aux frontières terrestres, à l'aéroport et au port. Une réunion avec les ministres chargés des transports et des infrastructures a passé en revue le plan de riposte.",
-   "secteur": "medecine",
-   "sodexam": "Le ministère des Transports est associé au plan de riposte, ce qui ouvre la porte pour demander une part de ce matériel pour les aéroports de l'intérieur. À vérifier avec l'INHP quelles dotations sont prévues à FHB, Bouaké, Korhogo, San Pedro et Yamoussoukro.",
-   "source": "KOACI",
-   "titre": "Ebola : la Côte d'Ivoire livre 6 milliards FCFA d'équipements aux districts sanitaires",
-   "url": "https://www.koaci.com/article/2026/10/29/cote-divoire/sante/cote-divoire-prevention-contre-ebola-le-gouvernement-renforce-son-dispositif-sanitaire-avec-un-don-de-6-milliards-de-fcfa-a-la-nouvelle-psp_202102.html",
-   "zone": "ci",
-   "id": "ebola-ci-don-6-milliards-psp-equipements"
-  },
-  {
    "ajoute": "2026-12-03T18:03:42Z",
    "date": "2026-12-02",
    "motscles": [
@@ -984,26 +966,6 @@
    "url": "https://www.pulse.com.gh/story/ghana-ebola-travel-rules-21-day-monitoring-2026110309490859444",
    "zone": "afrique",
    "id": "ebola-ghana-regles-voyage-hotels-signalement"
-  },
-  {
-   "ajoute": "2026-10-29T05:43:41Z",
-   "date": "2026-10-29",
-   "motscles": [
-    "Ebola",
-    "CDC",
-    "IATA",
-    "attestation",
-    "États-Unis"
-   ],
-   "priorite": "veille",
-   "resume": "L'IATA et Airlines for America demandent au CDC de revoir l'attestation qui sera exigée à partir du 3 novembre 2026 de tous les passagers et équipages à destination des États-Unis, déclarant ne pas avoir séjourné en RDC dans les 21 jours précédents. A4A juge la mesure trop lourde et demande des exemptions pour les équipages, les militaires et les passagers en strapontin. Selon les compagnies, moins de 25 000 des quelque 130 millions de passagers aériens contrôlés en 2025 avaient un lien avec la RDC. Cet article complète l'annonce du CDC déjà suivie.",
-   "secteur": "aeronautique",
-   "sodexam": "Impact indirect : les passagers au départ d'Abidjan en correspondance vers les États-Unis seront concernés dès le 3 novembre. Il faut voir avec AERIA et les compagnies si une information passagers est prévue à FHB.",
-   "source": "Reuters / Yahoo",
-   "titre": "Ebola : l'IATA et Airlines for America contestent l'attestation exigée par le CDC",
-   "url": "https://www.yahoo.com/news/us/articles/airline-groups-urge-us-cdc-015328258.html",
-   "zone": "monde",
-   "id": "ebola-iata-a4a-contestent-attestation-cdc"
   },
   {
    "ajoute": "2026-11-03T17:43:32Z",
@@ -2303,26 +2265,6 @@
    "id": "nice-cote-azur-cyberattaque-prestataire-isoskele"
   },
   {
-   "ajoute": "2026-10-29T08:43:58Z",
-   "date": "2026-10-29",
-   "motscles": [
-    "Ebola",
-    "biosurveillance",
-    "PPP",
-    "points d'entrée",
-    "Nigeria"
-   ],
-   "priorite": "haute",
-   "resume": "Le Conseil exécutif fédéral du Nigeria a approuvé un projet de 45,08 milliards de nairas pour équiper ses points d'entrée de systèmes de biosécurité et de surveillance des maladies. Le dispositif prévoit l'analyse des eaux usées des avions, des prélèvements d'air et de surfaces, le contrôle du fret et des bagages, des laboratoires de diagnostic rapide et un centre national de surveillance. Il concerne Lagos, Abuja, Kano, Port Harcourt et Enugu. Le projet prend la forme d'une concession de 20 ans attribuée au consortium BioHealth.",
-   "secteur": "medecine",
-   "sodexam": "C'est un modèle de financement en partenariat public-privé pour la santé aux frontières aériennes, à regarder dans nos discussions avec AERIA et l'INHP sur FHB. Pour les aéroports de l'intérieur, il faut au minimum savoir quel dispositif sanitaire existe aujourd'hui.",
-   "source": "The Will",
-   "titre": "Nigeria : 45 milliards de nairas pour la biosurveillance de cinq aéroports",
-   "url": "https://thewillnews.com/fg-approves-%E2%82%A645bn-to-strengthen-airport-defences-against-ebola-other-pathogens/",
-   "zone": "afrique",
-   "id": "nigeria-45-milliards-biosurveillance-aeroports"
-  },
-  {
    "ajoute": "2026-12-03T10:03:10Z",
    "date": "2026-12-03",
    "motscles": [
@@ -2400,6 +2342,26 @@
    "url": "https://nairametrics.com/2026/12/04/top-10-busiest-airports-in-africa-in-december-2026/",
    "zone": "afrique",
    "id": "oag-afrique-sieges-decembre-2026-top10"
+  },
+  {
+   "ajoute": "2026-12-29T06:02:41Z",
+   "date": "2026-12-18",
+   "motscles": [
+    "sûreté",
+    "stupéfiants",
+    "AIRCOP",
+    "douane",
+    "cellules aéroportuaires"
+   ],
+   "priorite": "veille",
+   "resume": "L'Organisation mondiale des douanes a publié le 18 décembre 2026 le bilan de l'opération AIRCOP-COCAIR IX, menée pendant dix jours en octobre avec 38 pays partenaires d'Amérique latine, des Caraïbes et d'Afrique occidentale et centrale, dont la Côte d'Ivoire. Les 23 pays ayant déclaré des saisies totalisent 198 saisies, dont 1,36 tonne de stupéfiants, 1,12 tonne de précurseurs chimiques dans une seule affaire et 1,07 million de dollars en espèces non déclarées. Le dispositif repose sur les cellules aéroportuaires anti-trafics, qui réunissent douane, police et autres services, et échangent alertes et saisies en temps réel.",
+   "secteur": "aeroportuaire",
+   "sodexam": "La page ne donne aucune saisie propre à la Côte d'Ivoire ni les aéroports ivoiriens concernés. À demander à la Direction de la sûreté, pour savoir si les aéroports gérés par la SODEXAM ont accueilli la cellule anti-trafics et quelles facilités elle attend.",
+   "source": "OMD",
+   "titre": "OMD : l'opération AIRCOP-COCAIR IX saisit 1,36 tonne de drogues dans 23 pays",
+   "url": "https://www.wcoomd.org/fr/media/newsroom/2026/december/operation-aircop-cocair-ix-customs-and-law-enforcement-partners-unite-to-combat-drug-trafficking.aspx",
+   "zone": "afrique",
+   "id": "omd-aircop-cocair-ix-saisies-aeroports-afrique-ouest"
   },
   {
    "ajoute": "2026-11-19T06:02:22Z",
