@@ -1,15 +1,16 @@
 {
- "exporte": "2026-12-30T12:20:56Z",
+ "exporte": "2026-12-30T18:20:56Z",
  "briefing": {
   "date": "2026-12-30",
-  "derniereCollecte": "2026-12-30T12:03:03Z",
-  "genereLe": "2026-12-30T06:03:32Z",
+  "derniereCollecte": "2026-12-30T18:03:17Z",
+  "genereLe": "2026-12-30T18:03:17Z",
   "points": [
    {
     "ids": [
-     "nigeria-owerri-xejet-erj145-accident-28-decembre"
+     "nigeria-owerri-xejet-erj145-accident-28-decembre",
+     "nigeria-owerri-xejet-bilan-quatre-morts-copilote-survivant"
     ],
-    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria : une personne a survécu, un décès est confirmé et trois sont portées disparues selon le ministre nigérian de l'Aviation (KOACI, 29 décembre 2026). Le bilan n'est pas stable et aucune cause n'est connue. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée, voir la note de cadrage."
+    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria. Le bilan retenu par AeroTime et Air Journal (29 décembre 2026) est de quatre morts parmi l'équipage et un survivant, le copilote ; aucun passager n'était à bord. Le premier bilan du ministre (un décès, trois disparus) est donc corrigé. Aucune cause n'est connue, le NSIB attend de rendre un rapport préliminaire sous 30 jours. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée, voir la note de cadrage."
    },
    {
     "ids": [
@@ -66,18 +67,22 @@
      "indigo-panne-azure-300-vols-annules",
      "dakar-aibd-saisie-mdma-18-decembre",
      "nigeria-ndlea-saisies-aeroports-lagos-enugu-decembre",
+     "lagos-mmia-cocaine-poisson-seche-24-decembre",
      "accra-nacoc-controle-prealable-aeroport-stupefiants",
      "omd-aircop-cocair-ix-saisies-aeroports-afrique-ouest",
      "abuja-passager-clandestin-air-france-19-decembre",
      "ben-gurion-intrusion-avion-stationnement-20-decembre",
+     "flydubai-copilote-detournement-presume-attaque-terminal-acte-accusation",
+     "air-france-af90-miami-menace-anonyme-28-decembre",
+     "tucson-f16-taiwanais-collision-roulage-29-decembre",
      "air-cote-divoire-deux-a319-flotte-16-airbus",
      "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf",
      "gps-spoofing-2355-incidents-compagnies-britanniques"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026), l'attaque contre Aena (16 décembre 2026) et, le 27 décembre 2026, les données de clients de Nice-Côte d'Azur exposées par le piratage d'un prestataire appellent une vérification de la protection des données passagers, des sous-traitants et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA nigériane à Enugu et Lagos (20 décembre 2026), 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra (GhanaWeb, 22 décembre 2026), un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026. Bilan de l'opération AIRCOP-COCAIR IX le 18 décembre 2026 (1,36 tonne saisie dans 23 pays, Côte d'Ivoire parmi les participants) : demander le volet ivoirien à la Direction de la sûreté. Ailleurs : un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026, et The Telegraph a rapporté le 28 décembre 2026 2 355 brouillages GPS sur des vols de six compagnies britanniques : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
+    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026), l'attaque contre Aena (16 décembre 2026) et, le 27 décembre 2026, les données de clients de Nice-Côte d'Azur exposées par le piratage d'un prestataire appellent une vérification de la protection des données passagers, des sous-traitants et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA nigériane à Enugu et Lagos (20 décembre 2026), puis 21,45 kg de cocaïne dans le fret export de Lagos le 24 décembre 2026, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra (GhanaWeb, 22 décembre 2026), un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026. Bilan de l'opération AIRCOP-COCAIR IX le 18 décembre 2026 (1,36 tonne saisie dans 23 pays, Côte d'Ivoire parmi les participants) : demander le volet ivoirien à la Direction de la sûreté. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre, où un copilote est soupçonné d'avoir voulu viser un terminal (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme, alerte levée ; un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026, et The Telegraph a rapporté le 28 décembre 2026 2 355 brouillages GPS sur des vols de six compagnies britanniques : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
    }
   ],
-  "prochaineCollecte": "2026-12-30T18:00:00Z"
+  "prochaineCollecte": "2026-12-31T06:00:00Z"
  },
  "items": [
   {
@@ -313,6 +318,25 @@
    "url": "https://www.financialafrik.com/2026/12/17/air-cote-divoire-35-milliards-de-fcfa-pour-batir-un-centre-de-maintenance-aeronautique-a-abidjan/",
    "zone": "ci",
    "id": "air-cote-divoire-mro-abidjan-35-milliards-decret"
+  },
+  {
+   "ajoute": "2026-12-30T18:02:53Z",
+   "date": "2026-12-29",
+   "motscles": [
+    "sûreté",
+    "menace",
+    "Air France",
+    "Miami"
+   ],
+   "priorite": "veille",
+   "resume": "Le 28 décembre 2026, le vol AF90 Paris–Miami a été immobilisé dans une zone isolée de l'aéroport de Miami après une menace anonyme, selon le shérif du comté de Miami-Dade. Les passagers ont été contrôlés puis conduits en bus au terminal. La FAA a ordonné un arrêt des départs, levé peu après 18 h. La fouille est terminée, l'alerte levée, sans blessé ; la nature de la menace n'est pas précisée. Air France dément toute escorte militaire, non confirmée par ailleurs.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Air France dessert Abidjan. La procédure d'alerte à la bombe et d'isolement d'un appareil sur FHB gagnerait à être revue avec AERIA et la Direction de la sûreté, à partir de ce cas.",
+   "source": "Air Journal",
+   "titre": "Miami : le vol Air France AF90 immobilisé après une menace anonyme, alerte levée",
+   "url": "https://www.air-journal.fr/2026-12-29-paris-miami-apres-une-menace-anonyme-le-vol-af90-dair-france-est-controle-puis-autorise-a-rejoindre-le-terminal-5286225.html",
+   "zone": "monde",
+   "id": "air-france-af90-miami-menace-anonyme-28-decembre"
   },
   {
    "ajoute": "2026-12-22T06:02:32Z",
@@ -1809,6 +1833,26 @@
    "id": "fhb-extension-8-millions-2030"
   },
   {
+   "ajoute": "2026-12-30T18:02:53Z",
+   "date": "2026-12-30",
+   "motscles": [
+    "sûreté",
+    "détournement",
+    "menace interne",
+    "équipage",
+    "Émirats"
+   ],
+   "priorite": "haute",
+   "resume": "Le 30 décembre 2026, le procureur général des Émirats a annoncé la fin de l'enquête sur le vol FZ1073 Dubaï–Tel Aviv du 30 septembre 2026. Selon lui, un copilote aurait tenté de prendre le contrôle de l'appareil pour viser le terminal passagers de l'aéroport Ben Gurion, et aurait préparé des vidéos de propagande. Il sera jugé pour détournement, tentative de meurtre avec préméditation et apologie du terrorisme. Les 172 personnes à bord ont atterri en sécurité en atterrissage d'urgence. Ce sont des allégations du parquet, pas des faits établis par un tribunal.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Cas d'une menace venue d'un membre d'équipage, à examiner avec la Direction de la sûreté et l'ANAC sous l'angle des contrôles de fiabilité du personnel navigant. Pas de lien avec la Côte d'Ivoire dans la source.",
+   "source": "AeroTime",
+   "titre": "flydubai : le parquet émirati clôt l'enquête sur un détournement présumé par un copilote",
+   "url": "https://www.aerotime.aero/articles/flydubai-hijacking-suspect-video-al-qaeda-trial",
+   "zone": "monde",
+   "id": "flydubai-copilote-detournement-presume-attaque-terminal-acte-accusation"
+  },
+  {
    "ajoute": "2026-11-08T06:43:42Z",
    "date": "2026-11-08",
    "motscles": [
@@ -2043,6 +2087,26 @@
    "id": "koaci-super-el-nino-2026-2027-secteurs-vitaux"
   },
   {
+   "ajoute": "2026-12-30T18:02:53Z",
+   "date": "2026-12-27",
+   "motscles": [
+    "sûreté",
+    "stupéfiants",
+    "fret",
+    "Nigeria",
+    "NDLEA"
+   ],
+   "priorite": "veille",
+   "resume": "La NDLEA a annoncé le 27 décembre 2026 la saisie, le 24 décembre, de 21,45 kg de cocaïne dans le hangar d'export de l'aéroport Murtala-Muhammed de Lagos, lors d'un contrôle secondaire. La marchandise était destinée à l'Afrique du Sud sur un vol de South African Airways. Un propriétaire présumé a été arrêté ; selon l'agence, il aurait reconnu les faits. Le même communiqué fait état de 32,92 kg de cannabis saisis à Abuja le 23 décembre en provenance de Doha.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Le fret est un point de passage de la contrebande en Afrique de l'Ouest. À rappeler à la Direction de la sûreté et aux services de douane et de police des stupéfiants des aéroports ivoiriens, pour le contrôle du fret export.",
+   "source": "Nairametrics",
+   "titre": "Lagos : 21,45 kg de cocaïne saisis dans du poisson séché au fret export",
+   "url": "https://nairametrics.com/2026/12/27/ndlea-busts-businessman-with-21-45kg-cocaine-concealed-in-dried-fish-bound-for-south-africa/",
+   "zone": "afrique",
+   "id": "lagos-mmia-cocaine-poisson-seche-24-decembre"
+  },
+  {
    "ajoute": "2026-12-17T10:02:36Z",
    "date": "2026-12-17",
    "motscles": [
@@ -2240,6 +2304,26 @@
    "url": "https://www.alwihdainfo.com/trafic-de-stupefiants-au-nigeria-plus-de-3-4-tonnes-de-drogues-saisies-et-plusieurs-arrestations-2.md",
    "zone": "afrique",
    "id": "nigeria-ndlea-saisies-aeroports-lagos-enugu-decembre"
+  },
+  {
+   "ajoute": "2026-12-30T18:02:53Z",
+   "date": "2026-12-29",
+   "motscles": [
+    "sécurité des vols",
+    "Nigeria",
+    "XE Jet",
+    "ERJ-145",
+    "NSIB"
+   ],
+   "priorite": "haute",
+   "resume": "Selon AeroTime et Air Journal (29 décembre 2026), les cinq personnes à bord de l'ERJ-145 de XE Jet, tous membres d'équipage, sont quatre mortes et une, le copilote, survivante et hospitalisée. Aucun passager n'était à bord : le vol de positionnement venait d'Abuja. L'épave a été retrouvée près du village d'Afiogu, à proximité de l'aéroport. Aucune cause n'est annoncée ; le NSIB est sur place et un rapport préliminaire est attendu sous 30 jours selon AeroTime. Cet article corrige le bilan provisoire de l'article précédent (un décès et trois disparus, selon le ministre nigérian de l'Aviation).",
+   "secteur": "aeroportuaire",
+   "sodexam": "Le bilan est désormais fixé à quatre décès côté équipage. La revue des moyens de secours de nuit des aéroports de l'intérieur, proposée dans la note de cadrage, reste pertinente. Aucune conclusion sur les causes avant le rapport du NSIB.",
+   "source": "AeroTime, Air Journal",
+   "titre": "Owerri : le bilan du crash XE Jet passe à quatre morts et un survivant",
+   "url": "https://www.aerotime.aero/articles/embraer-erj-145-crash-nigeria-xejet-four-dead-one-sole-survivor",
+   "zone": "afrique",
+   "id": "nigeria-owerri-xejet-bilan-quatre-morts-copilote-survivant"
   },
   {
    "ajoute": "2026-12-30T06:03:00Z",
@@ -2652,6 +2736,25 @@
    "url": "https://www.africanews.com/2026/12/25/important-milestone-libyas-tripoli-airport-reopens-after-12-years/",
    "zone": "afrique",
    "id": "tripoli-aeroport-reouverture-apres-12-ans"
+  },
+  {
+   "ajoute": "2026-12-30T18:02:53Z",
+   "date": "2026-12-30",
+   "motscles": [
+    "sécurité des vols",
+    "collision au sol",
+    "roulage",
+    "FAA"
+   ],
+   "priorite": "veille",
+   "resume": "Le 29 décembre 2026, peu avant 13 h heure locale, deux F-16 taïwanais ont été en collision à l'aéroport international de Tucson, en Arizona. Selon la FAA, le contrôleur a demandé au premier appareil de s'arrêter pour laisser passer un autre avion, et le second a heurté sa queue. Un incendie s'est déclaré. Selon la Garde nationale de l'Arizona, aucun des deux pilotes n'est blessé ; les deux avions sont endommagés. L'enquête est en cours.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Illustration du risque de collision au sol sur une plateforme partagée civile et militaire. Rien à faire en urgence ; à garder comme cas pour les consignes de roulage et de coordination avec la tour.",
+   "source": "AeroTime",
+   "titre": "Tucson : deux F-16 taïwanais entrent en collision au roulage sur l'aéroport",
+   "url": "https://www.aerotime.aero/articles/taiwanese-f-16-fighters-collide-fire-tucson-airport",
+   "zone": "monde",
+   "id": "tucson-f16-taiwanais-collision-roulage-29-decembre"
   },
   {
    "ajoute": "2026-11-22T22:02:42Z",
