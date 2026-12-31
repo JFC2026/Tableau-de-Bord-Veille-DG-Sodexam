@@ -1,16 +1,16 @@
 {
- "exporte": "2026-12-30T18:20:56Z",
+ "exporte": "2026-12-31T06:21:06Z",
  "briefing": {
-  "date": "2026-12-30",
-  "derniereCollecte": "2026-12-30T18:03:17Z",
-  "genereLe": "2026-12-30T18:03:17Z",
+  "date": "2026-12-31",
+  "derniereCollecte": "2026-12-31T06:02:40Z",
+  "genereLe": "2026-12-31T06:02:40Z",
   "points": [
    {
     "ids": [
      "nigeria-owerri-xejet-erj145-accident-28-decembre",
      "nigeria-owerri-xejet-bilan-quatre-morts-copilote-survivant"
     ],
-    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria. Le bilan retenu par AeroTime et Air Journal (29 décembre 2026) est de quatre morts parmi l'équipage et un survivant, le copilote ; aucun passager n'était à bord. Le premier bilan du ministre (un décès, trois disparus) est donc corrigé. Aucune cause n'est connue, le NSIB attend de rendre un rapport préliminaire sous 30 jours. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée, voir la note de cadrage."
+    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria. Selon AeroTime et Air Journal (29 décembre 2026), quatre membres d'équipage sont morts et le copilote a survécu, sans passager à bord. La cause n'est pas connue : le NSIB doit rendre un rapport préliminaire sous 30 jours. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée dans la note de cadrage."
    },
    {
     "ids": [
@@ -23,7 +23,7 @@
      "kinshasa-inondations-115-morts-25-decembre",
      "omm-etat-climat-cop31-147c-el-nino-decembre"
     ],
-    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM : calendrier et périmètre à vérifier, ainsi que le lien avec les dossiers FVC et SOFF. La COP31 s'est close sans accord sur le financement de l'adaptation, et le 15 décembre 2026 le ministre de l'Environnement a fait état de 50 millions de dollars approuvés par le Fonds pertes et préjudices : voir si une part peut soutenir l'observation et l'alerte. Le 22 décembre 2026, l'OMM place le pic d'El Niño autour de janvier 2027, sans prévision pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche, en parlant d'un El Niño très fort plutôt que d'un record (NOAA, 10 décembre 2026). Ligne commune DIRCOM et DMN à prévoir sur le cacao (arrivées de 215 000 tonnes en novembre contre 414 000 un an plus tôt). Les inondations de Kinshasa (115 morts selon le gouverneur, 25 décembre 2026) illustrent l'intérêt de l'alerte précoce. L'OMM publiera ses chiffres de température 2026 le 14 janvier 2027."
+    "texte": "Le 3 décembre 2026, l'AFD a signé à Abidjan 50 millions d'euros pour VIGICLIMM 2, porté par la SODEXAM : calendrier, périmètre et lien avec les dossiers FVC et SOFF à vérifier. Le 15 décembre 2026, le ministre de l'Environnement a fait état de 50 millions de dollars approuvés par le Fonds pertes et préjudices : voir si une part peut soutenir l'observation et l'alerte. Le 22 décembre 2026, l'OMM place le pic d'El Niño autour de janvier 2027, sans prévision détaillée pour l'Afrique de l'Ouest : à demander à l'ACMAD avant tout message de la DMN sur la saison sèche. Ligne commune DIRCOM et DMN à prévoir sur le cacao (215 000 tonnes d'arrivées en novembre contre 414 000 un an plus tôt). L'OMM publiera ses chiffres de température 2026 le 14 janvier 2027."
    },
    {
     "ids": [
@@ -38,7 +38,7 @@
      "ebola-nigeria-exempt-42-jours",
      "ebola-ci-exercice-simulation-fhb-inhp"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. Selon Kinshasa (Africanews, 26 décembre 2026), le bilan atteint 13 946 cas confirmés et 7 021 décès, avec plus de 130 attaques contre des structures de santé depuis mai. Le 27 décembre 2026, KOACI rapporte des cas sur l'île de Kisanga, à Kisangani, après plus de 30 décès depuis fin novembre : à suivre. Le Nigeria est déclaré exempt depuis le 7 décembre et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. Selon Kinshasa (Africanews, 26 décembre 2026), le bilan atteint 13 946 cas confirmés et 7 021 décès. Le 27 décembre 2026, KOACI rapporte des cas sur l'île de Kisanga, à Kisangani, après plus de 30 décès depuis fin novembre. Le Nigeria est déclaré exempt depuis le 7 décembre et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -47,13 +47,12 @@
      "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier",
      "ebola-emirates-attestation-cdc-papier-18-decembre",
      "ebola-restrictions-kenya-rsi-article-43-coree-sud",
-     "ebola-arabie-saoudite-interdit-provenances-kenya",
      "ebola-saint-kitts-interdit-entree-huit-pays-nigeria",
      "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
      "cedeao-cnib-document-voyage-1er-janvier-2027",
      "nairobi-jkia-e-gates-immigration-30-secondes"
     ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais les États-Unis, l'Arabie saoudite, le Koweït, la Corée du Sud et Saint-Kitts maintiennent les leurs. Les CDC ont renouvelé la déclaration sanitaire obligatoire pour les vols vers les États-Unis jusqu'au 18 mars 2027 selon ATTA (21 décembre 2026) : date mal libellée dans le texte officiel, à confirmer avec les compagnies. Pour l'Ouganda, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027 (ATC News, 23 décembre 2026). L'attestation imprimée exigée par Emirates : aucune page lue ne confirme sa prolongation ou sa fin, à vérifier avec AERIA avant le pic de fin d'année. Côté CEDEAO, le Ghana propose de supprimer la carte jaune, et la carte d'identité biométrique devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
+    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais plusieurs pays les maintiennent. Les CDC ont renouvelé la déclaration sanitaire obligatoire pour les vols vers les États-Unis jusqu'au 18 mars 2027 (ATTA, 21 décembre 2026) : date à confirmer avec les compagnies. Pour l'Ouganda, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027. L'attestation imprimée exigée par Emirates reste à vérifier avec AERIA avant le pic de fin d'année. La carte d'identité biométrique CEDEAO devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
    },
    {
     "ids": [
@@ -79,10 +78,10 @@
      "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf",
      "gps-spoofing-2355-incidents-compagnies-britanniques"
     ],
-    "texte": "Aéroports : le 12 novembre 2026, le ministre a annoncé une extension de FHB pour 8 millions de passagers en 2030, sans coût ni calendrier détaillé. Le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : emplacement, calendrier et effet sur la concession d'AERIA à vérifier. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le 21 décembre 2026, l'AFRAA a chiffré à environ 14 millions de dollars les économies de l'espace aérien à routes libres en Afrique de l'Ouest et centrale sur un an. Cybersécurité : Changi, les pannes cloud (IndiGo, 14 décembre 2026), l'attaque contre Aena (16 décembre 2026) et, le 27 décembre 2026, les données de clients de Nice-Côte d'Azur exposées par le piratage d'un prestataire appellent une vérification de la protection des données passagers, des sous-traitants et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA nigériane à Enugu et Lagos (20 décembre 2026), puis 21,45 kg de cocaïne dans le fret export de Lagos le 24 décembre 2026, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra (GhanaWeb, 22 décembre 2026), un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026. Bilan de l'opération AIRCOP-COCAIR IX le 18 décembre 2026 (1,36 tonne saisie dans 23 pays, Côte d'Ivoire parmi les participants) : demander le volet ivoirien à la Direction de la sûreté. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre, où un copilote est soupçonné d'avoir voulu viser un terminal (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme, alerte levée ; un homme a franchi les contrôles de Ben Gurion pour monter dans un avion en stationnement le 20 décembre 2026, et The Telegraph a rapporté le 28 décembre 2026 2 355 brouillages GPS sur des vols de six compagnies britanniques : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
+    "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, les pannes cloud, l'attaque contre Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA à Enugu et Lagos, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra, un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026 ; demander à la Direction de la sûreté le volet ivoirien de l'opération AIRCOP-COCAIR IX. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme ; 2 355 brouillages GPS ont été rapportés sur des vols de compagnies britanniques (The Telegraph, 28 décembre 2026) : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
    }
   ],
-  "prochaineCollecte": "2026-12-31T06:00:00Z"
+  "prochaineCollecte": "2026-12-31T12:00:00Z"
  },
  "items": [
   {
@@ -735,25 +734,6 @@
    "id": "ebola-africa-cdc-plateau-27-pour-cent-contacts"
   },
   {
-   "ajoute": "2026-10-31T06:43:48Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "Arabie saoudite",
-    "Kenya",
-    "restrictions de voyage"
-   ],
-   "priorite": "haute",
-   "resume": "Le 30 octobre, Riyad a suspendu les voyages de ses ressortissants vers le Kenya, gelé tous les visas pour les voyageurs venant de ce pays et fermé son territoire à toute personne arrivant du Kenya, y compris après un passage par un pays tiers. La mesure s'ajoute à celles prises en juin contre la RDC, l'Ouganda et le Soudan du Sud. Le Kenya compte 9 cas confirmés et 2 décès, sans nouveau cas depuis dix jours au 30 octobre.",
-   "secteur": "medecine",
-   "sodexam": "Impact indirect : la liste des provenances filtrées s'allonge et inclut désormais Nairobi, hub de correspondance vers Abidjan. Il faut que l'information passagers à FHB, avec AERIA et les compagnies desservant le Golfe, intègre cette règle pour limiter les refus d'embarquement.",
-   "source": "Kenyans.co.ke",
-   "titre": "Ebola : l'Arabie saoudite interdit l'entrée aux voyageurs venant du Kenya",
-   "url": "https://kenyans.co.ke/news/129019-saudi-arabia-imposes-travel-ban-kenya-amid-ebola-fears",
-   "zone": "monde",
-   "id": "ebola-arabie-saoudite-interdit-provenances-kenya"
-  },
-  {
    "ajoute": "2026-11-02T19:44:01Z",
    "date": "2026-11-02",
    "motscles": [
@@ -1108,26 +1088,6 @@
    "id": "ebola-madagascar-leve-quarantaine-kenya-nigeria"
   },
   {
-   "ajoute": "2026-11-01T01:43:57Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "Madagascar",
-    "quarantaine",
-    "Nigeria",
-    "Kenya"
-   ],
-   "priorite": "veille",
-   "resume": "Madagascar applique désormais aux passagers arrivant du Kenya et du Nigeria la quarantaine déjà imposée aux provenances de RDC. Les voyageurs concernés sont identifiés et examinés à l'aéroport d'Ivato, puis placés dans des sites dédiés sous suivi médical, sans durée précisée. Le pays ne compte à ce jour aucun cas suspect ni confirmé.",
-   "secteur": "medecine",
-   "sodexam": "Impact indirect : un pays de plus qui cible le Nigeria, alors que l'OMS déconseille ces restrictions. Utile pour informer les passagers en correspondance au départ de FHB et pour suivre la pression sur les liaisons avec Lagos et Abuja.",
-   "source": "Midi Madagasikara / AllAfrica",
-   "titre": "Ebola : Madagascar étend la quarantaine aux voyageurs venant du Kenya et du Nigeria",
-   "url": "https://fr.allafrica.com/stories/202610310061.html",
-   "zone": "afrique",
-   "id": "ebola-madagascar-quarantaine-kenya-nigeria"
-  },
-  {
    "ajoute": "2026-11-06T00:43:56Z",
    "date": "2026-11-05",
    "motscles": [
@@ -1187,26 +1147,6 @@
    "id": "ebola-nigeria-cas-suspect-pilote-retour-kenya"
   },
   {
-   "ajoute": "2026-10-31T23:43:24Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "NCDC",
-    "Adamawa",
-    "cas négatifs"
-   ],
-   "priorite": "haute",
-   "resume": "Le soir du 31 octobre 2026, le NCDC a indiqué que les deux cas suspects signalés le 30 octobre à Yola, dans l'État d'Adamawa, sont négatifs après deux séries d'analyses. Cette annonce corrige l'alerte du même jour sur des cas suspects dans le Nord-Est. Le Nigeria compte toujours un seul cas confirmé, la patiente d'Abuja évacuée vers la Suisse, dont les 62 contacts restent suivis.",
-   "secteur": "medecine",
-   "sodexam": "Pas de transmission établie hors d'Abuja à ce stade : rien ne justifie de durcir le dispositif à FHB sur les provenances du Nigeria. On garde le niveau de vigilance actuel avec l'INHP.",
-   "source": "Premium Times",
-   "titre": "Ebola : les deux cas suspects d'Adamawa sont négatifs, un seul cas au Nigeria",
-   "url": "https://www.premiumtimesng.com/health/health-news/921844-ebola-no-new-cases-in-nigeria-as-two-suspected-cases-in-north-east-test-negative.html",
-   "zone": "afrique",
-   "id": "ebola-nigeria-cas-suspects-adamawa-negatifs"
-  },
-  {
    "ajoute": "2026-10-26T11:28:00Z",
    "date": "2026-10-25",
    "motscles": [
@@ -1224,25 +1164,6 @@
    "url": "https://allafrica.com/stories/202610260116.html",
    "zone": "afrique",
    "id": "ebola-nigeria-declaration"
-  },
-  {
-   "ajoute": "2026-10-31T19:43:14Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "NCDC",
-    "cas suspects"
-   ],
-   "priorite": "haute",
-   "resume": "Le 31 octobre 2026, le NCDC a annoncé deux cas suspects d'Ebola dans le nord-est du Nigeria, sans préciser l'État. Les analyses de laboratoire sont en cours et l'agence rappelle qu'un cas suspect n'est pas un cas confirmé. Aucun lien avec la patiente d'Abuja, arrivée d'Ouganda, n'est établi à ce stade ; ses 62 contacts restent suivis.",
-   "secteur": "medecine",
-   "sodexam": "Si les tests se confirment, ce serait une transmission hors d'Abuja, qui changerait l'appréciation du risque sur les liaisons avec le Nigeria. À suivre jour par jour avec l'INHP avant tout ajustement du dispositif à FHB.",
-   "source": "Blueprint",
-   "titre": "Ebola : le Nigeria signale deux cas suspects dans le Nord-Est",
-   "url": "https://blueprint.ng/nigeria-ncdc-announces-2-new-ebola-cases/",
-   "zone": "afrique",
-   "id": "ebola-nigeria-deux-cas-suspects-nord-est"
   },
   {
    "ajoute": "2026-12-08T10:02:02Z",
@@ -1283,25 +1204,6 @@
    "url": "https://www.ghanaweb.com/GhanaHomePage/africa/Nigeria-ends-21-day-Ebola-contact-monitoring-with-no-secondary-transmission-2061282",
    "zone": "afrique",
    "id": "ebola-nigeria-fin-suivi-62-contacts"
-  },
-  {
-   "ajoute": "2026-11-01T18:43:28Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "Nigeria",
-    "quarantaine",
-    "NCDC"
-   ],
-   "priorite": "veille",
-   "resume": "Le NCDC a indiqué le 31 octobre que six contacts du seul cas confirmé au Nigeria quittent la quarantaine le 1er novembre. Ils ont passé les 21 jours de suivi sans symptôme. Il s'agit de deux employés de maison et du chauffeur du cas index, entre autres. L'article ne mentionne aucun lien avec le transport aérien.",
-   "secteur": "medecine",
-   "sodexam": "Signal plutôt rassurant sur la chaîne de transmission au Nigeria, sans changer le dispositif aux frontières. Les mesures en vigueur à FHB restent à maintenir tant que les autres contacts sont suivis.",
-   "source": "Platform Times",
-   "titre": "Nigeria : six contacts du cas d'Ebola sortent de quarantaine après 21 jours",
-   "url": "https://platformtimes.com.ng/six-ebola-contacts-to-leave-quarantine-sunday-after-21-days-without-symptoms-ncdc/",
-   "zone": "afrique",
-   "id": "ebola-nigeria-six-contacts-sortie-quarantaine"
   },
   {
    "ajoute": "2026-11-04T21:43:51Z",
@@ -1617,25 +1519,6 @@
    "url": "https://congoquotidien.com/2026/11/07/riposte-ebola-kisangani-ajustements",
    "zone": "afrique",
    "id": "ebola-rdc-kisangani-revue-riposte-baisse-cas"
-  },
-  {
-   "ajoute": "2026-10-31T07:43:39Z",
-   "date": "2026-10-31",
-   "motscles": [
-    "Ebola",
-    "RDC",
-    "bilan",
-    "épidémie"
-   ],
-   "priorite": "veille",
-   "resume": "Selon les données du gouvernement congolais publiées le 30 octobre, l'épidémie a fait plus de 5 000 morts en RDC et plus de 10 000 personnes ont été infectées depuis mai. Huit des 26 provinces sont touchées. C'est désormais la deuxième plus grande épidémie d'Ebola connue, après celle de 2014-2016 en Afrique de l'Ouest. Le bilan actualise celui de 4 803 décès au 25 octobre déjà suivi.",
-   "secteur": "medecine",
-   "sodexam": "Pas d'effet direct nouveau sur les aéroports ivoiriens, mais le chiffre pèse sur les décisions de restriction prises par d'autres États. À garder en tête pour les messages aux passagers et aux personnels de FHB et de l'intérieur.",
-   "source": "Al Jazeera",
-   "titre": "Ebola : le bilan des décès en RDC dépasse 5 000",
-   "url": "https://www.aljazeera.com/news/2026/10/31/ebola-death-toll-in-dr-congo-passes-5000",
-   "zone": "afrique",
-   "id": "ebola-rdc-plus-5000-deces"
   },
   {
    "ajoute": "2026-11-05T04:43:26Z",
