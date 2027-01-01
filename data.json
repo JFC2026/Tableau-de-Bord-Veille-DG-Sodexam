@@ -1,9 +1,9 @@
 {
- "exporte": "2027-01-01T12:21:00Z",
+ "exporte": "2027-01-01T18:21:04Z",
  "briefing": {
   "date": "2027-01-01",
-  "derniereCollecte": "2027-01-01T12:03:03Z",
-  "genereLe": "2027-01-01T12:03:03Z",
+  "derniereCollecte": "2027-01-01T18:02:43Z",
+  "genereLe": "2027-01-01T18:02:43Z",
   "points": [
    {
     "ids": [
@@ -28,6 +28,7 @@
    },
    {
     "ids": [
+     "ebola-cdc-14172-cas-7143-deces-27-decembre",
      "ebola-kisangani-ile-kisanga-plus-30-deces",
      "ebola-rdc-13946-cas-7021-deces-26-decembre",
      "ebola-cdc-13668-cas-6847-deces-19-decembre",
@@ -39,7 +40,7 @@
      "ebola-nigeria-exempt-42-jours",
      "ebola-ci-exercice-simulation-fhb-inhp"
     ],
-    "texte": "Ebola : la RDC reste le seul pays à transmission active. Selon Kinshasa (Africanews, 26 décembre 2026), le bilan atteint 13 946 cas confirmés et 7 021 décès. Le 27 décembre 2026, KOACI rapporte des cas sur l'île de Kisanga, à Kisangani, après plus de 30 décès depuis fin novembre. Le Nigeria est déclaré exempt depuis le 7 décembre et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun bilan plus récent n'a pu être lu à ce passage. Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
+    "texte": "Ebola : la RDC reste le seul pays à transmission active. Le relevé le plus récent lu, celui des CDC au 27 décembre 2026 (Contagion Live, 29 décembre 2026), donne 14 172 cas confirmés et 7 143 décès, soit 504 cas de plus qu'au 19 décembre. Kinshasa annonçait 13 946 cas et 7 021 décès le 26 décembre (Africanews). Le 27 décembre 2026, KOACI rapporte des cas sur l'île de Kisanga, à Kisangani. Le Nigeria est déclaré exempt depuis le 7 décembre et le Kenya a déclaré la fin de son épidémie le 23 décembre 2026 (Africa CDC). Aucun allègement du dispositif à FHB sans avis de l'INHP, et le retour d'expérience de l'exercice du 2 décembre est à demander."
    },
    {
     "ids": [
@@ -62,6 +63,7 @@
      "fhb-assistance-escale-delegation-air-cote-divoire-2030",
      "air-cote-divoire-2027-destinations-e175-pilotes",
      "sodexam-exercice-crise-san-pedro",
+     "douala-bagages-soute-ouverts-adc-enquete-31-decembre",
      "nice-cote-azur-cyberattaque-prestataire-isoskele",
      "changi-cyberattaque-1-7-million-passagers",
      "aena-cyberattaque-donnees-clients-parking-16-decembre",
@@ -80,10 +82,10 @@
      "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf",
      "gps-spoofing-2355-incidents-compagnies-britanniques"
     ],
-    "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus ; elle annonce quatre ouvertures en 2027 (N'Djamena, Freetown, Bangui, Praia) et des E175 dès avril 2027 (KOACI, 31 décembre 2026) : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, les pannes cloud, l'attaque contre Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA à Enugu et Lagos, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra, un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026 ; demander à la Direction de la sûreté le volet ivoirien de l'opération AIRCOP-COCAIR IX. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme ; 2 355 brouillages GPS ont été rapportés sur des vols de compagnies britanniques (The Telegraph, 28 décembre 2026) : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
+    "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus ; elle annonce quatre ouvertures en 2027 (N'Djamena, Freetown, Bangui, Praia) et des E175 dès avril 2027 (KOACI, 31 décembre 2026) : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, les pannes cloud, l'attaque contre Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest et centrale : saisies de la NDLEA à Enugu et Lagos, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra, un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026 ; à Douala, des bagages de soute ont été trouvés ouverts à l'arrivée dans la nuit du 30 au 31 décembre 2026 et ADC a ouvert une enquête (KOACI, 31 décembre 2026). Demander à la Direction de la sûreté le volet ivoirien de l'opération AIRCOP-COCAIR IX et le contrôle des bagages à FHB en pointe de fin d'année. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme ; 2 355 brouillages GPS ont été rapportés sur des vols de compagnies britanniques (The Telegraph, 28 décembre 2026) : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
    }
   ],
-  "prochaineCollecte": "2027-01-01T18:00:00Z"
+  "prochaineCollecte": "2027-01-02T06:00:00Z"
  },
  "items": [
   {
@@ -617,6 +619,26 @@
    "id": "dakar-aibd-saisie-mdma-18-decembre"
   },
   {
+   "ajoute": "2027-01-01T18:02:33Z",
+   "date": "2026-12-31",
+   "motscles": [
+    "sûreté",
+    "bagages",
+    "Douala",
+    "vol de bagages",
+    "ADC"
+   ],
+   "priorite": "veille",
+   "resume": "Des passagers d'un vol international arrivé à Douala à 0 h 45 dans la nuit du 30 au 31 décembre 2026 disent avoir récupéré des bagages de soute percés et en partie vidés. Les témoignages évoquent plus de 36 colis, chiffre non confirmé. Aéroports du Cameroun constate des ouvertures irrégulières à l'ouverture des soutes, affirme que la vidéosurveillance n'a rien relevé pendant le déchargement et annonce une enquête. La compagnie concernée mène aussi la sienne. Le lieu de l'ouverture (départ, escale ou Douala) n'est pas établi.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Cas à suivre comme exemple de traçabilité des bagages en cas de plainte. Vérifier avec AERIA et la Direction de la sûreté les procédures de contrôle des bagages à FHB en pointe de fin d'année.",
+   "source": "KOACI",
+   "titre": "Douala : des bagages de soute trouvés ouverts à l'arrivée, ADC ouvre une enquête",
+   "url": "https://www.koaci.com/article/2026/12/31/cameroun/politique/cameroun-bagages-ouverts-a-larrivee-a-douala-adc-annonce-une-enquete-pour-situer-les-responsabilites_204314.html",
+   "zone": "afrique",
+   "id": "douala-bagages-soute-ouverts-adc-enquete-31-decembre"
+  },
+  {
    "ajoute": "2026-12-08T06:02:15Z",
    "date": "2026-12-05",
    "motscles": [
@@ -793,6 +815,26 @@
    "url": "https://www.contagionlive.com/view/ebola-outbreak-nears-13700-cases-as-drc-deaths-top-6800",
    "zone": "monde",
    "id": "ebola-cdc-13668-cas-6847-deces-19-decembre"
+  },
+  {
+   "ajoute": "2027-01-01T18:02:33Z",
+   "date": "2026-12-29",
+   "motscles": [
+    "Ebola",
+    "Bundibugyo",
+    "RDC",
+    "CDC",
+    "contrôle sanitaire"
+   ],
+   "priorite": "veille",
+   "resume": "Selon les chiffres des CDC au 27 décembre 2026, l'épidémie à virus Bundibugyo compte 14 172 cas confirmés, soit 504 de plus que le 19 décembre (13 668). Les décès confirmés sont 7 143, dont 7 139 en RDC. Hors RDC, le Kenya a 9 cas et 2 décès, l'Ouganda 20 cas confirmés et 2 décès, le Nigeria et la France un cas chacun. Ce relevé est plus récent que celui de Kinshasa du 26 décembre (13 946 cas et 7 021 décès).",
+   "secteur": "medecine",
+   "sodexam": "Aucun cas hors de RDC n'est actif ailleurs en Afrique de l'Ouest. Le dispositif sanitaire à FHB doit rester en place, à confirmer avec l'INHP avant tout allègement.",
+   "source": "Contagion Live (données CDC)",
+   "titre": "Ebola : le CDC compte 14 172 cas confirmés et 7 143 décès au 27 décembre",
+   "url": "https://www.contagionlive.com/view/ebola-outbreak-passes-14000-cases-as-drc-deaths-top-7100",
+   "zone": "afrique",
+   "id": "ebola-cdc-14172-cas-7143-deces-27-decembre"
   },
   {
    "ajoute": "2026-12-03T18:03:42Z",
