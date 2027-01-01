@@ -1,16 +1,17 @@
 {
- "exporte": "2026-12-31T18:21:05Z",
+ "exporte": "2027-01-01T06:21:08Z",
  "briefing": {
-  "date": "2026-12-31",
-  "derniereCollecte": "2026-12-31T18:02:25Z",
-  "genereLe": "2026-12-31T06:02:40Z",
+  "date": "2027-01-01",
+  "derniereCollecte": "2027-01-01T06:02:51Z",
+  "genereLe": "2027-01-01T06:02:51Z",
   "points": [
    {
     "ids": [
      "nigeria-owerri-xejet-erj145-accident-28-decembre",
-     "nigeria-owerri-xejet-bilan-quatre-morts-copilote-survivant"
+     "nigeria-owerri-xejet-bilan-quatre-morts-copilote-survivant",
+     "nigeria-xejet-owerri-copilote-decede-vols-suspendus"
     ],
-    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria. Selon AeroTime et Air Journal (29 décembre 2026), quatre membres d'équipage sont morts et le copilote a survécu, sans passager à bord. La cause n'est pas connue : le NSIB doit rendre un rapport préliminaire sous 30 jours. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée dans la note de cadrage."
+    "texte": "Le 28 décembre 2026 vers 21 h 53, un ERJ-145 de XE Jet s'est écrasé à l'approche d'Owerri, au Nigeria, avec cinq membres d'équipage et aucun passager. La copilote, d'abord donnée survivante, est morte le 30 décembre 2026 : le bilan est de cinq morts (APA News, 30 décembre 2026). XE Jet a suspendu ses vols réguliers depuis cette date. La cause n'est pas connue : le NSIB doit rendre un rapport préliminaire sous 30 jours. Une revue des moyens de secours de nuit des aéroports de l'intérieur est proposée dans la note de cadrage."
    },
    {
     "ids": [
@@ -81,7 +82,7 @@
     "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus : capacités de stationnement à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, les pannes cloud, l'attaque contre Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest : saisies de la NDLEA à Enugu et Lagos, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra, un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026 ; demander à la Direction de la sûreté le volet ivoirien de l'opération AIRCOP-COCAIR IX. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme ; 2 355 brouillages GPS ont été rapportés sur des vols de compagnies britanniques (The Telegraph, 28 décembre 2026) : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
    }
   ],
-  "prochaineCollecte": "2027-01-01T06:00:00Z"
+  "prochaineCollecte": "2027-01-01T12:00:00Z"
  },
  "items": [
   {
@@ -1125,26 +1126,6 @@
    "url": "https://africacdc.org/news-item/nigeria-declared-ebola-free-a-victory-for-preparedness-and-continental-solidarity/",
    "zone": "afrique",
    "id": "ebola-nigeria-africa-cdc-confirme-fin-epidemie"
-  },
-  {
-   "ajoute": "2026-11-01T12:43:46Z",
-   "date": "2026-11-01",
-   "motscles": [
-    "Ebola",
-    "pilote",
-    "aptitude médicale",
-    "Nigeria",
-    "Kenya"
-   ],
-   "priorite": "haute",
-   "resume": "Premium Times précise le profil des deux cas suspects de Yola déclarés négatifs : un pilote de 34 ans et son épouse, médecin. Le pilote avait de la fièvre le 13 octobre, traitée comme un paludisme, avant de partir au Kenya le 14 octobre. Revenu le 25 octobre, il a présenté fièvre et saignements. Deux séries de tests sont revenues négatives et 17 à 18 contacts ont été suivis. Cet article complète celui du 31 octobre sur les résultats négatifs.",
-   "secteur": "medecine",
-   "sodexam": "Un navigant fébrile a pu voyager vers une zone touchée sans signalement. Utile pour revoir avec l'INHP et les compagnies basées à FHB la conduite à tenir pour les équipages qui reviennent du Kenya, du Nigeria ou d'Entebbe.",
-   "source": "Premium Times",
-   "titre": "Ebola : le cas suspect d'Adamawa était un pilote revenu du Kenya",
-   "url": "https://www.premiumtimesng.com/health/health-news/921850-exclusive-ebola-34-year-old-pilot-wife-identified-as-suspected-cases-who-tested-negative-in-north-east-nigeria.html",
-   "zone": "afrique",
-   "id": "ebola-nigeria-cas-suspect-pilote-retour-kenya"
   },
   {
    "ajoute": "2026-10-26T11:28:00Z",
@@ -2227,6 +2208,26 @@
    "url": "https://www.koaci.com/article/2026/12/29/nigeria/societe/nigeria-crash-dun-avion-a-owerri-4-morts-et-1-survivant-jay-jay-okocha-echappe-au-pire_204220.html",
    "zone": "afrique",
    "id": "nigeria-owerri-xejet-erj145-accident-28-decembre"
+  },
+  {
+   "ajoute": "2027-01-01T06:02:39Z",
+   "date": "2026-12-30",
+   "motscles": [
+    "sécurité des vols",
+    "Nigeria",
+    "XE Jet",
+    "ERJ-145",
+    "NSIB"
+   ],
+   "priorite": "haute",
+   "resume": "Selon APA News (30 décembre 2026), la copilote de l'ERJ-145 de XE Jet écrasé le 28 décembre près d'Owerri est morte le 30 décembre vers 2 h des suites de ses blessures, d'après le ministre nigérian de l'Aviation. Le bilan passe de quatre à cinq morts, tout l'équipage. L'avion reliait Abuja à Owerri sans passager. Le NSIB a récupéré les deux enregistreurs de vol et attend de publier un rapport préliminaire sous 30 jours. XE Jet a retiré ses ERJ-145 et CRJ-200 et suspendu ses vols réguliers depuis le 30 décembre. Cet article corrige les articles des 29 décembre, qui donnaient la copilote comme survivante.",
+   "secteur": "aeroportuaire",
+   "sodexam": "Aucune cause n'est établie. Le retour d'expérience sur les moyens de secours de nuit des aéroports de l'intérieur, proposé dans la note de cadrage, reste à mener avec la Direction des aéroports.",
+   "source": "APA News",
+   "titre": "Nigeria : la copilote du crash XE Jet meurt, la compagnie suspend ses vols",
+   "url": "https://fr.apanews.net/news/nigeria-cinq-morts-dans-le-crash-dun-avion-pres-dowerri/",
+   "zone": "afrique",
+   "id": "nigeria-xejet-owerri-copilote-decede-vols-suspendus"
   },
   {
    "ajoute": "2026-12-11T14:02:18Z",
