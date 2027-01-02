@@ -1,10 +1,17 @@
 {
- "exporte": "2027-01-02T12:20:57Z",
+ "exporte": "2027-01-02T18:20:54Z",
  "briefing": {
   "date": "2027-01-02",
-  "derniereCollecte": "2027-01-02T12:02:21Z",
-  "genereLe": "2027-01-02T06:02:13Z",
+  "derniereCollecte": "2027-01-02T18:02:51Z",
+  "genereLe": "2027-01-02T18:02:51Z",
   "points": [
+   {
+    "ids": [
+     "iran-reprise-operations-us-israel-brent-2-janvier",
+     "bilan-2026-transport-aerien-ciel-ferme-kerosene-pannes"
+    ],
+    "texte": "Le 2 janvier 2027, Financial Afrik rapporte que les États-Unis et Israël ont repris leurs opérations contre l'Iran, avec un risque de choc pétrolier (Brent à 90,33 dollars fin 2026). Aucun effet sur les vols n'est confirmé, mais 2026 a montré ce que coûtent une fermeture d'espace aérien et un kérosène tendu. Demander à AERIA et à la Direction des aéroports l'état de l'approvisionnement en carburant et des programmes des compagnies du Golfe desservant Abidjan."
+   },
    {
     "ids": [
      "nigeria-owerri-xejet-erj145-accident-28-decembre",
@@ -44,20 +51,6 @@
    },
    {
     "ids": [
-     "ebola-us-declaration-sanitaire-prolongee-18-mars-2027",
-     "ebola-oms-tedros-levee-restrictions-voyage",
-     "ebola-ouganda-restrictions-usa-9-janvier-canada-25-fevrier",
-     "ebola-emirates-attestation-cdc-papier-18-decembre",
-     "ebola-restrictions-kenya-rsi-article-43-coree-sud",
-     "ebola-saint-kitts-interdit-entree-huit-pays-nigeria",
-     "ghana-cedeao-suppression-carte-jaune-fievre-jaune",
-     "cedeao-cnib-document-voyage-1er-janvier-2027",
-     "nairobi-jkia-e-gates-immigration-30-secondes"
-    ],
-    "texte": "Voyages et frontières : l'OMS demande depuis le 4 novembre 2026 la levée des restrictions liées à Ebola, mais plusieurs pays les maintiennent. Les CDC ont renouvelé la déclaration sanitaire obligatoire pour les vols vers les États-Unis jusqu'au 18 mars 2027 (ATTA, 21 décembre 2026) : date à confirmer avec les compagnies. Pour l'Ouganda, l'interdiction américaine court jusqu'au 9 janvier 2027 et le gel canadien des visas jusqu'au 25 février 2027. L'attestation imprimée exigée par Emirates reste à vérifier avec AERIA avant le pic de fin d'année. La carte d'identité biométrique CEDEAO devient document de voyage le 1er janvier 2027 : à préparer avec la police aux frontières et AERIA."
-   },
-   {
-    "ids": [
      "fhb-extension-8-millions-2030",
      "air-cote-divoire-mro-abidjan-35-milliards-decret",
      "fhb-assistance-escale-delegation-air-cote-divoire-2030",
@@ -67,25 +60,16 @@
      "nice-cote-azur-cyberattaque-prestataire-isoskele",
      "changi-cyberattaque-1-7-million-passagers",
      "aena-cyberattaque-donnees-clients-parking-16-decembre",
-     "indigo-panne-azure-300-vols-annules",
      "dakar-aibd-saisie-mdma-18-decembre",
-     "nigeria-ndlea-saisies-aeroports-lagos-enugu-decembre",
      "lagos-mmia-cocaine-poisson-seche-24-decembre",
-     "accra-nacoc-controle-prealable-aeroport-stupefiants",
-     "omd-aircop-cocair-ix-saisies-aeroports-afrique-ouest",
      "abuja-passager-clandestin-air-france-19-decembre",
-     "ben-gurion-intrusion-avion-stationnement-20-decembre",
      "flydubai-copilote-detournement-presume-attaque-terminal-acte-accusation",
-     "air-france-af90-miami-menace-anonyme-28-decembre",
-     "tucson-f16-taiwanais-collision-roulage-29-decembre",
-     "air-cote-divoire-deux-a319-flotte-16-airbus",
-     "afraa-espace-aerien-routes-libres-bilan-wacaf-esaf",
      "gps-spoofing-2355-incidents-compagnies-britanniques"
     ],
-    "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire a reçu deux A319 le 24 décembre 2026 et compte 16 Airbus ; elle annonce quatre ouvertures en 2027 (N'Djamena, Freetown, Bangui, Praia) et des E175 dès avril 2027 (KOACI, 31 décembre 2026) : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, les pannes cloud, l'attaque contre Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté en Afrique de l'Ouest et centrale : saisies de la NDLEA à Enugu et Lagos, 3,6 kg de MDMA à Dakar le 18 décembre 2026, contrôle des bagages avant le terminal à Accra, un homme retrouvé caché sous un avion d'Air France à Abuja le 19 décembre 2026 ; à Douala, des bagages de soute ont été trouvés ouverts à l'arrivée dans la nuit du 30 au 31 décembre 2026 et ADC a ouvert une enquête (KOACI, 31 décembre 2026). Demander à la Direction de la sûreté le volet ivoirien de l'opération AIRCOP-COCAIR IX et le contrôle des bagages à FHB en pointe de fin d'année. Ailleurs : le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet) ; le vol Air France AF90 a été immobilisé à Miami le 28 décembre 2026 après une menace anonyme ; 2 355 brouillages GPS ont été rapportés sur des vols de compagnies britanniques (The Telegraph, 28 décembre 2026) : demander à l'ANAC et à l'ASECNA si des cas ont été relevés dans la zone."
+    "texte": "Aéroports : le conseil des ministres du 16 décembre 2026 a ratifié 35 milliards FCFA pour le centre de maintenance d'Air Côte d'Ivoire, et le Gouvernement prévoit de lui déléguer l'assistance en escale à FHB d'ici 2030 (KOACI, 17 décembre 2026) : calendrier et effet sur la concession d'AERIA à vérifier. Air Côte d'Ivoire compte 16 Airbus et annonce quatre ouvertures en 2027 et des E175 dès avril 2027 (KOACI, 31 décembre 2026) : capacités de stationnement et d'assistance à vérifier avec la Direction des aéroports. Le retour d'expérience écrit de l'exercice de crise de San Pedro (5 novembre 2026) reste à obtenir. Cybersécurité : Changi, Aena (16 décembre 2026) et les données de clients de Nice-Côte d'Azur exposées par un prestataire (27 décembre 2026) appellent une vérification de la protection des données passagers et de la continuité des systèmes avec AERIA et la Direction de la sûreté. Sûreté : saisies à Lagos et Dakar, un homme caché sous un avion d'Air France à Abuja le 19 décembre 2026, bagages de soute ouverts à Douala dans la nuit du 30 au 31 décembre 2026 (enquête d'ADC). Demander à la Direction de la sûreté le contrôle des bagages à FHB en pointe de fin d'année. Le 30 décembre 2026, le parquet émirati a annoncé la fin de l'enquête sur le vol flydubai du 30 septembre (allégations du parquet)."
    }
   ],
-  "prochaineCollecte": "2027-01-02T18:00:00Z"
+  "prochaineCollecte": "2027-01-03T06:00:00Z"
  },
  "items": [
   {
@@ -439,6 +423,26 @@
    "url": "https://www.timesofisrael.com/man-detained-after-evading-security-checks-at-ben-gurion-airport-boarding-parked-plane/amp/",
    "zone": "monde",
    "id": "ben-gurion-intrusion-avion-stationnement-20-decembre"
+  },
+  {
+   "ajoute": "2027-01-02T18:02:51Z",
+   "date": "2027-01-01",
+   "motscles": [
+    "bilan 2026",
+    "Moyen-Orient",
+    "kérosène",
+    "pannes",
+    "continuité"
+   ],
+   "priorite": "veille",
+   "resume": "Air Journal (1er janvier 2027) dresse le bilan des perturbations de 2026. Après les frappes américano-israéliennes sur l'Iran fin février, l'IATA a compté environ 85 % de vols annulés vers les aéroports du Golfe la première semaine de mars, puis 482 000 vols déroutés entre mars et octobre (73,3 millions de km en plus). Le kérosène a pesé sur les compagnies européennes. Le 13 novembre, un arrêt de quatre heures quarante-cinq des départs américains a entraîné plus de 12 000 annulations ce jour-là, et une panne Amadeus début décembre a touché l'Asie et l'Égypte. L'article ne traite pas de l'Afrique de l'Ouest.",
+   "secteur": "aeronautique",
+   "sodexam": "Le bilan rappelle deux risques pour un exploitant : la dépendance à des systèmes tiers et les à-coups de carburant. À recouper avec les plans de continuité d'AERIA et de la Direction des aéroports pour les aéroports de l'intérieur.",
+   "source": "Air Journal",
+   "titre": "Bilan 2026 : ciel fermé au Moyen-Orient, kérosène sous tension, pannes informatiques",
+   "url": "https://www.air-journal.fr/2027-01-01-ciel-ferme-au-moyen-orient-kerosene-sous-tension-systemes-en-panne-les-perturbations-qui-ont-marque-le-transport-aerien-en-2026-5286346.html",
+   "zone": "monde",
+   "id": "bilan-2026-transport-aerien-ciel-ferme-kerosene-pannes"
   },
   {
    "ajoute": "2026-12-11T22:02:08Z",
@@ -1876,6 +1880,26 @@
    "url": "https://www.air-journal.fr/2026-12-14-panne-microsoft-azure-le-premier-transporteur-indien-indigo-annule-pres-de-300-vols-ce-lundi-5281419.html",
    "zone": "monde",
    "id": "indigo-panne-azure-300-vols-annules"
+  },
+  {
+   "ajoute": "2027-01-02T18:02:51Z",
+   "date": "2027-01-02",
+   "motscles": [
+    "Iran",
+    "kérosène",
+    "Brent",
+    "espace aérien",
+    "compagnies"
+   ],
+   "priorite": "veille",
+   "resume": "Selon Financial Afrik (2 janvier 2027), les États-Unis et Israël ont repris leurs opérations militaires contre l'Iran, comme l'a annoncé le président américain, après environ dix mois de conflit. L'incertitude sur la situation à Téhéran fait craindre un nouveau choc pétrolier. Le Brent a clôturé 2026 à 90,33 dollars le baril. La partie de l'article consacrée à l'Afrique est payante et n'a pas pu être lue : aucun effet sur l'espace aérien ou les vols n'est confirmé à ce stade.",
+   "secteur": "aeronautique",
+   "sodexam": "Effet indirect : le prix du kérosène et les plans de vol des compagnies du Golfe ou européennes desservant Abidjan peuvent bouger. À vérifier avec AERIA et la Direction des aéroports (approvisionnement en carburant, programmes des compagnies concernées).",
+   "source": "Financial Afrik",
+   "titre": "Iran : Washington et Israël reprennent les opérations, risque de choc pétrolier",
+   "url": "https://www.financialafrik.com/2027/01/02/iran-washington-israel-guerre-choc-petrolier-afrique/",
+   "zone": "monde",
+   "id": "iran-reprise-operations-us-israel-brent-2-janvier"
   },
   {
    "ajoute": "2026-12-16T10:02:49Z",
